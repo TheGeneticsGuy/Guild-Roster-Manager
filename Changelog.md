@@ -1,7 +1,10 @@
 TODO: Add new settings:
 setting.AuditFramePos =  {"", "", 0, 0};
-        setting.StatsFramePos =  {"", "", 0, 0};
+setting.StatsFramePos =  {"", "", 0, 0};
 
+## **VERSION 1.9954 - December 3rd, 2026**
+
+*12.1.7 Released*
 
 ## **VERSION 1.99531 - November 20th, 2026**
 

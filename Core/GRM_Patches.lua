@@ -1072,7 +1072,7 @@ GRM_Patch.PatchHistory = {
         end
     },
     {
-        version = 1.99531,
+        version = 1.9954,
         apply = function()
             GRM_Patch.EditSetting("mainTagIndex", GRM_Patch.FixingMissingSetting)
         end
