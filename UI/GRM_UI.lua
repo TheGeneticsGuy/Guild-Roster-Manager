@@ -823,8 +823,8 @@ GRM_UI.ReloadAllFrames = function( isManualUpdate , defaultSettingsReset )
         end
 
         -- Audit Window
-        if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditScrollChildFrame.AllAuditButtons ~= nil then
-            for i = 1 , #GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditScrollChildFrame.AllAuditButtons do
+        if GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild.AllAuditButtons ~= nil then
+            for i = 1 , #GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild.AllAuditButtons do
                 GRM.BuildAuditScrollButtons ( i , true );
             end
         end
@@ -9129,7 +9129,7 @@ GRM_UI.RefreshSelectFrames = function ( log , audit , ban , macroTool , customRo
     end
 
     --Refresh Audit Frames
-    if audit and GRM_UI.GRM_CoreFrame.GRM_AuditFrame:IsVisible() then
+    if audit and GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow:IsVisible() then -- Only loads on demand
         GRM.RefreshAuditFrames ( true , true );
     end
 

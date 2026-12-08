@@ -152,16 +152,16 @@ local function ConfigureRightClickPlayerNameWindow()
     
     if not GRM_G.selectedName[3] then
         table.insert(buttons, { text = GRM.L("Set as Main"), onClick = function()
-            if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditWindowDropDownFrame:IsVisible() then
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditWindowDropDownFrame:Hide()
+            if GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
+                GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:Hide()
             end
             GRM_UI.SetAltAsMainDropDownMenuLogic(GRM_G.selectedName)
             f.ContextMenu:Hide()
         end})
     else
         table.insert(buttons, { text = GRM.L("Set as Alt"), onClick = function()
-            if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditWindowDropDownFrame:IsVisible() then
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_AuditWindowDropDownFrame:Hide()
+            if GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
+                GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:Hide()
             end
             GRM_UI.DemoteMainToAltDropDownMenuLogic(GRM_G.selectedName)
             f.ContextMenu:Hide()
@@ -824,10 +824,10 @@ GRM_UI.InitializeMouseover = function(isManualUpdate)
     GRM_UI.CreateString("GRM_MemberDetailNameText", f, "GameFontNormalLarge", "", 21, {"TOP", f, "TOP", 0, -30})
 
     -- The Nickname Edit Icon
-    GRM_UI.CreateButton("GRM_NicknameEditButton", f, nil, "", 16, 16, {"LEFT", f.GRM_MemberDetailNameText, "RIGHT", 5, 0}, function() OpenNicknamePopup(GRM_G.currentName) end,
+    GRM_UI.CreateButton("GRM_NicknameEditButton", f, nil, "", 16, 16, {"LEFT", f.GRM_MemberDetailNameText, "RIGHT", 5, 0}, function() GRM_UI.OpenNicknamePopup(GRM_G.currentName) end,
                         nil, nil, nil, nil, nil, function()
                             GRM_UI.SetTooltipScale()
-                            GameTooltip:SetOwner(f.GRM_NicknameEditButton, "ANCHOR_CURSOR")
+                            GameTooltip:SetOwner(f.GRM_NicknameEditButton, "ANCHOR_CURSOR") 
                             GameTooltip:AddLine(GRM.NN.PlayerHasNickname(GRM_G.currentName) and GRM.L("Edit Nickname") or GRM.L("Set Nickname"))
                             GameTooltip:Show()
                         end,

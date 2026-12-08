@@ -2141,5 +2141,12 @@ GRML.English = function()
     GRM_L["Addons Restricted while engaged in a Boss Fight. GRM initialization will continue when the combat ends"] = true
     GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = true
 
+    -- 1.9954
+    GRM_L["Guild Statistics"] = true
+    GRM_L["No Nickname"] = true
+    GRM_L["Guild Data Completeness"] = true
+    GRM_L["Manage roster data completeness, verify dates, or explore guild analytics."] = true
+    GRM_L["Include Nicknames as Incomplete"] = true
+
 end
 

@@ -124,11 +124,11 @@ GRM_UI.CreateCoreFrame = function ( name , parentFrame , globalParent , width , 
         finalFrame:SetFrameStrata ( strata );
     end
 
-    if isMovable and not finalFrame:IsMouseEnabled() then
+    if isMovable then
         finalFrame:EnableMouse ( true );
         finalFrame:SetMovable ( true );
         finalFrame:SetToplevel ( true );
-        finalFrame:SetMovable ( "LeftButton" );
+        finalFrame:RegisterForDrag("LeftButton");
         finalFrame:SetScript ( "OnDragStart" , function()
             if GRM.GetMouseFocus( finalFrame ) then
                 finalFrame:StartMoving();

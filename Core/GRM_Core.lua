@@ -7267,11 +7267,11 @@ end
 -- What it Does:    Sets the join date of every player in the guild who does not have it yet set as "unknown"
 -- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all to set as unknown...
 GRM.SetAllIncompleteJoinUnknown = function()
-    if not (GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
         GRM.L("All Complete")) then
-        if time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.timer >= 2 then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer >= 2 then
 
-            if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
+            if GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
                 GRM.L("Set Incomplete to Unknown") then
                 -- Ok, let's go through ALL guildies and clear it!
                 local guildData = GRM.GetGuild();
@@ -7294,7 +7294,7 @@ GRM.SetAllIncompleteJoinUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
                     GRM.L("Clear All Unknown"));
             else
                 local guildData = GRM.GetGuild();
@@ -7317,14 +7317,14 @@ GRM.SetAllIncompleteJoinUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
                     GRM.L("Set Incomplete to Unknown"));
             end
             GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
-            GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.timer = time();
+            GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer = time();
         else
             GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
-                2 - (time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetJoinUnkownButton.timer))));
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer))));
         end
     end
 end
@@ -7333,11 +7333,11 @@ end
 -- What it Does:    Sets the promo date of every player in the guild who does not have it yet set to an unknown value
 -- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all...
 GRM.SetAllIncompletePromoUnknown = function()
-    if not (GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
         GRM.L("All Complete")) then
-        if time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.timer >= 2 then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer >= 2 then
 
-            if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
+            if GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
                 GRM.L("Set Incomplete to Unknown") then
                 local guildData = GRM.GetGuild();
                 for _, player in pairs(guildData) do
@@ -7350,7 +7350,7 @@ GRM.SetAllIncompletePromoUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
                     GRM.L("Clear All Unknown"));
             else
                 local guildData = GRM.GetGuild();
@@ -7363,14 +7363,14 @@ GRM.SetAllIncompletePromoUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
                     GRM.L("Set Incomplete to Unknown"));
             end
             GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
-            GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.timer = time();
+            GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer = time();
         else
             GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
-                2 - (time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetPromoUnkownButton.timer))));
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer))));
         end
     end
 end
@@ -7379,11 +7379,11 @@ end
 -- What it Does:    Sets the Birth date of every player in the guild who does not have it yet set to an unknown value
 -- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all...
 GRM.SetAllIncompleteBdayUnknown = function()
-    if not (GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
         GRM.L("All Complete")) then
-        if time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.timer >= 3 then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer >= 3 then
 
-            if GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
+            if GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
                 GRM.L("Set Incomplete to Unknown") then
                 local guildData = GRM.GetGuild();
                 for _, player in pairs(guildData) do
@@ -7407,7 +7407,7 @@ GRM.SetAllIncompleteBdayUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
                     GRM.L("Clear All Unknown"));
             else
                 local guildData = GRM.GetGuild();
@@ -7427,14 +7427,14 @@ GRM.SetAllIncompleteBdayUnknown = function()
                         end
                     end
                 end
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
+                GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
                     GRM.L("Set Incomplete to Unknown"));
             end
             GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
-            GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.timer = time();
+            GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer = time();
         else
             GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
-                2 - (time() - GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_SetBdayUnkownButton.timer))));
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer))));
         end
     end
 end

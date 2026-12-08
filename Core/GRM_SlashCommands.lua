@@ -183,6 +183,10 @@ GRM.SlashCommandCenter = function()
     GRM_UI.GRM_RosterFrame:SetPoint("CENTER", UIParent);
     GRM.S().RosterFramePOS = {"", "", 0, 0};
 
+    GRM_UI.GRM_AuditWindow:ClearAllPoints();
+    GRM_UI.GRM_AuditWindow:SetPoint("CENTER", UIParent);
+    GRM.S().AuditFramePos = {"", "", 0, 0};
+
     if GRMsyncGlobals.UILoaded then
         -- GRM_UI.GRM_SyncTrackerWindow:ClearAllPoints();
         -- GRM_UI.GRM_SyncTrackerWindow:SetPoint ( "CENTER" , UIParent );
@@ -481,8 +485,8 @@ GRM.SlashCommandSearch = function(text)
 
             if GRM_UI.GRM_RosterFrame and GRM_UI.GRM_RosterFrame:IsVisible() then
 
-            elseif GRM_UI.GRM_CoreFrame.GRM_AuditFrame:IsVisible() then
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_PlayerSearchAuditEditBox:SetText(GRM.Util.Trim(searchName));
+            elseif GRM_UI.GRM_AuditWindow:IsVisible() then
+                GRM_UI.GRM_AuditWindow.GRM_PlayerSearchAuditEditBox:SetText(GRM.Util.Trim(searchName));
                 GRM.RefreshAuditFrames(false, false, GRM.Util.Trim(searchName));
             else
                 GRM_UI.LoadRosterFrame();
