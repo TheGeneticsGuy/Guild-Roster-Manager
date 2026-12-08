@@ -630,7 +630,7 @@ GRML.Italian = function()
 
 	-- R1.1500
 	GRM_L["Unique accounts pull from the server is known to be faulty"] = "L'importazione degli account dai server ha dei problemi,"
-	GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = "utilizzala solo come stima. Si spera che la Blizzard risolva presto"
+	GRM_L["Use only as an estimate."] = "utilizzala solo come stima."
 	GRM_L["{name}'s Birthday!"] = "Compleanno di {name}!"
 	GRM_L["Add Upcoming Events to the Calendar"] = "Aggiungi gli eventi imminenti al Calendario"
 	GRM_L["Player rank unable to add events to calendar"] = "I giocatori con questo grado non possono aggiungere eventi al calendario"

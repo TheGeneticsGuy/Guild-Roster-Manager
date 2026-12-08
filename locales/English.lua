@@ -627,7 +627,7 @@ GRML.English = function()
 
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = true
-    GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = true
+    GRM_L["Use only as an estimate."] = true
     GRM_L["Add Upcoming Events to the Calendar"] = true
     GRM_L["Player rank unable to add events to calendar"] = true
     GRM_L["Anniversaries, Birthdays, and Other Events can be added with permission"] = true
@@ -2144,9 +2144,13 @@ GRML.English = function()
     -- 1.9954
     GRM_L["Guild Statistics"] = true
     GRM_L["No Nickname"] = true
-    GRM_L["Guild Data Completeness"] = true
-    GRM_L["Manage roster data completeness, verify dates, or explore guild analytics."] = true
     GRM_L["Include Nicknames as Incomplete"] = true
+    GRM_L["Guild Audit"] = true
+    GRM_L["Detailed Audit"] = true
+    GRM_L["Optional Profile Data"] = true
+    GRM_L["Roster Completeness"] = true
+    GRM_L["Mains"] = true
+    GRM_L["All configured Join and Promotion dates are verified!"] = true
 
 end
 

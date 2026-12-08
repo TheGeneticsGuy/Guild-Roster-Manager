@@ -627,7 +627,7 @@ GRML.Russian = function()
 
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = "Известно, что получение уникальных учетных записей с сервера ошибочно"
-    GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = "Используйте только как оценку. Надеюсь, Blizz скоро это исправит"
+    GRM_L["Use only as an estimate."] = "Используйте только как оценку. Надеюсь, Blizz скоро это исправит"
     GRM_L["Add Upcoming Events to the Calendar"] = "Добавить предстоящие события в календарь"
     GRM_L["Player rank unable to add events to calendar"] = "Звание игрока недостаточно чтобы добавлять события в календарь"
     GRM_L["Anniversaries, Birthdays, and Other Events can be added with permission"] = "Годовщины, дни рождения и другие события могут быть добавлены с разрешения"

@@ -5,8 +5,8 @@
 
 local AUDIT_BUTTON_COUNT = 17;
 local AUDIT_WINDOW_W = 800;
-local AUDIT_WINDOW_H = 560;
-local AUDIT_SCROLL_W = 780;
+local AUDIT_WINDOW_H = 600;
+local AUDIT_SCROLL_W = 775;
 local AUDIT_SCROLL_H = 405.625;
 
 ---------------------------------------------------
@@ -702,7 +702,7 @@ GRM.SetAuditValues = function(ind, ind2)
         if text == GRM.L("No Date Set") or text == GRM.L("Main or Alt?") then
             return notOk;
         elseif text == GRM.L("No Nickname") then
-            return GRM.S().includeNicknamesInAudit and notOk or muted;
+            return notOk;
         elseif text == GRM.L("Unknown") then
             return unknown;
         else
@@ -1032,7 +1032,7 @@ GRM.RefreshAuditHub = function()
 
     -- 1. Roster Completeness Header
     s.GRM_HubCoreCompletenessText:SetText(
-        GRM.L("Roster Completeness") .. ": |CFF00FF00" .. coreComplete .. " / " .. total .. " (" .. FormatPct(coreComplete, total) .. ")|r"
+        GRM.L("Roster Completeness") .. "\n|CFF00FF00" .. coreComplete .. " / " .. total .. " (" .. FormatPct(coreComplete, total) .. ")|r"
     );
 
     -- 2. Join Dates
@@ -1059,12 +1059,12 @@ GRM.RefreshAuditHub = function()
     -- 5. Optional Profile Data (Birthdays & Nicknames)
     s.GRM_HubBdayRowText:SetText(
         "|CFF00CCFF" .. GRM.L("Birthday") .. ":|r " .. bdaySet .. " / " .. total .. " (" .. FormatPct(bdaySet, total) .. ")" ..
-        "   |CFFAAAAAA[" .. GRM.L("No Date Set") .. ": " .. (t[8] or 0) .. " | " .. GRM.L("Unknown") .. ": " .. (t[7] or 0) .. "]|r"
+        "   |CFFAAAAAA[" .. GRM.L("No Date Set") .. ": |CFFFF5555" .. (t[8] or 0) .. "|CFFAAAAAA | " .. GRM.L("Unknown") .. ": |CFFFFA500" .. (t[7] or 0) .. "|CFFAAAAAA]|r"
     );
 
     s.GRM_HubNickRowText:SetText(
         "|CFF00CCFF" .. GRM.L("Nickname") .. ":|r " .. nickSet .. " / " .. total .. " (" .. FormatPct(nickSet, total) .. ")" ..
-        "   |CFFAAAAAA[" .. GRM.L("No Nickname") .. ": " .. (t[9] or 0) .. "]|r"
+        "   |CFFAAAAAA[" .. GRM.L("No Nickname") .. ": |CFFFF5555" .. (t[9] or 0) .. "|CFFAAAAAA]|r"
     );
 
     -- 6. Unverified Dates Status Line
@@ -1319,7 +1319,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     GRM_UI.CreateHybridScrollFrame(
         "GRM_AuditScrollFrame", win,
         AUDIT_SCROLL_W, AUDIT_SCROLL_H,
-        {"BOTTOM", win, "BOTTOM", -5, 12},
+        {"BOTTOM", win, "BOTTOM", -8, 0},
         "TranslucentFrameTemplate", GRM.RefreshAuditFrames, false
     );
 
@@ -1340,9 +1340,9 @@ GRM_UI.BuildStandaloneAuditWindow = function()
         );
     end);
 
-    -- Title ("Guild Audit") & Top-Left Incomplete Counter
-    GRM_UI.CreateString("GRM_AuditFrameTitleText", win, "GameFontNormal", GRM.L("Guild Audit"), 16, {"TOP", win, "TOP", 0, -12});
-    GRM_UI.CreateString("GRM_AuditFrameText5", win, "GameFontNormal", "", 11, {"TOPLEFT", win, "TOPLEFT", 18, -12}, nil, {0.0, 0.8, 1.0}, "CENTER");
+    -- Title
+    GRM_UI.CreateString("GRM_AuditFrameTitleText", win, "GameFontNormal", GRM.L("Detailed Audit"), 16, {"TOP", win, "TOP", 0, -20});
+    GRM_UI.CreateString("GRM_AuditFrameText5", win, "GameFontNormal", "", 11, {"TOPLEFT", win, "TOPLEFT", 18, -20}, nil, {0.0, 0.8, 1.0}, "CENTER");
 
     -- Build Nickname Popup attached to Audit Window
     GRM_UI.BuildNicknamePopup(win, "GRM_NicknamePopup");
@@ -1467,8 +1467,8 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     );
 
     -- Unique Accounts & Mains Counters moved cleanly to Top-Right
-    GRM_UI.CreateString("GRM_AuditFrameText7", win, "GameFontNormal", "", 11, {"TOPRIGHT", win, "TOPRIGHT", -35, -32}, nil, {0.0, 0.8, 1.0}, "CENTER");
-    GRM_UI.CreateString("GRM_AuditFrameText8", win, "GameFontNormal", "", 11, {"TOP", win.GRM_AuditFrameText7, "BOTTOM", 0, -8}, nil, {0.0, 0.8, 1.0}, "CENTER");
+    GRM_UI.CreateString("GRM_AuditFrameText7", win, "GameFontNormal", "", 11, {"BOTTOM", win.GRM_AuditColMainAltButton, "TOP", 0, 40}, 100, {0.0, 0.8, 1.0}, "CENTER", true);
+    GRM_UI.CreateString("GRM_AuditFrameText8", win, "GameFontNormal", "", 11, {"TOP", win.GRM_AuditFrameText7, "BOTTOM", 0, -8}, 100, {0.0, 0.8, 1.0}, "CENTER", true);
 
     -- Checkboxes (Top-Left Filter Stack)
     local function UpdateSubCheckboxStates(enabled)
@@ -1486,7 +1486,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
 
     GRM_UI.CreateCheckBox(
         "GRM_AuditFrameShowAllCheckbox", win, nil, {22, 22},
-        {"TOPLEFT", win, "TOPLEFT", 15, -28},
+        {"TOPLEFT", win, "TOPLEFT", 15, -38},
         function(self)
             GRM.S().onlyShowIncomplete = self:GetChecked() and true or false;
             UpdateSubCheckboxStates(GRM.S().onlyShowIncomplete);
@@ -1599,7 +1599,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     -- Player Search Box (Moved to Central Header Area)
     GRM_UI.CreateEditBox(
         "GRM_PlayerSearchAuditEditBox", win, "InputBoxTemplate", 210, 28,
-        {"TOP", win, "TOP", 15, -48}, "CENTER", {1, 1, 1}, 100, false,
+        {"TOPLEFT", win.GRM_AuditNicknameToggleButton, "BOTTOMLEFT", 15, -25}, "CENTER", {1, 1, 1}, 100, false,
         function(self) GRM_UI.NameSearchTT(self); end,
         GRM.RestoreTooltip,
         function()
@@ -1701,7 +1701,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
                     GameTooltip:SetOwner(self, "ANCHOR_CURSOR");
                     GameTooltip:AddLine(GRM.L("WARNING!"), 0.9, 0.8, 0.5);
                     GameTooltip:AddLine(GRM.L("Unique accounts pull from the server is known to be faulty"));
-                    GameTooltip:AddLine(GRM.L("Use only as an estimate. Hopefully Blizz fixes this soon"));
+                    GameTooltip:AddLine(GRM.L("Use only as an estimate."));
                     GameTooltip:Show();
                 elseif GameTooltip:IsVisible() and not overCounts then
                     if GameTooltip:GetOwner() ~= nil and GameTooltip:GetOwner():GetName() == "GRM_AuditWindow" then
@@ -1736,7 +1736,7 @@ GRM_UI.BuildAuditFrames = function()
     hub.timer2 = 0;
 
     -- Hub Title (Matches CoreFrame top bar title position)
-    GRM_UI.CreateString("GRM_AuditFrameTitleText", hub, "GameFontNormal", GRM.L("Guild Data Audit"), 15, {"TOP", hub, "TOP", 0, -3.8});
+    GRM_UI.CreateString("GRM_AuditFrameTitleText", hub, "GameFontNormal", GRM.L("Guild Audit"), 15, {"TOP", hub, "TOP", 0, -3.8});
 
     -- Objective Data Health Summary Card Frame (4-element points table for CreateCoreFrame!)
     GRM_UI.CreateCoreFrame(
@@ -1748,11 +1748,12 @@ GRM_UI.BuildAuditFrames = function()
     local s = hub.GRM_HubSummaryFrame;
 
     -- Core Roster Data Section
-    GRM_UI.CreateString("GRM_HubCoreCompletenessText", s, "GameFontNormal", "", 15, {"TOP", s, "TOP", 0, -18}, 500, {1, 0.82, 0}, "CENTER");
+    GRM_UI.CreateString("GRM_HubCoreCompletenessText", s, "GameFontNormal", "", 15, {"TOP", s, "TOP", 0, -18}, 500, {1, 0.82, 0}, "CENTER", true);
     GRM_UI.CreateString("GRM_HubJoinRowText", s, "GameFontWhite", "", 12, {"TOP", s.GRM_HubCoreCompletenessText, "BOTTOM", 0, -14}, 500, nil, "CENTER");
     GRM_UI.CreateString("GRM_HubPromoRowText", s, "GameFontWhite", "", 12, {"TOP", s.GRM_HubJoinRowText, "BOTTOM", 0, -8}, 500, nil, "CENTER");
     GRM_UI.CreateString("GRM_HubMainAltRowText", s, "GameFontWhite", "", 12, {"TOP", s.GRM_HubPromoRowText, "BOTTOM", 0, -8}, 500, nil, "CENTER");
     GRM_UI.CreateString("GRM_HubMainAltSubRowText", s, "GameFontWhite", "", 11, {"TOP", s.GRM_HubMainAltRowText, "BOTTOM", 0, -4}, 500, nil, "CENTER");
+    s.GRM_HubCoreCompletenessText:SetSpacing(2)
 
     -- Optional Profile Data Section
     GRM_UI.CreateString("GRM_HubOptionalHeaderText", s, "GameFontNormal", GRM.L("Optional Profile Data"), 13, {"TOP", s.GRM_HubMainAltSubRowText, "BOTTOM", 0, -14}, 500, {0.0, 0.8, 1.0}, "CENTER");
@@ -1765,7 +1766,7 @@ GRM_UI.BuildAuditFrames = function()
     -- Primary Launch Buttons (Audit Window & Guild Statistics)
     GRM_UI.CreateButton(
         "GRM_LaunchAuditWindowButton", hub, "UIPanelButtonTemplate",
-        GRM.L("Guild Audit"), 245, 50,
+        GRM.L("Detailed Audit"), 245, 50,
         {"TOPLEFT", s, "BOTTOMLEFT", 10, -25},
         function() GRM_UI.LoadAuditWindow(); end,
         "GameFontWhite", 14, "CENTER"

@@ -456,7 +456,7 @@ GRM_UI.CreateHybridScrollFrame = function ( scrollFrameName, parentFrame, width,
     -- Slider Parameters
     parentFrame[sliderName]:SetOrientation( "VERTICAL" );
     parentFrame[sliderName]:SetSize ( 21 , height - 44 );
-    parentFrame[sliderName]:SetPoint ( "TOPLEFT" , parentFrame[borderName] , "TOPRIGHT" , -5 , -25 );
+    parentFrame[sliderName]:SetPoint ( "TOPLEFT" , parentFrame[borderName] , "TOPRIGHT" , -5 , -23 );
     parentFrame[sliderName].currentV = 0;
 
     if configureSteps then

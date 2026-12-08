@@ -627,7 +627,7 @@ GRML.MandarinCN = function()
 
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = "从服务器获取的战网账号有几率出错"
-    GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = "仅作为估算用，希望暴雪尽快修复"
+    GRM_L["Use only as an estimate."] = "仅作为估算用，希望暴雪尽快修复"
     GRM_L["Add Upcoming Events to the Calendar"] = "将活动添加至日历"
     GRM_L["Player rank unable to add events to calendar"] = "玩家没有添加活动的权限"
     GRM_L["Anniversaries, Birthdays, and Other Events can be added with permission"] = "有权限的玩家可以添加入会周年日、生日及其他活动"

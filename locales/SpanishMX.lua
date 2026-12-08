@@ -629,7 +629,7 @@ GRML.SpanishMX = function()
 
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = true
-    GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = true
+    GRM_L["Use only as an estimate."] = true
     GRM_L["{name}'s Anniversary!"] = true
     GRM_L["{name}'s Birthday!"] = true
     GRM_L["Add Upcoming Events to the Calendar"] = true
