@@ -664,6 +664,13 @@ Stats.OpenCopyPopup = function()
     popup:Show();
     eb:SetFocus();
     eb:HighlightText();
+
+    C_Timer.After(0, function()
+        popup.CopyScrollFrame:UpdateScrollChildRect();
+        local maxScroll = math.max(0, popup.CopyScrollFrame:GetVerticalScrollRange() or 0);
+        popup.CopyScrollSlider:SetMinMaxValues(0, maxScroll);
+        popup.CopyScrollSlider:SetValue(0);
+    end);
 end
 
 -- Method:          GRM.Stats.SyncSidebarCheckboxes()
@@ -1099,14 +1106,37 @@ GRM_UI.BuildStatsFrames = function()
     cp.CopyScrollFrame:SetScrollChild(copyEB);
     cp.CopyEditBox = copyEB;
 
+    -- Keep slider min/max automatically synced with the multi-line EditBox height!
+    cp.CopyScrollFrame:SetScript("OnScrollRangeChanged", function(self, _, yRange)
+        local maxScroll = math.max(0, yRange or 0);
+        cp.CopyScrollSlider:SetMinMaxValues(0, maxScroll);
+        if cp.CopyScrollSlider:GetValue() > maxScroll then
+            cp.CopyScrollSlider:SetValue(maxScroll);
+        end
+    end);
+
+    -- Also handle manual text changes cleanly
+    copyEB:SetScript("OnTextChanged", function()
+        cp.CopyScrollFrame:UpdateScrollChildRect();
+        local maxScroll = math.max(0, cp.CopyScrollFrame:GetVerticalScrollRange() or 0);
+        cp.CopyScrollSlider:SetMinMaxValues(0, maxScroll);
+    end);
+
+    -- Allow clicking empty space in the ScrollFrame to focus the EditBox
+    cp.CopyScrollFrame:EnableMouse(true);
+    cp.CopyScrollFrame:SetScript("OnMouseDown", function()
+        copyEB:SetFocus();
+    end);
+
     cp.CopyScrollFrame:EnableMouseWheel(true);
     cp.CopyScrollFrame:SetScript("OnMouseWheel", function(_, delta)
         local cur = cp.CopyScrollSlider:GetValue();
         local minV, maxV = cp.CopyScrollSlider:GetMinMaxValues();
+        local step = IsShiftKeyDown() and 120 or 35;
         if delta < 0 then
-            cp.CopyScrollSlider:SetValue(math.min(maxV, cur + 35));
+            cp.CopyScrollSlider:SetValue(math.min(maxV, cur + step));
         else
-            cp.CopyScrollSlider:SetValue(math.max(minV, cur - 35));
+            cp.CopyScrollSlider:SetValue(math.max(minV, cur - step));
         end
     end);
 
