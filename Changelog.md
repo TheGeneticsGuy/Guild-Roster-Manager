@@ -6,6 +6,12 @@ setting.StatsFramePos =  {"", "", 0, 0};
 
 *12.1.7 Released*
 
+***Quality of Life***
+
+* `/grm roster` now also opens the custom GRM Roster.
+
+
+
 ## **VERSION 1.99531 - November 20th, 2026**
 
 ***QUALITY OF LIFE***

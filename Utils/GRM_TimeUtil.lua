@@ -1290,9 +1290,5 @@ Time.GetLogFormattedTimestamp = function(date, result)
     return result;
 end
 
-------------------------------------
------- END OF TIME METHODS ---------
-------------------------------------
-
 -- On Load or save for after loading in?
 Configure_Time_Enums();

@@ -181,11 +181,16 @@ GRM.SlashCommandCenter = function()
 
     GRM_UI.GRM_RosterFrame:ClearAllPoints();
     GRM_UI.GRM_RosterFrame:SetPoint("CENTER", UIParent);
-    GRM.S().RosterFramePOS = {"", "", 0, 0};
 
     GRM_UI.GRM_AuditWindow:ClearAllPoints();
     GRM_UI.GRM_AuditWindow:SetPoint("CENTER", UIParent);
+
+    GRM_UI.GRM_StatsFrame:ClearAllPoints();
+    GRM_UI.GRM_StatsFrame:SetPoint("CENTER", UIParent);
+    
     GRM.S().AuditFramePos = {"", "", 0, 0};
+    GRM.S().StatsFramePos = {"", "", 0, 0};
+    GRM.S().RosterFramePOS = {"", "", 0, 0};
 
     if GRMsyncGlobals.UILoaded then
         -- GRM_UI.GRM_SyncTrackerWindow:ClearAllPoints();
@@ -223,7 +228,7 @@ GRM.SlashCommandHelp = function()
 
     GRM.Report("\n" .. GRM.L("Guild Roster Manager") .. " " .. GRM.L("(Ver:") .. " " .. GRM_G.Version .. ( GRM_G.Beta and " - Beta" or "" ) .. ")\n\n" ..
                    slash .. "                     - " .. GRM.L("Opens Guild Log Window") .. "\n" .. slash2 ..
-                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. "\n" .. slash .. " " ..
+                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. " " .. GRM.L("(or /{name} {name2})", slash2, GRM.L("roster")) .. "\n" .. slash .. " " ..
                    GRM.L("clearall") .. "         - " .. GRM.L("Resets ALL saved data") .. "\n" .. slash .. " " ..
                    GRM.L("clearguild") .. "     - " .. GRM.L("Resets saved data only for current guild") .. "\n" ..
                    slash .. " " .. GRM.L("center") .. "          - " .. GRM.L("Re-centers the Log window") .. "\n" ..
@@ -764,7 +769,10 @@ GRM.SlashCommandActions = function( slashCommand )
             GRM.SlashCommandSearch(command)
 
         elseif string.find(command, "debug") ~= nil then
-            GRM.Debug.DebugConfig(command);            
+            GRM.Debug.DebugConfig(command);
+
+        elseif command == "roster" or command == string.lower ( GRM.L ( "Roster" ) ) then
+            GRM_UI.LoadRosterFrame();   
 
         else
             alreadyReported = true;

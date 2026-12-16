@@ -133,10 +133,6 @@ TODO: - When swapping languages, the dropdown menu doesn't re-translate.
 
 * Add scheduler for MOTD where you can push the MOTD to chat in some set interval. Possibly add a minimum time restriction to 10 minutes minimum??
 
-* Add Last Online to Audit Window
-
-* Expanded audit window where column positions are customizable
-
 * Bring back promotions/demotions to player window, just build it with the macro tool
 
 * Add player level to the chat tag

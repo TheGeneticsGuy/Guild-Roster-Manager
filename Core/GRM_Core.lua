@@ -7,7 +7,7 @@ SLASH_GRM1 = '/grm';
 
 -- Addon Details:
 GRM_G.addonName = "Guild_Roster_Manager";
-GRM_G.Version = "R1.99531";
+GRM_G.Version = "R1.9954";
 GRM_G.PatchDayString = "1795158556";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
 GRM_G.PatchDay = 1795158556;            -- In Epoch Time
 

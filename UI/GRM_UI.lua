@@ -823,7 +823,7 @@ GRM_UI.ReloadAllFrames = function( isManualUpdate , defaultSettingsReset )
         end
 
         -- Audit Window
-        if GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild.AllAuditButtons ~= nil then
+        if GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild.AllAuditButtons ~= nil then
             for i = 1 , #GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild.AllAuditButtons do
                 GRM.BuildAuditScrollButtons ( i , true );
             end
@@ -9183,7 +9183,8 @@ GRM_UI.GetDefaultFrameSize = function ( frameName )
         ["GRM_ExportLogBorderFrame"] = { GRM_ENUM.EXPORT_WINDOW_W, GRM_ENUM.EXPORT_WINDOW_H },
         ["GRM_AuditJDTool"] = { GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H },
         ["GRM_RosterFrame"] = { rosterFrameDefault , GRM_ENUM.ROSTER_WINDOW_H },
-        ["GRM_AuditWindow"] = {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H}
+        ["GRM_AuditWindow"] = {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H},
+        ["GRM_StatsFrame"]  = { GRM_ENUM.STATS_WINDOW_W, GRM_ENUM.STATS_WINDOW_H }
     }
 
     local size = sizeTable[frameName];
@@ -9222,6 +9223,10 @@ GRM_UI.SaveScale = function ( frameName , W , H , scale )
         GRM.S().UIScaling[5] = { math.floor ( W + 0.5 ) , math.floor ( H + 0.5 ) , scale };
     elseif frameName == "GRM_RosterFrame" then
         GRM.S().UIScaling[6] = { math.floor ( W + 0.5 ) , math.floor ( H + 0.5 ) , scale };
+    elseif frameName == "GRM_AuditWindow" then
+        GRM.S().UIScaling[7] = { math.floor ( W + 0.5 ) , math.floor ( H + 0.5 ) , scale };
+    elseif frameName == "GRM_StatsFrame" then
+        GRM.S().UIScaling[8] = { math.floor ( W + 0.5 ) , math.floor ( H + 0.5 ) , scale };
     end
 end
 
@@ -9395,6 +9400,12 @@ GRM_UI.SetAllWindowScales = function ( buildSizingLogic , specificFrame )
         if GRM_UI.GRM_RosterFrame and framesToScale["roster"] then
             GRM_UI.RescaleFrame ( GRM_UI.GRM_RosterFrame , false , nil , nil);
         end
+        if GRM_UI.GRM_AuditWindow and framesToScale["auditWindow"] then
+            GRM_UI.RescaleFrame ( GRM_UI.GRM_AuditWindow , false , nil , { -4 , 4 } );
+        end
+        if GRM_UI.GRM_StatsFrame and framesToScale["stats"] then
+            GRM_UI.RescaleFrame ( GRM_UI.GRM_StatsFrame , false , nil , { -4 , 4 } );
+        end
 
         if GRM_UI.GRM_Mouseover and framesToScale["mouseover"] then
             GRM_UI.GRM_Mouseover:SetScale ( 1 ); -- Temp til commented out line is implemented
@@ -9427,6 +9438,14 @@ GRM_UI.SetAllWindowScales = function ( buildSizingLogic , specificFrame )
 
     if GRM_UI.GRM_RosterFrame and framesToScale["roster"] then
         setScaling ( GRM_UI.GRM_RosterFrame , GRM_UI.GRM_RosterFrame.GRM_RosterFrameScrollFrame , GRM_UI.GRM_RosterFrame.GRM_RosterFrameReScale , GRM.S().UIScaling[6][1] , GRM.S().UIScaling[6][2] , GRM.S().UIScaling[6][3] );
+    end
+
+    if GRM_UI.GRM_AuditWindow and framesToScale["auditWindow"] and GRM.S().UIScaling[7] then
+        setScaling ( GRM_UI.GRM_AuditWindow , GRM_UI.GRM_AuditWindow.scrollFrame , GRM_UI.GRM_AuditWindow.GRM_AuditWindowReScale , GRM.S().UIScaling[7][1] , GRM.S().UIScaling[7][2] , GRM.S().UIScaling[7][3] );
+    end
+
+    if GRM_UI.GRM_StatsFrame and framesToScale["stats"] and GRM.S().UIScaling[8] then
+        setScaling ( GRM_UI.GRM_StatsFrame , GRM_UI.GRM_StatsFrame.scrollFrame , GRM_UI.GRM_StatsFrame.GRM_StatsFrameReScale , GRM.S().UIScaling[8][1] , GRM.S().UIScaling[8][2] , GRM.S().UIScaling[8][3] );
     end
 
     -- if GRM_UI.GRM_Mouseover and framesToScale["mouseover"] then

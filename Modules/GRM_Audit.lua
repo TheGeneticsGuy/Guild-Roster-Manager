@@ -1,17 +1,8 @@
--- =========================================================================
--- GRM_Audit.lua
--- Redesigned Audit Hub (Idea A), Standalone Data Audit Window, and Nickname Integration
--- =========================================================================
-
 local AUDIT_BUTTON_COUNT = 17;
-local AUDIT_WINDOW_W = 800;
-local AUDIT_WINDOW_H = 600;
+local AUDIT_WINDOW_W = GRM_ENUM.AUDIT_WINDOW_W;
+local AUDIT_WINDOW_H = GRM_ENUM.AUDIT_WINDOW_H;
 local AUDIT_SCROLL_W = 775;
 local AUDIT_SCROLL_H = 405.625;
-
----------------------------------------------------
--- REUSABLE NICKNAME POPUP API (Mouseover/Audit) --
----------------------------------------------------
 
 -- Method:          GRM_UI.OpenNicknamePopup ( string , frame )
 -- What it Does:    Opens the specified nickname popup frame for a given player
@@ -127,10 +118,6 @@ GRM_UI.BuildNicknamePopup = function(parentFrame, popupName)
 
     return nickPopup;
 end
-
----------------------------------------------------
--- AUDIT DATA ENGINE & SORTING                   --
----------------------------------------------------
 
 -- Entry Row Structure in GRM_G.AuditEntries:
 -- [1] = player.name (string)
@@ -668,10 +655,7 @@ GRM.GetAllGuildiesByNicknameOrder = function(fullNameNeeded, fromAtoZ)
     return result, isComplete;
 end
 
----------------------------------------------------
--- STANDALONE AUDIT WINDOW UI & HYBRID SCROLL    --
----------------------------------------------------
-
+-- For hybrid scrollframe
 local function GetAuditScrollChild()
     if GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild then
         return GRM_UI.GRM_AuditWindow.GRM_AuditScrollFrameChild;
@@ -1247,9 +1231,7 @@ GRM.AuditRefresh = function(fullRefresh)
     GRM.RefreshJDAuditToolFrames(not GRM.S().JDAuditToolFilter, fullRefresh);
 end
 
----------------------------------------------------
--- STANDALONE AUDIT WINDOW BUILDER & LOADER      --
----------------------------------------------------
+-- Audit BUILDER
 
 -- Method:          GRM_UI.LoadAuditWindow ( boolean )
 -- What it Does:    Lazy-loads and toggles the standalone GRM_AuditWindow
@@ -1466,11 +1448,11 @@ GRM_UI.BuildStandaloneAuditWindow = function()
         GRM.RestoreTooltip
     );
 
-    -- Unique Accounts & Mains Counters moved cleanly to Top-Right
+    -- Unique Accounts & Mains
     GRM_UI.CreateString("GRM_AuditFrameText7", win, "GameFontNormal", "", 11, {"BOTTOM", win.GRM_AuditColMainAltButton, "TOP", 0, 40}, 100, {0.0, 0.8, 1.0}, "CENTER", true);
     GRM_UI.CreateString("GRM_AuditFrameText8", win, "GameFontNormal", "", 11, {"TOP", win.GRM_AuditFrameText7, "BOTTOM", 0, -8}, 100, {0.0, 0.8, 1.0}, "CENTER", true);
 
-    -- Checkboxes (Top-Left Filter Stack)
+    -- Checkboxes
     local function UpdateSubCheckboxStates(enabled)
         local c = enabled and {1.0, 0.84, 0} or {0.5, 0.5, 0.5};
         local boxes = {
@@ -1529,7 +1511,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
         GRM.L("Include Nicknames as Incomplete"), "GameFontNormal", 10
     );
 
-    -- Bulk Action Buttons above Join / Promo / Birthday Columns (Wider 116px with 96px inner text padding)
+    -- Bulk Action Buttons above Join / Promo / Birthday Columns
     GRM_UI.CreateButton(
         "GRM_SetJoinUnkownButton", win, "UIPanelButtonTemplate", "", 116, 44,
         {"BOTTOM", win.GRM_AuditColJoinButton, "TOP", 0, 3},
@@ -1563,7 +1545,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     win.GRM_SetBdayUnkownButton:SetHitRectInsets(4, 4, 4, 4);
     win.GRM_SetBdayUnkownButton.timer = 0;
 
-    -- Verify All Join & Rank Buttons (Restored to bottom of rows when unverified dates exist)
+    -- Verify All Join & Rank Buttons
     GRM_UI.CreateButton(
         "GRM_VerifyAllJoinButton", win, "UIPanelButtonTemplate", GRM.L("Verify Join Dates"), 116, 44,
         {"TOP", win.GRM_SetJoinUnkownButton, "BOTTOM", 0, -412},
@@ -1596,7 +1578,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     win.GRM_VerifyAllRankButton.GRM_VerifyAllRankButtonText:SetWordWrap(true);
     win.GRM_VerifyAllRankButton:SetHitRectInsets(4, 4, 4, 4);
 
-    -- Player Search Box (Moved to Central Header Area)
+    -- Player Search Box
     GRM_UI.CreateEditBox(
         "GRM_PlayerSearchAuditEditBox", win, "InputBoxTemplate", 210, 28,
         {"TOPLEFT", win.GRM_AuditNicknameToggleButton, "BOTTOMLEFT", 15, -25}, "CENTER", {1, 1, 1}, 100, false,
@@ -1716,10 +1698,6 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     end);
 end
 
----------------------------------------------------
--- COREFRAME AUDIT HUB (GRM_CoreFrame.GRM_AuditFrame)
----------------------------------------------------
-
 -- Method:          GRM_UI.BuildAuditFrames()
 -- What it Does:    Builds the Audit & Analytics Hub on GRM_CoreFrame.GRM_AuditFrame (Idea A)
 GRM_UI.BuildAuditFrames = function()
@@ -1763,7 +1741,7 @@ GRM_UI.BuildAuditFrames = function()
     -- Unverified Dates Footer Alert inside Summary Card
     GRM_UI.CreateString("GRM_HubUnverifiedText", s, "GameFontWhite", "", 11, {"BOTTOM", s, "BOTTOM", 0, 14}, 500, nil, "CENTER");
 
-    -- Primary Launch Buttons (Audit Window & Guild Statistics)
+    -- Primary Launch Buttons (Audit Window & Guild Stats)
     GRM_UI.CreateButton(
         "GRM_LaunchAuditWindowButton", hub, "UIPanelButtonTemplate",
         GRM.L("Detailed Audit"), 245, 50,
@@ -1784,7 +1762,7 @@ GRM_UI.BuildAuditFrames = function()
         "GameFontWhite", 14, "CENTER"
     );
 
-    -- Secondary Tool Launch Buttons (Advanced JD Tool & Export Tool)
+    -- JD tool and export buttons
     GRM_UI.CreateButton(
         "GRM_HubJDAuditToolButton", hub, "UIPanelButtonTemplate",
         GRM.L("Advanced Join Date Tool"), 245, 45,
@@ -1870,7 +1848,7 @@ GRM_UI.BuildAuditFrames = function()
         GRM_UI.RefreshSelectFrames(false, true, false, false, true, true);
     end
 
-    -- Verify All Popup Frame (Parented to UIParent so it works over the Standalone Audit Window)
+    -- Verify All Popup Frame
     GRM_UI.CreateCoreFrame(
         "GRM_AuditVerifyAllFrame", hub, UIParent,
         400, 130, "TranslucentFrameTemplate", true,
@@ -1889,6 +1867,9 @@ GRM_UI.BuildAuditFrames = function()
     hub:SetScript("OnShow", function()
         GRM.RefreshAuditHub();
         GRM_Sys.SetGuildInfoDetails();
+        if GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale then
+            GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale:Show();
+        end
     end);
 
     hub:SetScript("OnHide", function()

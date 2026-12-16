@@ -46,9 +46,30 @@ GRM_S.SetDefaultAddonSettings = function(setting, page)
         setting.LogSizeWarning = { false , false , false , false };
 
         local rosterFrameDefault = GRM_G.BuildVersion >= GRM_ENUM.BUILD.BFA and GRM_ENUM.ROSTER_WINDOW_W or GRM_ENUM.ROSTER_WINDOW_W_PREBFA;
-        setting.UIScaling = {{GRM_ENUM.CORE_FRAME_W, GRM_ENUM.CORE_FRAME_H, 1.0}, {GRM_ENUM.MOUSEOVER_WINDOW_W, GRM_ENUM.MOUSEOVER_WINDOW_H, 1.0},
-                             {GRM_ENUM.MACRO_WINDOW_W, GRM_ENUM.MACRO_WINDOW_H, 1.0}, {GRM_ENUM.EXPORT_WINDOW_W, GRM_ENUM.EXPORT_WINDOW_H, 1.0},
-                             {GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H, 1.0}, {rosterFrameDefault, GRM_ENUM.ROSTER_WINDOW_H, 1.0}, {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H, 1.0}};
+        setting.UIScaling = {
+            {GRM_ENUM.CORE_FRAME_W, GRM_ENUM.CORE_FRAME_H, 1.0},                -- [1] GRM_CoreFrame
+            {GRM_ENUM.MOUSEOVER_WINDOW_W, GRM_ENUM.MOUSEOVER_WINDOW_H, 1.0},    -- [2] GRM_Mouseover
+            {GRM_ENUM.MACRO_WINDOW_W, GRM_ENUM.MACRO_WINDOW_H, 1.0},            -- [3] GRM_ToolCoreFrame
+            {GRM_ENUM.EXPORT_WINDOW_W, GRM_ENUM.EXPORT_WINDOW_H, 1.0},          -- [4] GRM_ExportLogBorderFrame
+            {GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H, 1.0},          -- [5] GRM_AuditJDTool
+            {rosterFrameDefault, GRM_ENUM.ROSTER_WINDOW_H, 1.0},                -- [6] GRM_RosterFrame
+            {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H, 1.0},            -- [7] GRM_AuditWindow
+            {GRM_ENUM.STATS_WINDOW_W, GRM_ENUM.STATS_WINDOW_H, 1.0}             -- [8] GRM_StatsFrame
+        };
+
+        setting.statsMainsOnly = false;
+        setting.statsReportFilters = {
+            rosterOverview   = true, -- [1] Roster & Alt Overview
+            topAltGroups     = true, -- [2] Top Alts Leaderboard
+            genderBreakdown  = true, -- [3] Gender Breakdown
+            classBreakdown   = true, -- [4] Class Distribution
+            raceBreakdown    = true, -- [5] Race Distribution
+            tenureOverview   = true, -- [6] Guild Tenure & Recent Joins (Verified Only)
+            oldestVeterans   = true, -- [7] Longest-Standing Veterans (Verified Only)
+            rankBreakdown    = true, -- [8] Rank Distribution & Promo Velocity (Verified)
+            activityReport   = true, -- [9] Inactivity / Last Online Breakdown
+            birthdayReport   = true  -- [10] Birthday Statistics & Monthly Breakdown
+        };
 
     -- =======================================================
     elseif page == TABS.GENERAL then
