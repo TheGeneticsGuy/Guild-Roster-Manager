@@ -627,7 +627,7 @@ GRML.MandarinCN = function()
 
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = "从服务器获取的战网账号有几率出错"
-    GRM_L["Use only as an estimate. Hopefully Blizz fixes this soon"] = "仅作为估算用，希望暴雪尽快修复"
+    GRM_L["Use only as an estimate."] = "仅作为估算用，希望暴雪尽快修复"
     GRM_L["Add Upcoming Events to the Calendar"] = "将活动添加至日历"
     GRM_L["Player rank unable to add events to calendar"] = "玩家没有添加活动的权限"
     GRM_L["Anniversaries, Birthdays, and Other Events can be added with permission"] = "有权限的玩家可以添加入会周年日、生日及其他活动"
@@ -1006,6 +1006,7 @@ GRML.MandarinCN = function()
     -- CLASSIC
     GRM_L["Social"] = "社交"
     GRM_L["Roster"] = "名单"
+    GRM_L["roster"] = true
     GRM_L["Feature is disabled in WoW Classic"] = "功能在魔兽世界怀旧服中被禁用"
     GRM_L["Feature is disabled in TBC Classic"] = "功能在燃烧的远征怀旧服中被禁用"    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
     GRM_L["(Classic)"] = "(怀旧服)"    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
@@ -2139,8 +2140,82 @@ GRML.MandarinCN = function()
     GRM_L["Addons Restricted while engaged in a Boss Fight. GRM initialization will continue when the combat ends"] = "首领战中插件受限。GRM 将在战斗结束后继续初始化。"
     GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = "当前状态下插件受限，功能有限。GRM 将很快继续初始化。"
 
-end
+    -- 1.9954
+    GRM_L["Guild Statistics"] = true
+    GRM_L["No Nickname"] = true
+    GRM_L["Include Nicknames as Incomplete"] = true
+    GRM_L["Guild Audit"] = true
+    GRM_L["Detailed Audit"] = true
+    GRM_L["Optional Profile Data"] = true
+    GRM_L["Roster Completeness"] = true
+    GRM_L["Mains"] = true
+    GRM_L["All configured Join and Promotion dates are verified!"] = true
 
+     GRM_L["Report Options"] = true
+    GRM_L["Count Mains Only"] = true
+    GRM_L["Include in Report"] = true
+    GRM_L["Select All"] = true
+    GRM_L["Clear All"] = true
+    GRM_L["Copy Report"] = true
+    GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
+    GRM_L["Highlight All"] = true
+    GRM_L["Close"] = true
+    GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
+
+    -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
+    GRM_L["Roster & Alt Overview"] = true
+    GRM_L["Alts Leaderboard"] = true
+    GRM_L["Gender Breakdown"] = true
+    GRM_L["Class Distribution"] = true
+    GRM_L["Race Distribution"] = true
+    GRM_L["Guild Tenure & Recent Joins"] = true
+    GRM_L["Longest-Standing Veterans"] = true
+    GRM_L["Rank & Promo Analytics"] = true
+    GRM_L["Rank & Promotion Analytics"] = true
+    GRM_L["Inactivity / Last Online"] = true
+    GRM_L["Last Online Activity Breakdown"] = true
+    GRM_L["Birthday Statistics"] = true
+    GRM_L["Guild Birthday Statistics"] = true
+
+    -- Guild Statistics: Report Row Labels & Notes
+    GRM_L["Total Guild Members"] = true
+    GRM_L["Unique Accounts"] = true
+    GRM_L["Configured Mains"] = true
+    GRM_L["Configured Alts"] = true
+    GRM_L["Average Characters per Alt Group"] = true
+    GRM_L["Max Level Characters"] = true
+    GRM_L["Players with Nicknames"] = true
+    GRM_L["No configured alt groups with alts found."] = true
+    GRM_L["Male Characters"] = true
+    GRM_L["Female Characters"] = true
+    GRM_L["Unknown Gender"] = true
+    GRM_L["Only includes verified Join Dates."] = true
+    GRM_L["Verified Join Dates Evaluated"] = true
+    GRM_L["Average Guild Tenure"] = true
+    GRM_L["Recent Joins (7d / 30d / 365d)"] = true
+    GRM_L["No verified join dates found."] = true
+    GRM_L["Promotion tenure only includes verified Promo Dates."] = true
+    GRM_L["Verified Promotion Dates Evaluated"] = true
+    GRM_L["Promotions (7d / 30d / 365d)"] = true
+    GRM_L["Guild Rank Breakdown:"] = true
+    GRM_L["No verified dates"] = true
+    GRM_L["Currently Online"] = true
+    GRM_L["Active within 24 Hours"] = true
+    GRM_L["Last Online 1 - 7 Days Ago"] = true
+    GRM_L["Last Online 8 - 30 Days Ago"] = true
+    GRM_L["Inactive 31 - 90 Days"] = true
+    GRM_L["Inactive Over 90 Days"] = true
+    GRM_L["Total Configured Birthdays"] = true
+    GRM_L["Remaining Birthdays This Month"] = true
+    GRM_L["Upcoming Birthdays Next Month"] = true
+    GRM_L["Birthdays by Month:"] = true
+    GRM_L["Unverified Dates Pending"] = true
+    GRM_L["Not Configured"] = true
+    GRM_L["Average Alts per Main"] = true
+    GRM_L["Verified"] = true
+    GRM_L["Refreshed!"] = true
+
+end
 
 -- Thank you 阿拉贝比-回音山 for you amazing work!
 -- 谢谢你，阿拉贝比-回音山，你的工作太棒了！

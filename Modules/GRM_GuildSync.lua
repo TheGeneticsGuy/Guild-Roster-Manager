@@ -7523,7 +7523,7 @@ GRMsync.CheckingALTChanges = function()
         for j = 1 , #altData[1] do
             if altData[1][j][1] == GRMsyncGlobals.AltReceivedTemp.NoGroup[i][1] and altData[1][j][2] >= GRMsyncGlobals.AltReceivedTemp.NoGroup[i][2] then   -- >= because weird edge case if someone manually edits their DB without changing timestamp.
                 table.insert ( GRMsyncGlobals.AltChangesNoGroup , { altData[1][j][1] , altData[1][j][2] , true } );
-                table.remove ( GRMsyncGlobals.AltReceivedTemp.NoGroup , j );
+                table.remove ( GRMsyncGlobals.AltReceivedTemp.NoGroup , i );
                 namesAdded[altData[1][j][1]] = {};
                 break;
             end
@@ -7551,7 +7551,7 @@ GRMsync.CheckingALTChanges = function()
         for j = 1 , #altData[2] do
             if altData[2][j][1] == GRMsyncGlobals.AltReceivedTemp.MainOnly[i][1] and altData[2][j][2] >= GRMsyncGlobals.AltReceivedTemp.MainOnly[i][2] then   -- >= because weird edge case if someone manually edits their DB without changing timestamp.
                 table.insert ( GRMsyncGlobals.AltChangesMainOnly , { altData[2][j][1] , altData[2][j][2] , true } );
-                table.remove ( GRMsyncGlobals.AltReceivedTemp.MainOnly , j );
+                table.remove ( GRMsyncGlobals.AltReceivedTemp.MainOnly , i );
                 namesAdded[altData[2][j][1]] = {};
                 break;
             end
@@ -7633,7 +7633,7 @@ GRMsync.CheckingALTChanges = function()
                             if receivedgroup[1] ~= leadName then        -- If the leadName is the same then you would add it above, then purge it.
                                 GRMsyncGlobals.AltReceivedTemp.AltGroups[leadName] = nil;
                             end
-                            altData[3][j] = nil;
+                            table.remove(altData[3], j);
                         end
                         break;
                     end

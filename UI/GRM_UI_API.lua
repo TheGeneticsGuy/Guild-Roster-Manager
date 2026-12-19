@@ -124,11 +124,11 @@ GRM_UI.CreateCoreFrame = function ( name , parentFrame , globalParent , width , 
         finalFrame:SetFrameStrata ( strata );
     end
 
-    if isMovable and not finalFrame:IsMouseEnabled() then
+    if isMovable then
         finalFrame:EnableMouse ( true );
         finalFrame:SetMovable ( true );
         finalFrame:SetToplevel ( true );
-        finalFrame:SetMovable ( "LeftButton" );
+        finalFrame:RegisterForDrag("LeftButton");
         finalFrame:SetScript ( "OnDragStart" , function()
             if GRM.GetMouseFocus( finalFrame ) then
                 finalFrame:StartMoving();
@@ -456,7 +456,7 @@ GRM_UI.CreateHybridScrollFrame = function ( scrollFrameName, parentFrame, width,
     -- Slider Parameters
     parentFrame[sliderName]:SetOrientation( "VERTICAL" );
     parentFrame[sliderName]:SetSize ( 21 , height - 44 );
-    parentFrame[sliderName]:SetPoint ( "TOPLEFT" , parentFrame[borderName] , "TOPRIGHT" , -5 , -25 );
+    parentFrame[sliderName]:SetPoint ( "TOPLEFT" , parentFrame[borderName] , "TOPRIGHT" , -5 , -23 );
     parentFrame[sliderName].currentV = 0;
 
     if configureSteps then
@@ -895,7 +895,7 @@ GRM_UI.SaveFramePosition = function ( frame )
         GRM.S()[savePoints][2] = side2;
         GRM.S()[savePoints][3] = point1;
         GRM.S()[savePoints][4] = point2;
-    end
+    end 
 
 end
 

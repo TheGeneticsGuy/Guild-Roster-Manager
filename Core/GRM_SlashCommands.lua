@@ -181,6 +181,15 @@ GRM.SlashCommandCenter = function()
 
     GRM_UI.GRM_RosterFrame:ClearAllPoints();
     GRM_UI.GRM_RosterFrame:SetPoint("CENTER", UIParent);
+
+    GRM_UI.GRM_AuditWindow:ClearAllPoints();
+    GRM_UI.GRM_AuditWindow:SetPoint("CENTER", UIParent);
+
+    GRM_UI.GRM_StatsFrame:ClearAllPoints();
+    GRM_UI.GRM_StatsFrame:SetPoint("CENTER", UIParent);
+    
+    GRM.S().AuditFramePos = {"", "", 0, 0};
+    GRM.S().StatsFramePos = {"", "", 0, 0};
     GRM.S().RosterFramePOS = {"", "", 0, 0};
 
     if GRMsyncGlobals.UILoaded then
@@ -192,14 +201,15 @@ GRM.SlashCommandCenter = function()
     GRM.S().macroToolCoordinates = {"", "", 0, 0};
 
     GRM_UI.ResetScalingForAll();
-    local rosterFrameDefault = 885;
+    local rosterFrameDefault = GRM_ENUM.ROSTER_WINDOW_W_PREBFA;
 
     if GRM_G.BuildVersion >= GRM_ENUM.BUILD.BFA then -- Mythic Rating Frame Size
-        rosterFrameDefault = rosterFrameDefault + 90;
+        rosterFrameDefault = GRM_ENUM.ROSTER_WINDOW_W
     end
 
-    GRM.S().UIScaling = {{600, 535, 1.0}, {400, 439, 1.0}, {1200, 515, 1.0}, {1100, 540, 1.0}, {875, 400, 1.0},
-                         {rosterFrameDefault, 525, 1.0}};
+    GRM.S().UIScaling = {{GRM_ENUM.CORE_FRAME_W, GRM_ENUM.CORE_FRAME_H, 1.0}, {GRM_ENUM.MOUSEOVER_WINDOW_W, GRM_ENUM.MOUSEOVER_WINDOW_H, 1.0},
+                         {GRM_ENUM.MACRO_WINDOW_W, GRM_ENUM.MACRO_WINDOW_H, 1.0}, {GRM_ENUM.EXPORT_WINDOW_W, GRM_ENUM.EXPORT_WINDOW_H, 1.0},
+                         {GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H, 1.0}, {rosterFrameDefault, GRM_ENUM.ROSTER_WINDOW_H, 1.0}, {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H, 1.0}};
 end
 
 -- Method:          GRM.SlashCommandHelp()
@@ -218,7 +228,7 @@ GRM.SlashCommandHelp = function()
 
     GRM.Report("\n" .. GRM.L("Guild Roster Manager") .. " " .. GRM.L("(Ver:") .. " " .. GRM_G.Version .. ( GRM_G.Beta and " - Beta" or "" ) .. ")\n\n" ..
                    slash .. "                     - " .. GRM.L("Opens Guild Log Window") .. "\n" .. slash2 ..
-                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. "\n" .. slash .. " " ..
+                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. " " .. GRM.L("(or /{name} {name2})", slash2, GRM.L("roster")) .. "\n" .. slash .. " " ..
                    GRM.L("clearall") .. "         - " .. GRM.L("Resets ALL saved data") .. "\n" .. slash .. " " ..
                    GRM.L("clearguild") .. "     - " .. GRM.L("Resets saved data only for current guild") .. "\n" ..
                    slash .. " " .. GRM.L("center") .. "          - " .. GRM.L("Re-centers the Log window") .. "\n" ..
@@ -480,8 +490,8 @@ GRM.SlashCommandSearch = function(text)
 
             if GRM_UI.GRM_RosterFrame and GRM_UI.GRM_RosterFrame:IsVisible() then
 
-            elseif GRM_UI.GRM_CoreFrame.GRM_AuditFrame:IsVisible() then
-                GRM_UI.GRM_CoreFrame.GRM_AuditFrame.GRM_PlayerSearchAuditEditBox:SetText(GRM.Util.Trim(searchName));
+            elseif GRM_UI.GRM_AuditWindow:IsVisible() then
+                GRM_UI.GRM_AuditWindow.GRM_PlayerSearchAuditEditBox:SetText(GRM.Util.Trim(searchName));
                 GRM.RefreshAuditFrames(false, false, GRM.Util.Trim(searchName));
             else
                 GRM_UI.LoadRosterFrame();
@@ -759,7 +769,10 @@ GRM.SlashCommandActions = function( slashCommand )
             GRM.SlashCommandSearch(command)
 
         elseif string.find(command, "debug") ~= nil then
-            GRM.Debug.DebugConfig(command);            
+            GRM.Debug.DebugConfig(command);
+
+        elseif command == "roster" or command == string.lower ( GRM.L ( "Roster" ) ) then
+            GRM_UI.LoadRosterFrame();   
 
         else
             alreadyReported = true;
