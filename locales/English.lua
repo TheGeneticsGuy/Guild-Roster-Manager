@@ -2220,4 +2220,3 @@ GRML.English = function()
     GRM_L["Refreshed!"] = true
 
 end
-

@@ -8,13 +8,13 @@ SLASH_GRM1 = '/grm';
 -- Addon Details:
 GRM_G.addonName = "Guild_Roster_Manager";
 GRM_G.Version = "R1.9954";
-GRM_G.PatchDayString = "1795158556";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
-GRM_G.PatchDay = 1795158556;            -- In Epoch Time
+GRM_G.PatchDayString = "1797654822";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
+GRM_G.PatchDay = 1797654822;            -- In Epoch Time
 
 -- Build Details
 GRM_G.RealmFree = GRM_RF.IsRealmFree();
 GRM_G.Beta = IsBetaBuild();
-GRM_G.RetailBaseBuild = 120105;
+GRM_G.RetailBaseBuild = 120107;
 GRM_G.ForeverBaseBuild = 16001;
 
 -- GroupInfo Module

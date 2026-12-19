@@ -8,7 +8,7 @@ local Stats = GRM.Stats;
 
 Stats.lastPlainTextReport = "";
 
--- Ordered Registry of Left Sidebar Checkboxes -> GRM.S().statsReportFilters keys
+-- Ordered Registry of Left Sidebar Checkboxes to GRM.S().statsReportFilters keys
 local FILTER_DEFS = {
     { key = "rosterOverview",  label = "Roster & Alt Overview" },
     { key = "topAltGroups",    label = "Alts Leaderboard" },
@@ -22,8 +22,6 @@ local FILTER_DEFS = {
     { key = "birthdayReport",  label = "Birthday Statistics" }
 };
 
-
--- HELPER UTILITIES
 local raceNameCache = {};
 local function GetLocalizedRaceName(clientFileString)
     if not clientFileString or clientFileString == "" then
@@ -121,9 +119,7 @@ local function GetOfflineDays(player)
     return 0;
 end
 
----------------------------------------------------
--- CORE ANALYTICS & DATA AGGREGATION ENGINE      --
----------------------------------------------------
+-- Core analtics here
 
 -- Method:          GRM.Stats.CollectGuildStats ( boolean )
 -- What it Does:    Scans the guild database and compiles all statistical categories
@@ -319,7 +315,7 @@ Stats.CollectGuildStats = function(mainsOnly)
                     end
                 end
 
-                -- STRICT CHECK: Join Date must be configured AND Verified (player.joinDateHist[1][6] == true)
+                -- Join Date must be configured AND Verified (player.joinDateHist[1][6] == true)
                 if player.joinDateHist and player.joinDateHist[1] and #tostring(player.joinDateHist[1][4] or "") > 1 and player.joinDateHist[1][6] == true then
                     local jDays = GetDaysSince(player.joinDateHist[1][1], player.joinDateHist[1][2], player.joinDateHist[1][3], nowEpoch);
                     if jDays then
@@ -397,10 +393,6 @@ Stats.CollectGuildStats = function(mainsOnly)
 
     return data;
 end
-
----------------------------------------------------
--- REPORT LINE BUILDER (Filtered by Checkboxes)  --
----------------------------------------------------
 
 Stats.BuildReportRows = function()
     local filters = EnsureStatsSettings();

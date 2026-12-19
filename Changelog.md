@@ -1,8 +1,4 @@
-TODO: Add new settings:
-setting.AuditFramePos =  {"", "", 0, 0};
-setting.StatsFramePos =  {"", "", 0, 0};
-
-## **VERSION 1.9954 - December 3rd, 2026**
+## **VERSION 1.9954 - December 18th, 2026**
 
 *12.1.7 Released*
 

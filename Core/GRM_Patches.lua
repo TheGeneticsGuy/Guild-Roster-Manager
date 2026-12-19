@@ -1075,6 +1075,8 @@ GRM_Patch.PatchHistory = {
         version = 1.9954,
         apply = function()
             GRM_Patch.EditSetting("mainTagIndex", GRM_Patch.FixingMissingSetting)
+            GRM_Patch.AddNewSetting("AuditFramePos", {"", "", 0, 0})
+            GRM_Patch.AddNewSetting("StatsFramePos", {"", "", 0, 0})
         end
     }
 }
