@@ -1006,6 +1006,7 @@ GRML.MandarinCN = function()
     -- CLASSIC
     GRM_L["Social"] = "社交"
     GRM_L["Roster"] = "名单"
+    GRM_L["roster"] = true
     GRM_L["Feature is disabled in WoW Classic"] = "功能在魔兽世界怀旧服中被禁用"
     GRM_L["Feature is disabled in TBC Classic"] = "功能在燃烧的远征怀旧服中被禁用"    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
     GRM_L["(Classic)"] = "(怀旧服)"    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
@@ -2159,8 +2160,6 @@ GRML.MandarinCN = function()
     GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
     GRM_L["Highlight All"] = true
     GRM_L["Close"] = true
-    GRM_L["All"] = true
-    GRM_L["Days"] = true
     GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
@@ -2215,9 +2214,8 @@ GRML.MandarinCN = function()
     GRM_L["Average Alts per Main"] = true
     GRM_L["Verified"] = true
     GRM_L["Refreshed!"] = true
-    
-end
 
+end
 
 -- Thank you 阿拉贝比-回音山 for you amazing work!
 -- 谢谢你，阿拉贝比-回音山，你的工作太棒了！

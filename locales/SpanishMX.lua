@@ -9,9 +9,7 @@
 -- 5 ) THANK YOU SO MUCH FOR ADDING THIS TRANSLATION WORK!!! I will ensure you are mentioned in the release notes and at the top of this header for your contribution
 
 -- Data insert points:
---  {name} and {name2}
---  {num}
---  {custom1} and {custom2}
+--  {name} and {name2} and {num} and {custom1} and {custom2}
 
     -- EXAMPLE NOTATION (English to Spanish)
 
@@ -24,27 +22,25 @@
     ---------------------------------
     -- BEGIN TRANSLATION WORK HERE --
     ---------------------------------
-
 GRML.SpanishMX = function()
-
     -- Auto Localized (Only use this on Client languages)
     GRM_L["Friend"] = FRIEND;
 
     -- SET YOUR OWN CUSTOM SLASH COMMAND FOR GRM
-    GRM_L["/XXXX"] = true   -- /grm will always work -- now you can make your own acronym that fits your language. Example: GRM_L["/XXXX"] = "/грм" - Now, if you type /грм it will work in-game
-    GRM_L["/YYYY"] = true;  -- /roster              -- This is the custom GRM roster
+    GRM_L["/XXXX"] = true    -- /grm will always work -- now you can make your own acronym that fits your language. Example: GRM_L["/XXXX"] = "/грм" - Now, if you type /грм it will work in-game
+    GRM_L["/YYYY"] = true    -- /roster              -- This is the custom GRM roster
 
     GRM_L["German"] = "Alemán"
-    GRM_L["English"] = "Inglés"
-    GRM_L["French"] = "Francés"
-    GRM_L["Italian"] = "Italiano"
-    GRM_L["Russian"] = "Ruso"
-    GRM_L["SpanishMX"] = "Español (MX)"
-    GRM_L["SpanishEU"] = "Español (ЕU)"
+	GRM_L["English"] = "Inglés"
+	GRM_L["French"] = "Francés"
+	GRM_L["Italian"] = "Italiano"
+	GRM_L["Russian"] = "Ruso"
+	GRM_L["SpanishMX"] = "Español (MX)"
+	GRM_L["SpanishEU"] = "Español (ЕU)"
     GRM_L["Portuguese"] = "Portugués (EU)"
     GRM_L["PortugueseBR"] = "Portugués (BR)"
-    GRM_L["Korean"] = "Coreano"
-    GRM_L["MandarinCN"] = "Mandarín (China)"
+	GRM_L["Korean"] = "Coreano"
+	GRM_L["MandarinCN"] = "Mandarín (China)"
     GRM_L["MandarinTW"] = "Mandarín (Taiwán)"
     GRM_L["Dutch"] = "Holandés"
     GRM_L["Danish"] = "Danés"
@@ -58,20 +54,20 @@ GRML.SpanishMX = function()
     GRM_L["Officer's Note"] = "Nota de oficial"
     GRM_L["Zone:"] = "Zona:"
     GRM_L["(main)"] = true
-    GRM_L["( Main )"] = true                                -- Context: This one is used on player data window, the other is smaller used in the alts list...
+    GRM_L["( Main )"] = true    -- Context: This one is used on player data window, the other is smaller used in the alts list...
     GRM_L["Set as Main"] = true
     GRM_L["Set as Alt"] = true
     GRM_L["Remove"] = true
     GRM_L["Please Type the Name of the alt"] = true
     GRM_L["Promoted:"] = true
-    GRM_L["Unknown"] = true                                                                 -- Context: The date of their promotion is "Unknown"
+    GRM_L["Unknown"] = true    -- Context: The date of their promotion is "Unknown"
     GRM_L["Click here to set a Public Note"] = true
     GRM_L["Unable to Edit Public Note at Rank"] = true
     GRM_L["Click here to set an Officer's Note"] = true
     GRM_L["Unable to Edit Officer Note at Rank"] = true
     GRM_L["Unable to View Officer Note at Rank"] = true
     GRM_L["Online"] = true
-    GRM_L["( Active )"] = true                       -- I included the parentheses here as I am not sure if any languages abstain from them, or use other notation. Feel free to remove if necessary
+    GRM_L["( Active )"] = true    -- I included the parentheses here as I am not sure if any languages abstain from them, or use other notation. Feel free to remove if necessary
     GRM_L["( AFK )"] = true
     GRM_L["( Busy )"] = true
     GRM_L["( Mobile )"] = true
@@ -83,7 +79,7 @@ GRML.SpanishMX = function()
     GRM_L["Group Invite"] = true
     GRM_L["Date Promoted"] = true
     GRM_L["Last Online"] = true
-    GRM_L["Time In:"] = true                            -- Context: "Time In" the current zone...
+    GRM_L["Time In:"] = true    -- Context: "Time In" the current zone...
     GRM_L["Date Joined"] = true
     GRM_L["Join Date?"] = true
     GRM_L["Player Was Previously Banned!"] = true
@@ -99,10 +95,10 @@ GRML.SpanishMX = function()
     GRM_L["Right-Click to Edit"] = true
     GRM_L["Left Guild"] = true
     GRM_L["Membership History"] = true
-    GRM_L["Joined:"] = true                             -- as in "Joined" the guild
+    GRM_L["Joined:"] = true    -- as in "Joined" the guild
     GRM_L["Joined"] = true
-    GRM_L["Left:"] = true                               -- as in, "Left" the guild
-    GRM_L["Rejoined:"] = true                           -- as in, "Rejoined" the guild
+    GRM_L["Left:"] = true    -- as in, "Left" the guild
+    GRM_L["Rejoined:"] = true    -- as in, "Rejoined" the guild
     GRM_L["Rejoined"] = true
     GRM_L["Reset Data!"] = true
     GRM_L["Notify When Player is Active"] = true
@@ -113,27 +109,27 @@ GRML.SpanishMX = function()
     GRM_L["Options"] = true
 
     -- LOG
-    GRM_L["LOG"] = true                                                     -- Context - The guild Log shorthand for the tab
+    GRM_L["LOG"] = true    -- Context - The guild Log shorthand for the tab
     GRM_L["Guild Roster Event Log"] = true
     GRM_L["Clear Log"] = true
     GRM_L["{name} KICKED {name2} from the Guild!"] = true
     GRM_L["kicked"] = true
-    GRM_L["{name} has Left the guild"] = true
     GRM_L["{name} has BANNED {name2} and all linked alts from the guild!"] = true
     GRM_L["{name} has BANNED {name2} from the guild!"] = true
     GRM_L["Reason Banned:"] = true
-    GRM_L["has Left the guild"] = true                                      -- Context: PlayerName "has left the guild"
-    GRM_L["ALTS IN GUILD:"] = true                                          -- Context: This appears If a person leaves the guild and there are still alts in the guild. It is like - "ALTS IN GUILD: Arkaan, Chris, Matt, and 4 others.""
+    GRM_L["{name} has Left the guild"] = true
+    GRM_L["has Left the guild"] = true    -- Context: PlayerName "has left the guild"  -- THESE MUST BE EXACT MATCH WITH PREVIOUS LINE (just without the name on this one)
+    GRM_L["ALTS IN GUILD:"] = true    -- Context: This appears If a person leaves the guild and there are still alts in the guild. It is like - "ALTS IN GUILD: Arkaan, Chris, Matt, and 4 others.""
     GRM_L["Player no longer on Server"] = true
     GRM_L["{name} PROMOTED {name2} from {custom1} to {custom2}"] = true
     GRM_L["{name} has been PROMOTED from {custom1} to {custom2}"] = true
     GRM_L["{name} DEMOTED {name2} from {custom1} to {custom2}"] = true
     GRM_L["{name} has been DEMOTED from {custom1} to {custom2}"] = true
-    GRM_L["(+ {num} More)"] = true                                          -- Context: Referencing num of alts if player leaves guild, that are stil in it. Example "ALTS IN GUILD: Christ, Matt, Sarah (and 4 more)"
+    GRM_L["(+ {num} More)"] = true    -- Context: Referencing num of alts if player leaves guild, that are stil in it. Example "ALTS IN GUILD: Christ, Matt, Sarah (+ 4 more)"
     GRM_L["{name} has Been in the Guild {num} Times Before"] = true
     GRM_L["{name} is Returning for the First Time."] = true
-    GRM_L["None Given"] = true                                              -- Context: No reason given for player ban. This is displayed when a player was banned, but the addon users did not input a reason why.
-    GRM_L["WARNING!"] = true                                                -- Context: WARNING - banned player rejoined the guild!
+    GRM_L["None Given"] = true    -- Context: No reason given for player ban. This is displayed when a player was banned, but the addon users did not input a reason why.
+    GRM_L["WARNING!"] = true    -- Context: WARNING - banned player rejoined the guild!
     GRM_L["{name} REJOINED the guild but was previously BANNED!"] = true
     GRM_L["(Invited by: {name})"] = true
     GRM_L["Invited By: {name}"] = true
@@ -142,14 +138,14 @@ GRML.SpanishMX = function()
     GRM_L["Old Guild Rank:"] = true
     GRM_L["Additional Notes:"] = true
     GRM_L["{name} has REINVITED {name2} to the guild"] = true
-    GRM_L["(LVL: {num})"] = true                                            -- Context: LVL means Player Level - so Ex: (LVL: 110)
+    GRM_L["(LVL: {num})"] = true    -- Context: LVL means Player Level - so Ex: (LVL: 110)
     GRM_L["{name} has REJOINED the guild"] = true
     GRM_L["{name} has JOINED the guild!"] = true
     GRM_L["Date Left:"] = true
     GRM_L["{name} has Leveled to {num}"] = true
-    GRM_L["(+{num} levels)"] = true                                         -- Context: Person gained more than one level, hence the plural
-    GRM_L["(+{num} level)"] = true                                          -- Context: Person gains a level, just one level.
-    GRM_L["{name}'s PUBLIC Note: \"{custom1}\" was Added"] = true           -- Of note, the \" in the text here will just appear as " in-game. The \" notation is telling the program not to end the string, but to include quotation
+    GRM_L["(+{num} levels)"] = true    -- Context: Person gained more than one level, hence the plural
+    GRM_L["(+{num} level)"] = true    -- Context: Person gains a level, just one level.
+    GRM_L["{name}'s PUBLIC Note: \"{custom1}\" was Added"] = true    -- Of note, the \" in the text here will just appear as " in-game. The \" notation is telling the program not to end the string, but to include quotation
     GRM_L["{name}'s PUBLIC Note: \"{custom1}\" was Removed"] = true
     GRM_L["{name}'s PUBLIC Note: \"{custom1}\" to \"{custom2}\""] = true    -- Context: "Arkaan's PUBLIC Note: "ilvl 920" to "Beast Mode ilvl 960""  -- Changing of the note. custom1 = old note, custom2 = new note
     GRM_L["{name}'s OFFICER Note: \"{custom1}\" was Added"] = true
@@ -159,35 +155,37 @@ GRML.SpanishMX = function()
     GRM_L["{name} has Name-Changed to {name2}"] = true
     GRM_L["{name} has Come ONLINE after being INACTIVE for {num}"] = true
     GRM_L["{name} has been OFFLINE for {num}. Kick Recommended!"] = true
-    GRM_L["({num} ago)"] = true                                             -- Context: (5 minutes ago) or (5 months 24 days ago) -- the {num} will automatically include the time-passed date.
+    GRM_L["({num} ago)"] = true    -- Context: (5 minutes ago) or (5 months 24 days ago) -- the {num} will automatically include the time-passed date.
     GRM_L["{name}'s Guild has Name-Changed to \"{name2}\""] = true
     GRM_L["Promotions"] = true
     GRM_L["Demotions"] = true
 
     -- EVENTS WINDOW
-    GRM_L["EVENTS"] = true                                          -- Events tab
+    GRM_L["EVENTS"] = true    -- Events tab
+    GRM_L["{name}'s Anniversary!"] = true
+    GRM_L["{name}'s Birthday!"] = true
+    GRM_L["No Calendar Events to Add"] = true
     GRM_L["Event Calendar Manager"] = true
     GRM_L["Event:"] = true
     GRM_L["Description:"] = true
     GRM_L["Add to\nCalendar"] = true
     GRM_L["Ignore Event"] = true
     GRM_L["No Player Event Has Been Selected"] = true
-    GRM_L["Event Added to Calendar: {custom1}"] = true              -- Custom1 = the title of the event, like "Arkaan's Anniversary"
+    GRM_L["Event Added to Calendar: {custom1}"] = true    -- Custom1 = the title of the event, like "Arkaan's Anniversary"
     GRM_L["Please Select Event to Add to Calendar"] = true
-    GRM_L["No Calendar Events to Add"] = true
     GRM_L["{name}'s event has already been added to the calendar!"] = true
     GRM_L["Please wait {num} more seconds to Add Event to the Calendar!"] = true
     GRM_L["{name}'s Event Removed From the Queue!"] = true
     GRM_L["Full Description:"] = true
 
     -- BAN WINDOW
-    GRM_L["BAN LIST"] = true                                        -- Ban List Tab
+    GRM_L["BAN LIST"] = true    -- Ban List Tab
     GRM_L["Reason Banned?"] = true
-    GRM_L["Click \"YES\" When Done"] = true                         -- Of note, the \" is how you notate for quotations to actually appear. Adjust as needed
+    GRM_L["Click \"YES\" When Done"] = true    -- Of note, the \" is how you notate for quotations to actually appear. Adjust as needed
     GRM_L["Select a Player"] = true
     GRM_L["Player Selected"] = true
     GRM_L["{name}(Still in Guild)"] = true
-    GRM_L["(Still in Guild)"] = true                                -- same as previous, just formatting simplicity...
+    GRM_L["(Still in Guild)"] = true    -- same as previous, just formatting simplicity...
     GRM_L["No Ban Reason Given"] = true
     GRM_L["Total Banned:"] = true
     GRM_L["Rank"] = true
@@ -202,12 +200,12 @@ GRML.SpanishMX = function()
     GRM_L["Submit Ban"] = true
     GRM_L["Confirm"] = true
     GRM_L["Cancel"] = true
-    GRM_L["Add"] = true                                         -- Context: "Add" player to ban list
+    GRM_L["Add"] = true    -- Context: "Add" player to ban list
     GRM_L["Confirm Ban for the Following Player?"] = true
-    GRM_L["Please Enter a Valid Player Name"] = true            -- Player Name
-    GRM_L["Please Enter a Valid Server Name"] = true            -- Server Name
+    GRM_L["Please Enter a Valid Player Name"] = true    -- Player Name
+    GRM_L["Please Enter a Valid Server Name"] = true    -- Server Name
     GRM_L["Please Select a Player to Unban!"] = true
-    GRM_L["{name} - Ban List"] = true                           -- Context: "GuildName - Ban List"
+    GRM_L["{name} - Ban List"] = true    -- Context: "GuildName - Ban List"
     GRM_L["No Reason Given"] = true
 
     -- ADDON USERS WINDOW
@@ -222,7 +220,7 @@ GRML.SpanishMX = function()
     GRM_L["ONE Person is Online. Recommend It!"] = true
     GRM_L["{num} others are Online! Recommend It!"] = true
     GRM_L["GRM Sync Info"] = true
-    GRM_L["Ver: {custom1}"] = true                                  -- Context:  Ver: R1.125  - Ver is short for Version
+    GRM_L["Ver: {custom1}"] = true    -- Context:  Ver: R1.125  - Ver is short for Version
     GRM_L["Name:"] = true
     GRM_L["Version"] = true
     GRM_L["Sync"] = true
@@ -239,13 +237,13 @@ GRML.SpanishMX = function()
     GRM_L["Centers all Windows"] = true
     GRM_L["Slash command info"] = true
     GRM_L["Resets ALL data"] = true
-    GRM_L["Report addon ver"] = true                                    -- Ver is short for Version
+    GRM_L["Report addon ver"] = true    -- Ver is short for Version
     GRM_L["Resets Guild data"] = true
     GRM_L["Show at Logon"] = true
     GRM_L["Only Show if Log Changes"] = true
 
     -- This do need to be translated still
-    GRM_L["Before Scan Timer"] = "Scan for Changes Every"                  -- Context: "Scan for Changes Every 10 Seconds" -- There will be a number added here and may require custom positioning, so please provide full statement and Arkaan will allign
+    GRM_L["Before Scan Timer"] = "Scan for Changes Every"    -- Context: "Scan for Changes Every 10 Seconds" -- There will be a number added here and may require custom positioning, so please provide full statement and Arkaan will allign
     GRM_L["After Scan Timer"] = "Seconds"
     GRM_L["Before Inactive Timer"] = "Report Inactive Return if Player Offline"
     GRM_L["After Inactive Timer"] = "Days"
@@ -255,17 +253,17 @@ GRML.SpanishMX = function()
     GRM_L["Please choose a scan interval {num} seconds or higher!"] = true
     GRM_L["{num} is too Low!"] = true
     GRM_L["The Current Lvl Cap is {num}."] = true
-    GRM_L["Kick Inactive Player Reminder at"] = true        -- Context: "Kick Inactive Player Reminder at X Months" - Again, allignment will need to be adjusted for options UI, so please post
+    GRM_L["Kick Inactive Player Reminder at"] = true    -- Context: "Kick Inactive Player Reminder at X Months" - Again, allignment will need to be adjusted for options UI, so please post
     GRM_L["Please choose a month between 1 and 999"] = true
     GRM_L["Please choose a month between 0 and 999"] = true
-    GRM_L["Sync BAN List With Guildies at Rank"] = true     -- Context: "Sync Ban List with Guildies at Rank [DROPDOWNMENU OF RANKS] or Higher" - Please show where dropdown menu should be pinned
-    GRM_L["or Higher"] = true                               -- Context: Look at the above statement. Show where this needs to go in regards to dropdown menu of rank selection in Options
+    GRM_L["Sync BAN List With Guildies at Rank"] = true    -- Context: "Sync Ban List with Guildies at Rank [DROPDOWNMENU OF RANKS] or Higher" - Please show where dropdown menu should be pinned
+    GRM_L["or Higher"] = true    -- Context: Look at the above statement. Show where this needs to go in regards to dropdown menu of rank selection in Options
     GRM_L["Restore Defaults"] = true
     GRM_L["Please choose between 1 and 180 days!"] = true
-    GRM_L["Announce Events"] = true                         -- Context: "Announce Events X number of days in advance" -- the X is the editbox to modify number of days. Please include the location of where to pin that.
+    GRM_L["Announce Events"] = true    -- Context: "Announce Events X number of days in advance" -- the X is the editbox to modify number of days. Please include the location of where to pin that.
     GRM_L["Days in Advance"] = true
     GRM_L["Add Events to Calendar"] = true
-    GRM_L["SYNC Changes With Guildies at Rank"] = true      -- Context: at Rank [DROPDOWNRANKSELECTION] or Higher. - Please note where to place dropdown box in the position of the sentence.
+    GRM_L["SYNC Changes With Guildies at Rank"] = true    -- Context: at Rank [DROPDOWNRANKSELECTION] or Higher. - Please note where to place dropdown box in the position of the sentence.
     GRM_L["Reactivating Data SYNC with Guildies..."] = true
     GRM_L["Deactivating Data SYNC with Guildies..."] = true
     GRM_L["Display Sync Update Messages"] = true
@@ -278,24 +276,24 @@ GRML.SpanishMX = function()
     GRM_L["Name Change"] = true
     GRM_L["Rank Renamed"] = true
     GRM_L["Event Announce"] = true
-    GRM_L["Left"] = true                        -- Context: As in, "Left" the guild...
+    GRM_L["Left"] = true    -- Context: As in, "Left" the guild...
     GRM_L["Recommendations"] = true
     GRM_L["Banned"] = true
-    GRM_L["To Chat:"] = true                    -- Context: "To Chat Message frame -- in regards to announcing events like when a player leveled"
-    GRM_L["To Log:"] = true                     -- Context: To show it in the guild log.
+    GRM_L["To Chat:"] = true    -- Context: "To Chat Message frame -- in regards to announcing events like when a player leveled"
+    GRM_L["To Log:"] = true    -- Context: To show it in the guild log.
     GRM_L["Display Changes"] = true
 
     -- AUDIT WINDOW
-    GRM_L["AUDIT"] = true                                               -- Audit Tab name
+    GRM_L["AUDIT"] = true    -- Audit Tab name
     GRM_L["No Date Set"] = true
     GRM_L["Main"] = true
     GRM_L["Main or Alt?"] = true
     GRM_L["Alt"] = true
-    GRM_L["Total Incomplete: {num} / {custom1}"] = true                 -- Context: Total incomplete: 50 / 100    (50 out of 100)
-    GRM_L["Mains:\n{num}"] = true                                        -- Context: Number of "main" toons
+    GRM_L["Total Incomplete: {num} / {custom1}"] = true    -- Context: Total incomplete: 50 / 100    (50 out of 100)
+    GRM_L["Mains:\n{num}"] = true    -- Context: Number of "main" toons
     GRM_L["Unique Accounts:\n{num}"] = true
-    GRM_L["All Complete"] = true                                        -- Context: All dates have been added and are known, thus it states it is "All Complete"
-    GRM_L["Set Incomplete to Unknown"] = true                           -- Context: Implied to set ALL incomplete to unknown
+    GRM_L["All Complete"] = true    -- Context: All dates have been added and are known, thus it states it is "All Complete"
+    GRM_L["Set Incomplete to Unknown"] = true    -- Context: Implied to set ALL incomplete to unknown
     GRM_L["Clear All Unknown"] = true
     GRM_L["Please Wait {num} more Seconds"] = true
     GRM_L["Guild Data Audit"] = true
@@ -307,8 +305,8 @@ GRML.SpanishMX = function()
 
     -- ADDON SYSTEM MESSAGES
     GRM_L["Guild Roster Manager"] = true
-    GRM_L["GRM:"] = true                                                                -- Abbreviation for "Guild Roster Manager"
-    GRM_L["(Ver:"] = true                                                               -- Ver: is short for Version:
+    GRM_L["GRM:"] = true    -- Abbreviation for "Guild Roster Manager"
+    GRM_L["(Ver:"] = true    -- Ver: is short for Version:
     GRM_L["GRM Updated:"] = true
     GRM_L["Configuring Guild Roster Manager for {name} for the first time."] = true
     GRM_L["Notification Set:"] = true
@@ -326,8 +324,8 @@ GRML.SpanishMX = function()
     GRM_L["SYNC is currently not possible! Unable to Sync with guildies when guild chat is restricted."] = true
     GRM_L["Manual Scan Complete"] = true
     GRM_L["Analyzing guild for the first time..."] = true
-    GRM_L["Building Profiles on ALL \"{name}\" members"] = true                 -- {name} will be the Guild Name, for context
-    GRM_L["NOTIFICATION:"] = true                                               -- Context:  "Notification: Player is no longer AFK"
+    GRM_L["Building Profiles on ALL \"{name}\" members"] = true    -- {name} will be the Guild Name, for context
+    GRM_L["NOTIFICATION:"] = true    -- Context:  "Notification: Player is no longer AFK"
     GRM_L["{name} is now ONLINE!"] = true
     GRM_L["{name} is now OFFLINE!"] = true
     GRM_L["{name} is No Longer AFK or Busy!"] = true
@@ -355,8 +353,8 @@ GRML.SpanishMX = function()
     GRM_L["Really Clear All Guild Saved Data?"] = true
     GRM_L["Yes!"] = true
     GRM_L["Ban Player?"] = true
-    GRM_L["Ban the Player's {num} alts too?"] = true      -- Plural number of alts
-    GRM_L["Ban the Player's {num} alt too?"] = true     -- Singular number of alts, just 1
+    GRM_L["Ban the Player's {num} alts too?"] = true    -- Plural number of alts
+    GRM_L["Ban the Player's {num} alt too?"] = true    -- Singular number of alts, just 1
     GRM_L["Please Click \"Yes\" to Ban the Player!"] = true
 
     -- Sync Messages
@@ -388,21 +386,21 @@ GRML.SpanishMX = function()
     GRM_L["Please choose a VALID character to set as an Alt"] = true
     GRM_L["Please choose a character to set as alt."] = true
     GRM_L["GRM ERROR:"] = true
-    GRM_L["Com Message too large for server"] = true                    -- Context: "Com message" is short-hand for "Communications message" - this is a technical error on syncing data.
+    GRM_L["Com Message too large for server"] = true    -- Context: "Com message" is short-hand for "Communications message" - this is a technical error on syncing data.
     GRM_L["Prefix:"] = true
-    GRM_L["Msg:"] = true                                                -- Context: Msg is short for Message
-    GRM_L["Unable to register prefix > 16 characters: {name}"] = true   -- Context: The {name} is the string code for the prefix. This is for debugging.
+    GRM_L["Msg:"] = true    -- Context: Msg is short for Message
+    GRM_L["Unable to register prefix > 16 characters: {name}"] = true    -- Context: The {name} is the string code for the prefix. This is for debugging.
 
     --SLASH COMMANDS
     -- These are generally written in general shorthand. The original commands will ALWAYS work, but if there is one that makes more sense in your language, please feel free to modify
-    GRM_L["clearall"] = true                        -- Context: In regards, "Clear All" saved data account wide
-    GRM_L["clearguild"] = true                      -- Context: In regards, "Clear All" saved data from ONLY the current guild.
-    GRM_L["hardreset"] = true                       -- Context: In regards, "Hard Reset" ALL data account wide, including wiping player settings
-    GRM_L["help"] = true                            -- Context: "help" with info on the how to use addon
-    GRM_L["version"] = true                         -- Context: "version" of the addon
-    GRM_L["center"] = true                          -- Context: "center" the movable addon window back to center of screen
-    GRM_L["sync"] = true                            -- Context: "sync" the data between players one time now.
-    GRM_L["scan"] = true                            -- Context: "scan" for guild roster changes one time now.
+    GRM_L["clearall"] = true    -- Context: In regards, "Clear All" saved data account wide
+    GRM_L["clearguild"] = true    -- Context: In regards, "Clear All" saved data from ONLY the current guild.
+    GRM_L["hardreset"] = true    -- Context: In regards, "Hard Reset" ALL data account wide, including wiping player settings
+    GRM_L["help"] = true    -- Context: "help" with info on the how to use addon
+    GRM_L["version"] = true    -- Context: "version" of the addon
+    GRM_L["center"] = true    -- Context: "center" the movable addon window back to center of screen
+    GRM_L["sync"] = true    -- Context: "sync" the data between players one time now.
+    GRM_L["scan"] = true    -- Context: "scan" for guild roster changes one time now.
 
     -- CLASSES
     GRM_L["Deathknight"] = "Caballero de la Muerte"
@@ -419,7 +417,7 @@ GRML.SpanishMX = function()
     GRM_L["Warrior"] = "Guerrero"
 
     -- TIME AND DATES
-    GRM_L["1 Mar"] = "1 mar"                           -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
+    GRM_L["1 Mar"] = "1 mar"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
     -- Full Month Name
     GRM_L["January"] = "enero"
     GRM_L["February"] = "febrero"
@@ -438,7 +436,7 @@ GRML.SpanishMX = function()
     GRM_L["Feb"] = "feb"
     GRM_L["Mar"] = "mar"
     GRM_L["Apr"] = "abr"
-    GRM_L["May"] = "may"
+    -- GRM_L["May"] = true  -- Duplicate
     GRM_L["Jun"] = "jun"
     GRM_L["Jul"] = "jul"
     GRM_L["Aug"] = "ago"
@@ -457,11 +455,11 @@ GRML.SpanishMX = function()
     GRM_L["Day"] = true
     GRM_L["Months"] = true
     GRM_L["Month"] = true
-    GRM_L["HourBreak"] = ":"            -- Context, in English, and many languages, 11am = 11:00 -- or in French, 11h00   - the hour break is the ":" or the "h"
+    GRM_L["HourBreak"] = ":"    -- Context, in English, and many languages, 11am = 11:00 -- or in French, 11h00   - the hour break is the ":" or the "h"
 
     GRM_L["am"] = true
     GRM_L["pm"] = true
-    GRM_L["24HR_Notation"] = "";        -- if someone is using 24hr time notation in your country, instead of 12hr, how do you notate it? In English, there is no am/pm (though "hours" is technically right, but unnecessary)
+    GRM_L["24HR_Notation"] = "";    -- if someone is using 24hr time notation in your country, instead of 12hr, how do you notate it? In English, there is no am/pm (though "hours" is technically right, but unnecessary)
 
     GRM_L["{num} year"] = true
     GRM_L["{num} years"] = true
@@ -478,34 +476,34 @@ GRML.SpanishMX = function()
     GRM_L["{num} hr"] = true
     GRM_L["{num} hrs"] = true
     GRM_L["< 1 hour"] = true
-    GRM_L["{num} {custom1}"] = true     -- Context: This is a placeholder for ANY generic time data -- Ex:  "1 year" or "15 months" - The translation is set this is just to set the orientation of the number properly.
+    GRM_L["{num} {custom1}"] = true    -- Context: This is a placeholder for ANY generic time data -- Ex:  "1 year" or "15 months" - The translation is set this is just to set the orientation of the number properly.
 
     -- MISC Punctuation
-    GRM_L[","] = true                               -- I know in some Asia languages, a comma is not used, but something similar, for example.
+    GRM_L[","] = true    -- I know in some Asia languages, a comma is not used, but something similar, for example.
 
     -- Updates 1.126
     GRM_L["General"] = true
     GRM_L["General:"] = true
     GRM_L["Scan"] = true
     GRM_L["Help"] = true
-    GRM_L["UI"] = true                              -- UI for User Interface. Abbreviation for changing custom UI featuers, like coloring of <M> main
-    GRM_L["Officer"] = true                         -- as in, "Officer" rank
+    GRM_L["UI"] = true    -- UI for User Interface. Abbreviation for changing custom UI featuers, like coloring of <M> main
+    GRM_L["Officer"] = true    -- as in, "Officer" rank
     GRM_L["Open Addon Window"] = true
     GRM_L["Sync Addon Settings on All Alts in Same Guild"] = true
     GRM_L["Show Minimap Button"] = true
     GRM_L["Player is Not Currently in a Guild"] = true
     -- tooltips
-    GRM_L["|CFFE6CC7FClick|r to open GRM"] = true                           -- Please maintain the color coding
-    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = true                -- for the Options slider tooltip
+    GRM_L["|CFFE6CC7FClick|r to open GRM"] = true    -- Please maintain the color coding
+    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = true    -- for the Options slider tooltip
     GRM_L["|CFFE6CC7FRight-Click|r to Set Notification of Status Change"] = true
     -- tooltip end
     GRM_L["GRM"] = true
-    GRM_L["Include Unknown as Incomplete"] = true                           -- Context: Unknown in the Audit Tab will be hidden if filtering out complete players
+    GRM_L["Include Unknown as Incomplete"] = true    -- Context: Unknown in the Audit Tab will be hidden if filtering out complete players
     GRM_L["You Do Not Have Permission to Add Events to Calendar"] = true
     GRM_L["Please Select Which Join Date to Sync"] = true
     GRM_L["Sync All Alts to {name}'s Join Date"] = true
     GRM_L["Sync All Alts to the Earliest Join Date: {name}"] = true
-    GRM_L["Sync All Alts to {name}'s |cffff0000(main)|r Join Date"] = true  -- The coloring ensures that "(main)" maintains the RED color. Please keep it consistent if relevant to your language.
+    GRM_L["Sync All Alts to {name}'s |cffff0000(main)|r Join Date"] = true    -- The coloring ensures that "(main)" maintains the RED color. Please keep it consistent if relevant to your language.
     GRM_L["Join Date of All Alts is Currently Synced"] = true
 
     -- Update 1.130
@@ -526,7 +524,7 @@ GRML.SpanishMX = function()
     GRM_L["None"] = true
     GRM_L["Restore"] = true
     GRM_L["Set Backup"] = true
-    GRM_L["Memory Usage: {num} MB"] = true          -- MB references the number of MegaBytes of memory used.
+    GRM_L["Memory Usage: {num} MB"] = true    -- MB references the number of MegaBytes of memory used.
 
     -- Update 1.137
     GRM_L["GRM: Unable to Create Backup for a Guild With Unknown Creation Date! Log into that guild on any alt to update old database."] = true
@@ -538,7 +536,7 @@ GRML.SpanishMX = function()
     GRM_L["Player Cannot Purge the Guild Data they are Currently In!!!"] = true
     GRM_L["To reset your current guild data type '/grm clearguild'"] = true
     GRM_L["Click Here to Remove all traces of this guild, or hit ESC"] = true
-    GRM_L["{name} has been removed from the database."] = true              -- The Guild Name has been removed from the database
+    GRM_L["{name} has been removed from the database."] = true    -- The Guild Name has been removed from the database
 
     -- update 1.141
     GRM_L["Only Restrict Incoming Player Data to Rank Threshold, not Outgoing"] = true
@@ -559,7 +557,7 @@ GRML.SpanishMX = function()
     GRM_L["Export Log"] = true
     GRM_L["Clear Lines:"] = true
     GRM_L["Enable Ctrl-Shift-Click Line Removal"] = true
-    GRM_L["To"] = true                                      -- Clear Lines:  50 To 100     -- It stands between 2 edit boxes as its own fontstring, so work with that.
+    GRM_L["To"] = true    -- Clear Lines:  50 To 100     -- It stands between 2 edit boxes as its own fontstring, so work with that.
     GRM_L["Confirm Clear"] = true
     GRM_L["Please Select Range of Lines from the Log You Wish to Remove"] = true
     GRM_L["Please put the lowest number in the first box"] = true
@@ -568,7 +566,7 @@ GRML.SpanishMX = function()
     GRM_L["Enabling Line Numbers... Please choose within the given range"] = true
     GRM_L["Ctrl-C to Copy <> Ctrl-P to Paste <> Ctrl-A to Select All"] = true
     GRM_L["Language:"] = true
-    GRM_L["{num} phrases still need translation to {name}"] = true                  -- Ex: 300 phrases still need translation to German
+    GRM_L["{num} phrases still need translation to {name}"] = true    -- Ex: 300 phrases still need translation to German
 
     -- update 1.145
     GRM_L["You currently are at {num} non-Battletag friends. To fully take advantage of all of GRM features, please consider clearing some room."] = true
@@ -588,8 +586,8 @@ GRML.SpanishMX = function()
     GRM_L["Custom Notes:"] = true
     GRM_L["GRM Debugging Enabled."] = true
     GRM_L["GRM Debugging Disabled."] = true
-    GRM_L["Please type \"/grm debug 10\" to report 10 events (or any number)"] = true        -- Please keep the \"/grm debug 10)\" in-tact for slash command to work
-    GRM_L["Format: \"/grm debug 10\""] = true                                                                  -- "" Likewise
+    GRM_L["Please type \"/grm debug 10\" to report 10 events (or any number)"] = true    -- Please keep the \"/grm debug 10)\" in-tact for slash command to work
+    GRM_L["Format: \"/grm debug 10\""] = true    -- "" Likewise
     GRM_L["Error: Debug Command not recognized."] = true
     GRM_L["You may want to temporarily disable SYNC in the options if you are debugging another feature."] = true
     GRM_L["Sync Custom Notes"] = true
@@ -630,8 +628,6 @@ GRML.SpanishMX = function()
     -- R1.1500
     GRM_L["Unique accounts pull from the server is known to be faulty"] = true
     GRM_L["Use only as an estimate."] = true
-    GRM_L["{name}'s Anniversary!"] = true
-    GRM_L["{name}'s Birthday!"] = true
     GRM_L["Add Upcoming Events to the Calendar"] = true
     GRM_L["Player rank unable to add events to calendar"] = true
     GRM_L["Anniversaries, Birthdays, and Other Events can be added with permission"] = true
@@ -652,39 +648,39 @@ GRML.SpanishMX = function()
     GRM_L["A new rank has been added to the guild!"] = true
     GRM_L["{num} new ranks have been added to the guild!"] = true
     GRM_L["The guild has removed a rank!"] = true
-    GRM_L["{num} guild ranks have been removed!" ] = true
+    GRM_L["{num} guild ranks have been removed!"] = true
     GRM_L["Edit Ban"] = true
     GRM_L["Please Select a Player to Edit their Ban!"] = true
     GRM_L["Update Ban"] = true
     GRM_L["{name}'s Ban Info has Been Updated!"] = true
 
     -- R1.1530
-    GRM_L["{name} plays the {custom1} class, not {custom2}."] = true             -- Example: Arkaan plays the Hunter class, not Paladin.
+    GRM_L["{name} plays the {custom1} class, not {custom2}."] = true    -- Example: Arkaan plays the Hunter class, not Paladin.
     GRM_L["{num} Items Updated"] = true
     GRM_L["You Currently Have Disabled Adding Events to Calendar"] = true
 
     -- R1.20
-    GRM_L["|CFFE6CC7FHold Shift|r to view more alt details."] = true                -- "Hold Shift to view more alt details" is the phrase, but the |CFF|r is the text coloring hex code. Please keep it in there on the keyboard command coloring
+    GRM_L["|CFFE6CC7FHold Shift|r to view more alt details."] = true    -- "Hold Shift to view more alt details" is the phrase, but the |CFF|r is the text coloring hex code. Please keep it in there on the keyboard command coloring
     GRM_L["|CFFE6CC7FClick|r to view more alt details."] = true
-    GRM_L["{custom1} to keep alt details open."] = true               -- The same can be said here. ^^
-    GRM_L["|CFFE6CC7FClick|r to flip player name ordering"] = true                  -- and the reset...
+    GRM_L["{custom1} to keep alt details open."] = true    -- The same can be said here. ^^
+    GRM_L["|CFFE6CC7FClick|r to flip player name ordering"] = true    -- and the reset...
     GRM_L["|CFFE6CC7FClick|r to sort Join Dates by Newest"] = true
     GRM_L["|CFFE6CC7FClick|r to sort Join Dates by Oldest"] = true
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Newest"] = true
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Oldest"] = true
     GRM_L["|CFFE6CC7FClick|r to sort all Mains first"] = true
     GRM_L["|CFFE6CC7FClick|r to sort all Alts first."] = true
-    GRM_L["{name}'s Alts"] = true                                   -- Like "Arkaan's Alts"
+    GRM_L["{name}'s Alts"] = true    -- Like "Arkaan's Alts"
     GRM_L["GRM window will open when combat ends."] = true
 
     -- R1.24
     GRM_L["This also will change the <Alt> format to match"] = true
-    GRM_L["M"] = true                                           -- Of note, the "M" is short for "Main" and this is the reference to the main tag on alts in guild chat. For use in the Main tagging <M> (M) etc...
+    GRM_L["M"] = true    -- Of note, the "M" is short for "Main" and this is the reference to the main tag on alts in guild chat. For use in the Main tagging <M> (M) etc...
     GRM_L["A"] = true
 
     -- R1.25
-    GRM_L["Include \"Joined:\" tag with the date."] = true                                          -- the \" is so you include the qutoations in the actual text. You need them or it closes the phrase.
-    GRM_L["GRM Auto-Detect! {name} has joined the guild and will be set as Main"] = true            -- Main auto-detect message
+    GRM_L["Include \"Joined:\" tag with the date."] = true    -- the \" is so you include the qutoations in the actual text. You need them or it closes the phrase.
+    GRM_L["GRM Auto-Detect! {name} has joined the guild and will be set as Main"] = true    -- Main auto-detect message
 
     -- R1.26
     GRM_L["Click to Disable Sync of Custom Note"] = true
@@ -703,7 +699,7 @@ GRML.SpanishMX = function()
     GRM_L["Hard reset of ALL GRM data, account-wide. Game will reload!"] = true
     GRM_L["Only recommend to kick if all player linked alts exceed max time"] = true
     GRM_L["Your Guild Leader Has Set Sync Restrictions to {name} or Higher"] = true
-    GRM_L["Unable to Change Rank. Guild Leader has set restriction to {name} or higher"] = true     -- Like Initiate or higher
+    GRM_L["Unable to Change Rank. Guild Leader has set restriction to {name} or higher"] = true    -- Like Initiate or higher
     GRM_L["Unable to Change Rank. Guild Leader has set restriction level."] = true
     GRM_L["Force Settings with Guild Info Tags"] = true
     GRM_L["Database Still Loading. GRM will open automatically when finished."] = true
@@ -712,8 +708,8 @@ GRML.SpanishMX = function()
     GRM_L["The highlighted character is not valid for messages. Please remove."] = true
     GRM_L["Not all characters are valid. Please remove any non-text characters."] = true
     GRM_L["Kick macro created. Press \"CTRL-SHIFT-K\" to kick all of {name}'s alts"] = true
-    GRM_L["Kick the Player's {num} alts too?"] = true       -- Plural
-    GRM_L["Kick the Player's {num} alt too?"] = true        -- Not Plural  - "Kick the Player's 1 alt too?"
+    GRM_L["Kick the Player's {num} alts too?"] = true    -- Plural
+    GRM_L["Kick the Player's {num} alt too?"] = true    -- Not Plural  - "Kick the Player's 1 alt too?"
     GRM_L["Ban and Kick the Player's {num} alts too?"] = true
     GRM_L["Ban and Kick the Player's {num} alt too?"] = true
 
@@ -721,7 +717,7 @@ GRML.SpanishMX = function()
     GRM_L["Sync With {name} is Complete..."] = true
     GRM_L["|CFFE6CC7FLeft-Click|r and drag to move this button."] = true
     GRM_L["{custom1} and drag to move this button anywhere."] = true
-    GRM_L["MOTD:"] = true       -- Message Of The Day = M.O.T.D = MOTD -
+    GRM_L["MOTD:"] = true    -- Message Of The Day = M.O.T.D = MOTD -
     GRM_L["minimap"] = true
 
     -- R1.31
@@ -741,13 +737,13 @@ GRML.SpanishMX = function()
     GRM_L["Show Guild Member Birthdays"] = true
     GRM_L["Set Birthday"] = true
     GRM_L["Edit Birthday"] = true
-    GRM_L["Remove Date"] = true             -- Clear Birthday shorthand
+    GRM_L["Remove Date"] = true    -- Clear Birthday shorthand
     GRM_L["Birthday"] = true
     GRM_L["Only Announce Birthdays and Anniversaries if Listed as 'Main'"] = true
-    GRM_L["{name} will be celebrating {num} year in the Guild!"] = true            -- {custom1} will reference the DATE. Ex: "Arkaan will be celebrating 1 year in the Guild! ( 1 May )" - SINGULAR
-    GRM_L["{name} will be celebrating {num} years in the Guild!"] = true           -- Same thing but PLURAL - "years" in stead of "year"
+    GRM_L["{name} will be celebrating {num} year in the Guild!"] = true    -- {custom1} will reference the DATE. Ex: "Arkaan will be celebrating 1 year in the Guild! ( 1 May )" - SINGULAR
+    GRM_L["{name} will be celebrating {num} years in the Guild!"] = true    -- Same thing but PLURAL - "years" in stead of "year"
     GRM_L["No player's currently available to sync {name}'s Guild Data..."] = true
-    GRM_L["{name} has set {name2}'s Birthday: {custom1}"] = true                   -- custom note is the date like "12 Dec"
+    GRM_L["{name} has set {name2}'s Birthday: {custom1}"] = true    -- custom note is the date like "12 Dec"
     GRM_L["{name}'s Birthday has been set: {custom1}"] = true
 
     -- R1.34
@@ -761,13 +757,13 @@ GRML.SpanishMX = function()
     GRM_L["No player was found to have that birthday."] = true
 
     -- R1.35
-    GRM_L["Your Guild Leader Has Set Join Dates to only be added to the {name}"] = true         -- The {name} will be the "Officer note" or "Public Note" or "Custom Note"  set, based on their settings...
+    GRM_L["Your Guild Leader Has Set Join Dates to only be added to the {name}"] = true    -- The {name} will be the "Officer note" or "Public Note" or "Custom Note"  set, based on their settings...
     GRM_L["Warning - Global Controls:"] = true
     GRM_L["Sync Restrictions Globally Changed to {name} or Higher"] = true
     GRM_L["BAN Sync Restrictions Globally Changed to {name} or Higher"] = true
     GRM_L["CUSTOM NOTE Sync Restrictions Globally Changed to {name} or Higher"] = true
     GRM_L["Join Dates Globally Changed to only be added to the {name}"] = true
-    GRM_L["Unable to Modify. Global setting is set to the {name}"] = true                           -- The {name} will be the "Officer note" or "Public Note" or "Custom Note"  set, based on their settings...
+    GRM_L["Unable to Modify. Global setting is set to the {name}"] = true    -- The {name} will be the "Officer note" or "Public Note" or "Custom Note"  set, based on their settings...
 
     -- R1.37
     GRM_L["No Action Configured"] = true
@@ -778,7 +774,7 @@ GRML.SpanishMX = function()
 
     -- R1.39
     GRM_L["Only Report if there are no Active Alts in the Group"] = true
-    GRM_L["Level Filter Minimum:"] = true                                -- As in player level
+    GRM_L["Level Filter Minimum:"] = true    -- As in player level
     GRM_L["Report Milestones:"] = true
     GRM_L["Report Level Up Changes"] = true
     GRM_L["Reporting:"] = true
@@ -790,26 +786,26 @@ GRML.SpanishMX = function()
     GRM_L["{name} has Updated {name2}'s BAN and also BANNED all linked alts from the guild!"] = true
     GRM_L["One moment, GRM is still being configured."] = true
     GRM_L["Player Was Banned By: {name}"] = true
-    GRM_L["|cffff0000WARNING!!!|r {num} BANNED players are currently in the guild."] = true     -- plural
-    GRM_L["|cffff0000WARNING!!!|r {num} BANNED player is currently in the guild."] = true        -- Singular  -- please keep the color coding... this keeps the Warning in red
+    GRM_L["|cffff0000WARNING!!!|r {num} BANNED players are currently in the guild."] = true    -- plural
+    GRM_L["|cffff0000WARNING!!!|r {num} BANNED player is currently in the guild."] = true    -- Singular  -- please keep the color coding... this keeps the Warning in red
 
     -- R1.41
     GRM_L["Auto-Focus the search box"] = true
-    GRM_L["This will skip the first time if set to load on logon"] = true  -- Referring to the auto-focusing on the search box, this is a tooltip helper
+    GRM_L["This will skip the first time if set to load on logon"] = true    -- Referring to the auto-focusing on the search box, this is a tooltip helper
     GRM_L["Please enter a valid level between 1 and {num}"] = true
     GRM_L["Player's Main: {name}"] = true
 
     -- R1.43
     GRM_L["One moment, requesting additional details on {name} from the server. Ban List will soon update."] = true
     GRM_L["Unable to identify {name}. Ensure your spelling is accurate and the correct realm is selected!"] = true
-    GRM_L["(Unable to Identify)"] = true                                                                    -- As in, unable to identify on the server, they possibly server transferred off but are still on ban list
+    GRM_L["(Unable to Identify)"] = true    -- As in, unable to identify on the server, they possibly server transferred off but are still on ban list
     GRM_L["|CFFE6CC7FClick|r to select player class"] = true
     GRM_L["|CFFE6CC7FClick|r to select player's realm."] = true
     GRM_L["All Connected Realms are available to choose."] = true
     GRM_L["{num} players were found to have the same name. Please manually select the player's realm"] = true
     GRM_L["Click or Press TAB to cycle through each step."] = true
     GRM_L["Former and Current Members"] = true
-    GRM_L["No Matches Found. Add a Custom New Player or Match"] = true       -- as in, autocomplete typing matching
+    GRM_L["No Matches Found. Add a Custom New Player or Match"] = true    -- as in, autocomplete typing matching
 
     --1.50
     GRM_L["{name}'s alt grouping has had their Birthday removed by: {name2}"] = true
@@ -828,7 +824,7 @@ GRML.SpanishMX = function()
     GRM_L["kick"] = true
     GRM_L["ban"] = true
     GRM_L["audit"] = true
-    GRM_L["log" ] = true
+    GRM_L["log"] = true
     GRM_L["event"] = true
     GRM_L["events"] = true
     GRM_L["users"] = true
@@ -862,11 +858,11 @@ GRML.SpanishMX = function()
     GRM_L["|CFFE6CC7FShift-Click|r Second Button to Select All In-Between"] = true
     GRM_L["|CFFE6CC7FClick|r to select player"] = true
     GRM_L["Only Show Players With Incomplete Status"] = true
-    GRM_L["{num} Join Dates Need Attention"] = true             -- In other words, "155 join dates need attention" as an example
+    GRM_L["{num} Join Dates Need Attention"] = true    -- In other words, "155 join dates need attention" as an example
     GRM_L["Do you really want to remove the join dates from notes other than the {name}?"] = true
     GRM_L["Do you really want to fix mismatched dates using the note?"] = true
     GRM_L["Do you really want to fix note dates using the saved GRM dates?"] = true
-    GRM_L["Do you really want to add the missing join dates to the {name}?"] = true                     -- add the missing join dates to the default note name - like "... to the Officer Note?"
+    GRM_L["Do you really want to add the missing join dates to the {name}?"] = true    -- add the missing join dates to the default note name - like "... to the Officer Note?"
     GRM_L["Auto-adding join dates to the {name} is disabled. Do you still wish to continue?"] = true    -- Just as above
     GRM_L["There are currently {num} mismatched dates to fix"] = true
     GRM_L["There are currently no mismatched dates that need to be fixed."] = true
@@ -875,7 +871,7 @@ GRML.SpanishMX = function()
     GRM_L["There are currently no dates that need to be removed from incorrect notes"] = true
     GRM_L["There are currently {num} players who have join dates listed in the incorrect note"] = true
     GRM_L["Warning! Your function is extremely limited without officer permissions"] = true
-    GRM_L["Advanced Join Date Tool" ] = true
+    GRM_L["Advanced Join Date Tool"] = true
 
     -- JD tool reasons
     GRM_L["Mismatched dates"] = true
@@ -911,7 +907,7 @@ GRML.SpanishMX = function()
     GRM_L["Unable to create GRM hotkey macro. You currently are at the cap of {num} macros."] = true
 
     -- 1.60
-    GRM_L["Really remove {name} Backup Point?"] = true      -- The {name} is the guildName
+    GRM_L["Really remove {name} Backup Point?"] = true    -- The {name} is the guildName
 
     -- 1.63
     GRM_L["Disabled"] = true
@@ -920,7 +916,7 @@ GRML.SpanishMX = function()
 
     -- 1.64
     GRM_L["Chat Window for All GRM Messages:"] = true
-    GRM_L["\"{name}\" Chat Window\nDo you wish to create it?" ] = true              -- the \n indicates a line break.
+    GRM_L["\"{name}\" Chat Window\nDo you wish to create it?"] = true    -- the \n indicates a line break.
     GRM_L["GRM will automatically send messages to the \"{name}\" window if you close this one."] = true
     GRM_L["Channel Settings Are Character Specific and Will Not Be Sync'd"] = true
 
@@ -940,30 +936,30 @@ GRML.SpanishMX = function()
     GRM_L["Your Guild Leader has changed the Custom Rejoin Tag from \"{name}\" to \"{name2}\""] = true
     GRM_L["Your Guild Leader has set the Custom Rejoin Tag to \"{name}\""] = true
 
-     -- 1.67
+    -- 1.67
     -- Note, lots of plural/singular forms here for just a superior user experience, albeit a bit of extra work
     GRM_L["Kick"] = true
     GRM_L["Promote"] = true
     GRM_L["Demote"] = true
     GRM_L["Macro:"] = true
-    GRM_L["Macro Size: {num}/255"] = true        -- "Macro Size: 242/255"
+    GRM_L["Macro Size: {num}/255"] = true    -- "Macro Size: 242/255"
     GRM_L["Action"] = true
-    GRM_L["Ignored Action:"] = true                 -- As in, the action being ignored, be it kick or promote or demote.
+    GRM_L["Ignored Action:"] = true    -- As in, the action being ignored, be it kick or promote or demote.
     GRM_L["Click to Build Macro"] = true
     GRM_L["No Current Names to Add"] = true
     GRM_L["No Names to Add to the Macro"] = true
     GRM_L["Hot Key: {name}"] = true
     GRM_L["Permissions"] = true
     GRM_L["Player rank change detected, re-checking permissions and rebuilding GRM Macro Tool."] = true
-    GRM_L["Click to remove selected names from the macro"] = true           -- Plural form of statement
-    GRM_L["Click to remove selected name from the macro"] = true            -- Singular form of statement
-    GRM_L["Click to remove selected names from Ignore List"] = true         -- Plural
-    GRM_L["Click to remove selected name from Ignore List"] = true          -- Singular
+    GRM_L["Click to remove selected names from the macro"] = true    -- Plural form of statement
+    GRM_L["Click to remove selected name from the macro"] = true    -- Singular form of statement
+    GRM_L["Click to remove selected names from Ignore List"] = true    -- Plural
+    GRM_L["Click to remove selected name from Ignore List"] = true    -- Singular
     GRM_L["No names selected to remove from macro"] = true
     GRM_L["No names selected to remove from Ignore List"] = true
     GRM_L["Macro is currently empty"] = true
-    GRM_L["{num} players removed from the macro"] = true                    -- plural form of the statement
-    GRM_L["{num} player was removed from the macro"] = true                 -- singular form of the statement
+    GRM_L["{num} players removed from the macro"] = true    -- plural form of the statement
+    GRM_L["{num} player was removed from the macro"] = true    -- singular form of the statement
     GRM_L["{num} players removed from the Ignored List"] = true
     GRM_L["{num} player was removed from Ignore List"] = true
     GRM_L["There are no names currently selected to be removed from the Ignore List."] = true
@@ -993,9 +989,9 @@ GRML.SpanishMX = function()
     GRM_L["Ignored Players Safe From Action"] = true
     GRM_L["Only show players with ignored action"] = true
     GRM_L["No players on Ignore List"] = true
-    GRM_L["No players to select. 1 player filtered"] = true                     -- Singular
-    GRM_L["No players to select. {num} players filtered"] = true                -- Plural
-    GRM_L["There are no names to select. 1 player is filtered"] = true          -- these 2 statements might seem redundant, but often the text on a button is more short hand. This gives a cleaner statement in the chat. Useful for translating in some languages that need a bit more room to be more clear.
+    GRM_L["No players to select. 1 player filtered"] = true    -- Singular
+    GRM_L["No players to select. {num} players filtered"] = true    -- Plural
+    GRM_L["There are no names to select. 1 player is filtered"] = true    -- these 2 statements might seem redundant, but often the text on a button is more short hand. This gives a cleaner statement in the chat. Useful for translating in some languages that need a bit more room to be more clear.
     GRM_L["There are no names to select. {num} players are filtered"] = true
     GRM_L["Really remove selected player from the ignore list?"] = true
     GRM_L["Really remove the {num} selected players from the ignore list?"] = true
@@ -1003,102 +999,102 @@ GRML.SpanishMX = function()
     GRM_L["There are currently no players on the Ignore List"] = true
     GRM_L["Remove all players from Ignore List"] = true
     GRM_L["Ignored Players: {num}"] = true
-    GRM_L["Tool"] = true                                            -- /grm tool
+    GRM_L["Tool"] = true    -- /grm tool
     GRM_L["Macro Tool"] = true
     GRM_L["Macro Tool: {num}"] = true
 
     -- CLASSIC
     GRM_L["Social"] = true
     GRM_L["Roster"] = true
+    GRM_L["roster"] = true
     GRM_L["Feature is disabled in WoW Classic"] = true
-    GRM_L["Feature is disabled in TBC Classic"] = true          -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
-    GRM_L["(Classic)"] = true       -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
+    GRM_L["Feature is disabled in TBC Classic"] = true    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
+    GRM_L["(Classic)"] = true    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
 
     -- 1.69
     GRM_L["Importing dates must be done in a compatible format"] = true
     GRM_L["The date selection in OPTIONS shows all supported"] = true
     GRM_L["Headers, like \"Joined,\" are supported"] = true
-    GRM_L["To confirm or edit the date, open the player window, right click the date, edit, and submit"] = true        --The "!!" tags are the {name}
-    GRM_L["To confirm or edit the date, right click the date, edit, and submit"] = true     -- Slightly shorter explanation if already on player window
+    GRM_L["To confirm or edit the date, open the player window, right click the date, edit, and submit"] = true    --The "!!" tags are the {name}
+    GRM_L["To confirm or edit the date, right click the date, edit, and submit"] = true    -- Slightly shorter explanation if already on player window
     GRM_L["The {name} tag indicates a date must be verified to sync"] = true
 
     -- 1.70
     GRM_L["GRM has errored due to a previous incompatible build with Classic that was enabled. Click YES to reload UI and fix the issue"] = true
-    GRM_L["(Disabled in Classic)"] = true           -- For the Options... rather than removing them all
+    GRM_L["(Disabled in Classic)"] = true    -- For the Options... rather than removing them all
 
     -- 1.73
-    GRM_L["{name} is no longer in the Guild!"] = true       -- There should really be 3 options. They got kicked, they left on their own, or if not found in the event log, they are just no longer in the guild
-    GRM_L["is no longer in the Guild!"] = true              -- THIS MUST MATCH THE PREVIOUS LINE with missing name.
+    GRM_L["{name} is no longer in the Guild!"] = true    -- There should really be 3 options. They got kicked, they left on their own, or if not found in the event log, they are just no longer in the guild
+    GRM_L["is no longer in the Guild!"] = true    -- THIS MUST MATCH THE PREVIOUS LINE with missing name.
     GRM_L["Applying update patches... one moment."] = true
-    GRM_L["Update Complete... {num} patches applied."] = true   -- Plural
-    GRM_L["Update Complete... 1 patch applied."] = true         -- Singular version
-    GRM_L["Disabling will also hide the Birthday info on the roster mouseover window"] = true       -- Enable/disable birthday chekbox on UI Options and the Audit windoppw
+    GRM_L["Update Complete... {num} patches applied."] = true    -- Plural
+    GRM_L["Update Complete... 1 patch applied."] = true    -- Singular version
+    GRM_L["Disabling will also hide the Birthday info on the roster mouseover window"] = true    -- Enable/disable birthday chekbox on UI Options and the Audit windoppw
     GRM_L["Confirm Date"] = true
     GRM_L["If the date is accurate, right click and select 'Confirm Date'"] = true
 
-     -- 1.74
+    -- 1.74
     GRM_L["Class Colorize Names in Guild Member Alerts"] = true
     GRM_L["All player custom notes re-enabled for sync and their checkboxes set."] = true
 
     -- 1.75
-    GRM_L["!note"] = true               -- !note in English will always work. This gives you the option of creating your own key to register a public note.
+    GRM_L["!note"] = true    -- !note in English will always work. This gives you the option of creating your own key to register a public note.
     GRM_L["No officer online to set {name}'s note"] = true
     GRM_L["No officer is currently online to update your note"] = true
     GRM_L["Allow Guild Members to Type \"!note notehere\" to Set Their Own Public Note"] = true
-    GRM_L["Enabled"] = true         -- As in, the opposite of Disabled
+    GRM_L["Enabled"] = true    -- As in, the opposite of Disabled
     GRM_L["'!note' trigger has been globally ENABLED"] = true
     GRM_L["'!note' trigger has been globally DISABLED"] = true
 
     -- 1.76
-    GRM_L["Same Rank"] = true                                                                   -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
-    GRM_L["Higher Rank"] = true                                                                 -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
-    GRM_L["Limited Features. There is no Calendar in Classic"] = true                           -- Events Tab top warning
-    GRM_L["This only affects settings for your current guild: {name}"] = true                   -- Tooltip for Options > General > Sync settings to all alts in same guild
-    GRM_L["GC"] = true                                                                          -- Options window, acronym for "Global Controls" and will be adjacent to all settings that have global controls
-    GRM_L["*GC = Global Control - Use Guild Info to Force Setting For All"] = true              -- Top left Options window
-    GRM_L["Set Global Controls"] = true                                                      -- Options > Officer Tab > Bottom left export button
-    GRM_L["Global Control Values Set in Guild Info"] = true                                     -- Export GuildInfo tool tooltip
-    GRM_L["Configure your settings. Click to set in Guild Info"] = true                                    -- Tooltip line 2- same as above
-    GRM_L["Unable to add globals controls to GuildInfo. There is not enough room."] = true      -- If export of globals is not able to complete
-    GRM_L["Global controls exported to the guild info note. Updating..."] = true                -- Success in exporting
-    GRM_L["Your rank cannot edit the Guild Info"] = true                                              -- Mouseover tooltip helper for people without MOTD edit access
+    GRM_L["Same Rank"] = true    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
+    GRM_L["Higher Rank"] = true    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
+    GRM_L["Limited Features. There is no Calendar in Classic"] = true    -- Events Tab top warning
+    GRM_L["This only affects settings for your current guild: {name}"] = true    -- Tooltip for Options > General > Sync settings to all alts in same guild
+    GRM_L["GC"] = true    -- Options window, acronym for "Global Controls" and will be adjacent to all settings that have global controls
+    GRM_L["*GC = Global Control - Use Guild Info to Force Setting For All"] = true    -- Top left Options window
+    GRM_L["Set Global Controls"] = true    -- Options > Officer Tab > Bottom left export button
+    GRM_L["Global Control Values Set in Guild Info"] = true    -- Export GuildInfo tool tooltip
+    GRM_L["Configure your settings. Click to set in Guild Info"] = true    -- Tooltip line 2- same as above
+    GRM_L["Unable to add globals controls to GuildInfo. There is not enough room."] = true    -- If export of globals is not able to complete
+    GRM_L["Global controls exported to the guild info note. Updating..."] = true    -- Success in exporting
+    GRM_L["Your rank cannot edit the Guild Info"] = true    -- Mouseover tooltip helper for people without MOTD edit access
     GRM_L["All global controls are already set. You must Edit or Remove the settings manually in the guild Info."] = true;
     GRM_L["Do you really want to wipe all GRM data and settings account-wide?"] = true
     GRM_L["Are you sure your settings are configured and ready for global controls?"] = true
     GRM_L["Players the same rank or higher will not be shown"] = true
-    GRM_L["Macro"] = true       -- For the slash command  /grm tool or /grm macro - same thing
+    GRM_L["Macro"] = true    -- For the slash command  /grm tool or /grm macro - same thing
 
-    	-- 1.77
-	GRM_L["Add Custom Rule"] = true         -- Kick Macro Tool - custom rule button right side
-	GRM_L["Former Members"] = true          -- Export tool
-	GRM_L["Data Export"] = true
-	GRM_L["*Max Export is 500 Log Entries at a Time"] = true
-	GRM_L["*Max Export is 500 Members at a Time"] = true
-	GRM_L["*Max Export is 500 Former Members at a Time"] = true
-	GRM_L["*Export obeys the current log display filters"] = true
-	GRM_L["Select Line Range:"] = true
-	GRM_L["Select Member Range:"] = true
-	GRM_L["Export Selection"] = true
-	GRM_L["Export Next {num}"] = true       -- As in, "Export next 500" names or log lines
-	GRM_L["Export Prev {num}"] = true       -- As in, Export Previous name
-	GRM_L["Total Members: {num}"] = true
-	GRM_L["Total Former Members: {num}"] = true
-	GRM_L["Class"] = true                       -- As in Class Name, there is currently a "Class:" we need one with the colon
-	GRM_L["Guild Rep"] = true                   -- Guild Faction reputation (abbreviated)
-	GRM_L["Last Online (Days)"] = true
-	GRM_L["Spreadsheet Headers"] = true
-	GRM_L["Auto Include Headers"] = true        -- Auto include headers on the export frame, as in the column headers for each category on member and former mebers
-	GRM_L["These will only be included if exporting from the top of the table"] = true      -- tooltip for the auto-Included export checkbutton
-	GRM_L["Export"] = true
-	GRM_L["This will be rounded to the nearest day"] = true
-	GRM_L["Clearing Log Export. A filter setting has been changed."] = true             -- If the filter settings have been modified, the export string should be cleared and re-done
-	GRM_L["No Tag"] = true                                                              -- Main Tag
-	GRM_L["Delimiter:"] = true                                                          -- Delimiter selection for Export window
-	GRM_L["|CFFE6CC7FClick|r to view more alt details."] = true                         -- Calendar tooltip
-	GRM_L["The selected delimiter will be removed from all notes on export"] = true
-	GRM_L["Choose thoughtfully"] = true
-	GRM_L["{name}'s note has been updated!"] = true
-	GRM_L["Locked. Press ESC"] = true                                        -- Mouseover Locked text in top right.
+    -- 1.77
+    GRM_L["Add Custom Rule"] = true    -- Kick Macro Tool - custom rule button right side
+    GRM_L["Former Members"] = true    -- Export tool
+    GRM_L["Data Export"] = true
+    GRM_L["*Max Export is 500 Log Entries at a Time"] = true
+    GRM_L["*Max Export is 500 Members at a Time"] = true
+    GRM_L["*Max Export is 500 Former Members at a Time"] = true
+    GRM_L["*Export obeys the current log display filters"] = true
+    GRM_L["Select Line Range:"] = true
+    GRM_L["Select Member Range:"] = true
+    GRM_L["Export Selection"] = true
+    GRM_L["Export Next {num}"] = true    -- As in, "Export next 500" names or log lines
+    GRM_L["Export Prev {num}"] = true    -- As in, Export Previous name
+    GRM_L["Total Members: {num}"] = true
+    GRM_L["Total Former Members: {num}"] = true
+    GRM_L["Class"] = true    -- As in Class Name, there is currently a "Class:" we need one with the colon
+    GRM_L["Guild Rep"] = true    -- Guild Faction reputation (abbreviated)
+    GRM_L["Last Online (Days)"] = true
+    GRM_L["Spreadsheet Headers"] = true
+    GRM_L["Auto Include Headers"] = true    -- Auto include headers on the export frame, as in the column headers for each category on member and former mebers
+    GRM_L["These will only be included if exporting from the top of the table"] = true    -- tooltip for the auto-Included export checkbutton
+    GRM_L["Export"] = true
+    GRM_L["This will be rounded to the nearest day"] = true
+    GRM_L["Clearing Log Export. A filter setting has been changed."] = true    -- If the filter settings have been modified, the export string should be cleared and re-done
+    GRM_L["No Tag"] = true    -- Main Tag
+    GRM_L["Delimiter:"] = true    -- Delimiter selection for Export window
+    GRM_L["The selected delimiter will be removed from all notes on export"] = true
+    GRM_L["Choose thoughtfully"] = true
+    GRM_L["{name}'s note has been updated!"] = true
+    GRM_L["Locked. Press ESC"] = true    -- Mouseover Locked text in top right.
     GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = true
     GRM_L["Feel free to recommend a delimiter you wish to use to the author"] = true
     GRM_L["Export Tool"] = true
@@ -1106,8 +1102,8 @@ GRML.SpanishMX = function()
     GRM_L["Opens the Advanced Macro Tool"] = true
 
     -- 1.78
-    GRM_L["Hurray!"] = true                                                              -- A short cheer! Like "Yay!" except "Hurray!"
-    GRM_L["{name} has Reached the {num} Level Cap! {custom1}"] = true                  -- Arkaan has Reached the 120 Level Cap! Hurray!
+    GRM_L["Hurray!"] = true    -- A short cheer! Like "Yay!" except "Hurray!"
+    GRM_L["{name} has Reached the {num} Level Cap! {custom1}"] = true    -- Arkaan has Reached the 120 Level Cap! Hurray!
 
     -- 1.80
     GRM_L["Core Window:"] = true
@@ -1128,60 +1124,60 @@ GRML.SpanishMX = function()
     GRM_L["Sex"] = true
     GRM_L["Male"] = true
     GRM_L["Female"] = true
-    GRM_L["{name} {name2}"] = true          -- This might seem weird, but the format is "Race Sex" In other words, "Orc Male" or "Nightborne Female" and so on. Adjust how you see fit, it appears in the mouseover tooltip on the player name
+    GRM_L["{name} {name2}"] = true    -- This might seem weird, but the format is "Race Sex" In other words, "Orc Male" or "Nightborne Female" and so on. Adjust how you see fit, it appears in the mouseover tooltip on the player name
 
     -- 1.82
     GRM_L["Disabled While Player is Grouped"] = true
     GRM_L["SYNC is currently disabled while you are grouped. Due to server restricted addon to addon talk data caps, and in an effort to avoid clogging up the shared global comm space of all addons, sync will be temporarily restricted while grouped."] = true
 
-     -- 1.84
-     GRM_L["The note is too long. Only the first {num} characters will be set."] = true
-     GRM_L["Apply Only to Selected Ranks"] = true
-     GRM_L["Unable to create hotkey macro. Player is currently in combat and action is restricted. It will auto-build once out of combat."] = true
-     GRM_L["No player data found, recommend full removal."] = true
-     GRM_L["OR"] = true      -- "Or" as in  This OR that  Use this button OR that button -- Advanced JD audit tool.
-     GRM_L["Use Promo Date"] = true
-     GRM_L["Use Join Date"] = true
-     GRM_L["Send to Promo Date"] = true
-     GRM_L["Send to Join Date"] = true
-     GRM_L["(Press Tab to Cycle)"] = true
-     GRM_L["(Press Enter to Select)"] = true
-     GRM_L["Setting join date to destination index {num} is not valid. Value must be between 0 and 3. Setting to default of Officer Note."] = true
-     GRM_L["Join Dates Globally Changed to no longer be added to the note when a player joins the guild"] = true
-     GRM_L["Your Guild Leader has disabled adding join dates to player notes"] = true
-     GRM_L["Unable to Modify. Global setting DISABLES adding the join date automatically. "] = true
-     GRM_L["General Sync"] = true
-     GRM_L["Ban Sync"] = true
-     GRM_L["Custom Sync"] = true
-     GRM_L["Auto Join date"] = true
-     GRM_L["Include Headers"] = true;
-     GRM_L["Join Header"] = true;
-     GRM_L["ReJoin Header"] = true;
-     GRM_L["!note Control"] = true
-     GRM_L["You need to clear {num} characters to fit the control tags"] = true
-     GRM_L["A new format exists for global settings controls."] = true
-     GRM_L["Go to GRM window > Options > Officer Tab > \"Set Global Controls\""] = true
-     GRM_L["Remove the old format when all guildies have updated properly. You may wish to leave it in Guild Info until then."] = true
-     GRM_L["It may take up to 60 seconds for other guild members to detect the changes and update."] = true
-     GRM_L["Resets only the settings on this page"] = true
-     GRM_L["Resets only the Export Settings"] = true
-     GRM_L["Resets all Macro Tool Rules and Settings"] = true
-     GRM_L["Are you sure you want to reset all Macro Tool Rules and Settings?"] = true
-     GRM_L["Export settings to unify sync controls, timestamp format, and so on with your officers and members."] = true
-     GRM_L["Consult with your guild leader and export settings to unify sync controls, timestamp format, and so on."] = true
-     GRM_L["Global controls have not yet been set!"] = true
-     GRM_L["Include Birthdays as Incomplete"] = true
-     GRM_L["Make room and transfer before clearing"] = true
-     GRM_L["1 player has a join date listed in the incorrect note."] = true             -- Singular (Join Date Audit tool - bottom button mouseover) - rare tooltip use
-     GRM_L["{num} players have join dates listed in the incorrect note."] = true        -- Plural (same)
-     GRM_L["Otherwise, {num} notes are ready to be cleared from the incorrect location"] = true                      -- Plural (same tooltip)
-     GRM_L["Otherwise, 1 note is ready to be cleared from the incorrect location"] = true                            -- Plural (same tooltip)
-     GRM_L["There are currently {num} dates that can be added to the {name}"] = true
-     GRM_L["The previous action still has 1 recommended task. It is advised to do that first."] = true               -- Singular
-     GRM_L["The previous action still has {num} recommended tasks. It is advised to do those first."] = true         -- Plural
-     GRM_L["Step {num}"] = true                                                                                      -- Like Step 1 , Step 2 , etc.
+    -- 1.85
+    GRM_L["The note is too long. Only the first {num} characters will be set."] = true
+    GRM_L["Apply Only to Selected Ranks"] = true
+    GRM_L["Unable to create hotkey macro. Player is currently in combat and action is restricted. It will auto-build once out of combat."] = true
+    GRM_L["No player data found, recommend full removal."] = true
+    GRM_L["OR"] = true    -- "Or" as in  This OR that  Use this button OR that button -- Advanced JD audit tool.
+    GRM_L["Use Promo Date"] = true
+    GRM_L["Use Join Date"] = true
+    GRM_L["Send to Promo Date"] = true
+    GRM_L["Send to Join Date"] = true
+    GRM_L["(Press Tab to Cycle)"] = true
+    GRM_L["(Press Enter to Select)"] = true
+    GRM_L["Setting join date to destination index {num} is not valid. Value must be between 0 and 3. Setting to default of Officer Note."] = true
+    GRM_L["Join Dates Globally Changed to no longer be added to the note when a player joins the guild"] = true
+    GRM_L["Your Guild Leader has disabled adding join dates to player notes"] = true
+    GRM_L["Unable to Modify. Global setting DISABLES adding the join date automatically. "] = true
+    GRM_L["General Sync"] = true
+    GRM_L["Ban Sync"] = true
+    GRM_L["Custom Sync"] = true
+    GRM_L["Auto Join date"] = true
+    GRM_L["Include Headers"] = true;
+    GRM_L["Join Header"] = true;
+    GRM_L["ReJoin Header"] = true;
+    GRM_L["!note Control"] = true
+    GRM_L["You need to clear {num} characters to fit the control tags"] = true
+    GRM_L["A new format exists for global settings controls."] = true
+    GRM_L["Go to GRM window > Options > Officer Tab > \"Set Global Controls\""] = true
+    GRM_L["Remove the old format when all guildies have updated properly. You may wish to leave it in Guild Info until then."] = true
+    GRM_L["It may take up to 60 seconds for other guild members to detect the changes and update."] = true
+    GRM_L["Resets only the settings on this page"] = true
+    GRM_L["Resets only the Export Settings"] = true
+    GRM_L["Resets all Macro Tool Rules and Settings"] = true
+    GRM_L["Are you sure you want to reset all Macro Tool Rules and Settings?"] = true
+    GRM_L["Export settings to unify sync controls, timestamp format, and so on with your officers and members."] = true
+    GRM_L["Consult with your guild leader and export settings to unify sync controls, timestamp format, and so on."] = true
+    GRM_L["Global controls have not yet been set!"] = true
+    GRM_L["Include Birthdays as Incomplete"] = true
+    GRM_L["Make room and transfer before clearing"] = true
+    GRM_L["1 player has a join date listed in the incorrect note."] = true    -- Singular (Join Date Audit tool - bottom button mouseover) - rare tooltip use
+    GRM_L["{num} players have join dates listed in the incorrect note."] = true    -- Plural (same)
+    GRM_L["Otherwise, {num} notes are ready to be cleared from the incorrect location"] = true    -- Plural (same tooltip)
+    GRM_L["Otherwise, 1 note is ready to be cleared from the incorrect location"] = true    -- Plural (same tooltip)
+    GRM_L["There are currently {num} dates that can be added to the {name}"] = true
+    GRM_L["The previous action still has 1 recommended task. It is advised to do that first."] = true    -- Singular
+    GRM_L["The previous action still has {num} recommended tasks. It is advised to do those first."] = true    -- Plural
+    GRM_L["Step {num}"] = true    -- Like Step 1 , Step 2 , etc.
 
-     -- 1.86
+    -- R1.86
     GRM_L["What tags look like:"] = true
     GRM_L["Add Join Date to:"] = true
 
@@ -1195,23 +1191,23 @@ GRML.SpanishMX = function()
     GRM_L["Apply to All Levels"] = true
     GRM_L["Apply Only to Level Range"] = true
     GRM_L["Level Range:"] = true
-    GRM_L["{num} to {custom1}"] = true          -- Example: "Level Range: 100 to 120"
-    GRM_L["1 to {num}"] = true                  -- Same principle.
+    GRM_L["{num} to {custom1}"] = true    -- Example: "Level Range: 100 to 120"
+    GRM_L["1 to {num}"] = true    -- Same principle.
     GRM_L["Require Text Match"] = true
     GRM_L["Click to Set"] = true
     GRM_L["Inactivity:"] = true
-    GRM_L["Notify if inactive for {num} {name}" ] = true       -- Notify if inactive for 15 Days  or Notify if inactive for 10 Months
+    GRM_L["Notify if inactive for {num} {name}"] = true    -- Notify if inactive for 15 Days  or Notify if inactive for 10 Months
     GRM_L["Rule Filter: {name}"] = true
     GRM_L["Ranks:"] = true
     GRM_L["All Ranks"] = true
     GRM_L["Note Match:"] = true
     GRM_L["Please Set a Name for this Rule. It can be 1 to 30 characters in length."] = true
     GRM_L["This will also clear all of your saved rules."] = true
-    GRM_L["Within Level Range: {num} - {custom1}"] = true               -- Qued macro tool tooltip
-    GRM_L["Note match: {name}"] = true                                  -- Same
-    GRM_L["Matching Rank"] = true                                       -- ''
-    GRM_L["Right-Click|r to Edit or Remove custom rule"] = true         -- Please keep the '|r' immediately after the click info - as it indicates a text color change point
-    GRM_L["(Applies Only to Classic)"] = true           -- For the Options... rather than removing them all
+    GRM_L["Within Level Range: {num} - {custom1}"] = true    -- Qued macro tool tooltip
+    GRM_L["Note match: {name}"] = true    -- Same
+    GRM_L["Matching Rank"] = true    -- ''
+    GRM_L["Right-Click|r to Edit or Remove custom rule"] = true    -- Please keep the '|r' immediately after the click info - as it indicates a text color change point
+    GRM_L["(Applies Only to Classic)"] = true    -- For the Options... rather than removing them all
 
     -- R1.88
     -- Group Info Module
@@ -1221,15 +1217,15 @@ GRML.SpanishMX = function()
     GRM_L["Click to Lock Info Window"] = true
     GRM_L["Guildies: {num}"] = true
     GRM_L["Former Guildies: {num}"] = true
-    GRM_L["Other {name} Members: {num}"] = true           -- "Other Zul'jin Members: 5"  - basically just your realm name. This can be useful to know who in your raid is your realm as you can trade more freely.
+    GRM_L["Other {name} Members: {num}"] = true    -- "Other Zul'jin Members: 5"  - basically just your realm name. This can be useful to know who in your raid is your realm as you can trade more freely.
     GRM_L["Total in Group: {num}"] = true
     GRM_L["Date Left"] = true
     GRM_L["1 Alt Still in Guild"] = true
     GRM_L["{num} Alts Still in Guild"] = true
     GRM_L["Known Alts:"] = true
     GRM_L["Close Enough to Trade"] = true
-    GRM_L["Plugins"] = true         -- plural
-    GRM_L["Plugin"] = true          -- Singular
+    GRM_L["Plugins"] = true    -- plural
+    GRM_L["Plugin"] = true    -- Singular
     GRM_L["Module"] = true
     GRM_L["GRM Optional Modules"] = true
     GRM_L["Enable Module"] = true
@@ -1249,9 +1245,10 @@ GRML.SpanishMX = function()
     GRM_L["The guild name \"{name}\" cannot be found in the database. Ensure proper formatting."] = true
     GRM_L["The player name \"{name}\" cannot be found in the database. Ensure proper spelling."] = true
     GRM_L["Unable to change officer notes at current rank"] = true
+    GRM_L["Player is not currently in a Guild"] = true
     GRM_L["Mains Only"] = true
     GRM_L["Alts Only"] = true
-    GRM_L["Custom Public Notes:"] = true        -- Updated from "Custom Notes"
+    GRM_L["Custom Public Notes:"] = true    -- Updated from Custom Notes
     GRM_L["Leave unchecked to export every member of the guild"] = true
     GRM_L["Only the 10 most recent rank changes will be included"] = true
     GRM_L["When you are ready to remove the players, press the Hot-Key {name} 1 time to complete all actions"] = true
@@ -1269,11 +1266,11 @@ GRML.SpanishMX = function()
     GRM_L["{num} guild members have incomplete info."] = true
     GRM_L["Just 1 guild member still has incomplete info. Great job!"] = true
     GRM_L["No Audit Necessary! Great Work!"] = true
-    GRM_L["GRM Audit Report:"] = true                                                               -- Appears after the player's first sync that game secssion.
+    GRM_L["GRM Audit Report:"] = true    -- Appears after the player's first sync that game secssion.
     GRM_L["100% complete. Great work!"] = true
     GRM_L["{num}% complete."] = true
-    GRM_L["Only 1 member with incomplete data."] = true     -- singular phrase
-    GRM_L["{num} members with incomplete data."] = true     -- plural version of it
+    GRM_L["Only 1 member with incomplete data."] = true    -- singular phrase
+    GRM_L["{num} members with incomplete data."] = true    -- plural version of it
     GRM_L["Colorize Names in Chat Window to Match Class"] = true
     GRM_L["Only Match Empty Notes"] = true
     -- macro Tool
@@ -1281,8 +1278,8 @@ GRML.SpanishMX = function()
     GRM_L["Empty Notes"] = true
     GRM_L["Public"] = true
     GRM_L["Custom"] = true
-    GRM_L["Apply Rules to:"] = true         -- Macro tool rule (top selection)
-    GRM_L["All"] = true                     -- As in, apply to everyone.
+    GRM_L["Apply Rules to:"] = true    -- Macro tool rule (top selection)
+    GRM_L["All"] = true    -- As in, apply to everyone.
     GRM_L["Player is an Alt"] = true
     GRM_L["Player is a Main"] = true
     GRM_L["This only applies to KNOWN alts. Unconfigured will be excluded."] = true
@@ -1291,8 +1288,8 @@ GRML.SpanishMX = function()
     GRM_L["Use Cautiously. Applies to all at rank, regardless of being active or inactive."] = true
     GRM_L["This will only apply to players with verified promotion dates."] = true
     GRM_L["Time at Rank: {name}"] = true
-    GRM_L["Notify if at Rank for {num} {name}"] = true      -- "Notify if at Rank for 30 Days" or "Notify if at Rank for 12 Months"
-    GRM_L["Player Guild Rep is"] = true         -- Ex: "Player Guild Rep is < Honored" or "Player Guild Rep is = Neutral"  -- Dropdown selection options immediately follow this line. If ordering of boxes before the line would be better, please inform me and I can accomadate your localization efforts
+    GRM_L["Notify if at Rank for {num} {name}"] = true    -- "Notify if at Rank for 30 Days" or "Notify if at Rank for 12 Months"
+    GRM_L["Player Guild Rep is"] = true    -- Ex: "Player Guild Rep is < Honored" or "Player Guild Rep is = Neutral"  -- Dropdown selection options immediately follow this line. If ordering of boxes before the line would be better, please inform me and I can accomadate your localization efforts
     GRM_L["|CFFE6CC7FClick|r to Change Rep"] = true
     GRM_L["Guild Rep:"] = true
     GRM_L["Guild Rep lower than {name}"] = true
@@ -1314,7 +1311,7 @@ GRML.SpanishMX = function()
 
     -- R1.90
     GRM_L["GRM WARNING!!! FAILURE TO LOAD THIS KEY: {name}\nPLEASE REPORT TO ADDON DEV! THANK YOU!"] = true
-    GRM_L["Sync is disabled for {num} seconds after logging in. Please wait {custom1} seconds longer."] = true      -- if sync is triggered after logon too soon
+    GRM_L["Sync is disabled for {num} seconds after logging in. Please wait {custom1} seconds longer."] = true    -- if sync is triggered after logon too soon
     GRM_L["Type '/grm sync' to initiate a one-time sync."] = true
     -- Due to language differences on the edit box, this is to explain where to put the edit box. In Englist it will appear: "Auto Trigger Sync [ 30 ] Seconds After Logging On" - Please place the edit box in the appropriate position for your translation.
     GRM_L["Before Auto Trigger"] = "Auto Trigger Sync"
@@ -1333,7 +1330,7 @@ GRML.SpanishMX = function()
     GRM_L["Promote to Rank:"] = true
     GRM_L["Demote to Rank:"] = true
     GRM_L["Only recommend to Demote if all player linked alts exceed max time"] = true
-    GRM_L["Unable to promote players to this rank"] = true                                                                                  -- etc...
+    GRM_L["Unable to promote players to this rank"] = true
     GRM_L["Unable to demote players to this rank"] = true
     GRM_L["Unable to promote players at this rank."] = true
     GRM_L["Unable to demote players from this rank."] = true
@@ -1341,10 +1338,10 @@ GRML.SpanishMX = function()
     GRM_L["Unable to promote players at this rank to \"{name}\""] = true
     GRM_L["Unable to demote players at this rank to \"{name}\""] = true
     GRM_L["Disable chat log spam while using the Macro Tool"] = true
-    GRM_L["When you are ready to Promote the player, press the Hot-Key {name} 1 time to complete all actions"] = true           -- Similar entries demote/promote plura/singular versions
-    GRM_L["When you are ready to Demote the player, press the Hot-Key {name} 1 time to complete all actions"] = true                -- ''
-    GRM_L["When you are ready to Promote the players, press the Hot-Key {name} {num} times to complete all actions"] = true         -- ''
-    GRM_L["When you are ready to Demote the players, press the Hot-Key {name} {num} times to complete all actions"] = true          -- ''
+    GRM_L["When you are ready to Promote the player, press the Hot-Key {name} 1 time to complete all actions"] = true    -- Similar entries demote/promote plura/singular versions
+    GRM_L["When you are ready to Demote the player, press the Hot-Key {name} 1 time to complete all actions"] = true    -- ''
+    GRM_L["When you are ready to Promote the players, press the Hot-Key {name} {num} times to complete all actions"] = true    -- ''
+    GRM_L["When you are ready to Demote the players, press the Hot-Key {name} {num} times to complete all actions"] = true    -- ''
 
     -- Mouseover tooltip on the macro button on the roster
     GRM_L["Players to Kick:"] = true
@@ -1362,19 +1359,19 @@ GRML.SpanishMX = function()
     -- Promote?Demote tooltup updates on the rules
     GRM_L["Time at Rank:"] = true
     GRM_L["Destination Rank:"] = true
-    GRM_L["# Moves:"] = true        -- This is shorthand in American English for "Number of Ranks:" - This is top right on macro tool promote/demote - indicating the number of ranks player needs to be promoted or demoted
-    GRM_L["Notify if at current rank for {num} {name}" ] = true
+    GRM_L["# Moves:"] = true    -- This is shorthand in American English for "Number of Ranks:" - This is top right on macro tool promote/demote - indicating the number of ranks player needs to be promoted or demoted
+    GRM_L["Notify if at current rank for {num} {name}"] = true
 
     -- Macro Tool Log reporting
-    GRM_L["{name} matches {num} macro tool rules. Promotion Recommended!"] = true     -- I know, a little redundancy here, but I don't want to go back to the kick rules above and modify for all. Just copy/paste the first sentence for each singular/plural.
+    GRM_L["{name} matches {num} macro tool rules. Promotion Recommended!"] = true    -- I know, a little redundancy here, but I don't want to go back to the kick rules above and modify for all. Just copy/paste the first sentence for each singular/plural.
     GRM_L["{name} matches {num} macro tool rule. Promotion Recommended!"] = true
     GRM_L["{name} matches {num} macro tool rules. Demotion Recommended!"] = true
     GRM_L["{name} matches {num} macro tool rule. Demotion Recommended!"] = true
 
     -- 1.921
     -- These are going to be used to cleanup some of the string formatting in the future
-    GRM_L["Click"] = true                   -- Referencing a mouse click
-    GRM_L["Ctrl-Click"] = true              -- Ctrl = Control
+    GRM_L["Click"] = true    -- Referencing a mouse click
+    GRM_L["Ctrl-Click"] = true    -- Ctrl = Control
     GRM_L["Alt-Click"] = true
     GRM_L["Shift-Click"] = true
     GRM_L["Ctrl-Shift-Click"] = true
@@ -1383,10 +1380,10 @@ GRML.SpanishMX = function()
     GRM_L["Left-Click"] = true
     GRM_L["Ctrl-Left-Click"] = true
 
-    GRM_L["{custom1} to add player to all 3 macro tool ignore lists" ] = true           -- custom1 = "Ctrl-Click"  - it is basically a macro action
+    GRM_L["{custom1} to add player to all 3 macro tool ignore lists"] = true    -- custom1 = "Ctrl-Click"  - it is basically a macro action
     GRM_L["{custom1} to remove player from all 3 macro tool ignore lists"] = true
     GRM_L["{custom1} to push ignore list settings to {name}'s alts"] = true
-    GRM_L["Type \"{name} {name2}\" to Bring Up Macro Tool. {custom1} also work."] = true         -- This is how it looks in final form in English - "Type "/grm macro" to Bring Up Macro Tool (tool, kick, promote, demote also work)""
+    GRM_L["Type \"{name} {name2}\" to Bring Up Macro Tool. {custom1} also work."] = true    -- This is how it looks in final form in English - "Type "/grm macro" to Bring Up Macro Tool (tool, kick, promote, demote also work)""
     GRM_L["Kick Rules"] = true
     GRM_L["Promote Rules"] = true
     GRM_L["Demote Rules"] = true
@@ -1397,7 +1394,7 @@ GRML.SpanishMX = function()
     GRM_L["Macro Rules"] = true
     GRM_L["{name}'s alts now share the same macro rule ignore settings."] = true
     GRM_L["{name} or Press ESC"] = true
-    GRM_L["Please choose a day between {num} and {custom1}"] = true         -- Example: "Please choose a day between 1 and 999"
+    GRM_L["Please choose a day between {num} and {custom1}"] = true    -- Example: "Please choose a day between 1 and 999"
     GRM_L["Reactivate monitoring after {num} days."] = true
     GRM_L["Set Days:"] = true
     GRM_L["Configured: {custom1}"] = true
@@ -1420,7 +1417,7 @@ GRML.SpanishMX = function()
 
     -- 1.93
     GRM_L["Customize Color"] = true
-    GRM_L["Officer Only Access"] = true   -- Tooltip on the advanced join date tool button
+    GRM_L["Officer Only Access"] = true    -- Tooltip on the advanced join date tool button
     GRM_L["Player no longer has officer access. Advanced Join Date Tool has been closed."] = true
     GRM_L["{custom1} to open Player Window"] = true
     GRM_L["{custom1} for Additional Options"] = true
@@ -1445,8 +1442,8 @@ GRML.SpanishMX = function()
     GRM_L["There are no events listed here to remove."] = true
     GRM_L["All events have been removed."] = true
     GRM_L["Ignore All Events"] = true
-    GRM_L["Day:"] = true        -- Events window title header on list
-    GRM_L["Copy"] = true        -- Macro tool - copying
+    GRM_L["Day:"] = true    -- Events window title header on list
+    GRM_L["Copy"] = true    -- Macro tool - copying
     GRM_L["There are {num} players in your guild on dead accounts."] = true
     GRM_L["There is 1 player in your guild on a dead account."] = true
     GRM_L["Click CONFIRM to review the names, IGNORE to remove this pop-up permanently, or CANCEL to be reminded next session."] = true
@@ -1462,7 +1459,7 @@ GRML.SpanishMX = function()
     GRM_L["Dead player accounts found: {num}"] = true
     GRM_L["Rule Sync Enabled"] = true
     GRM_L["Rule Sync Disabled"] = true
-    GRM_L["Created By: {name}"] = true          -- Macro rule tooltip
+    GRM_L["Created By: {name}"] = true    -- Macro rule tooltip
     GRM_L["{name}'s Kick Rule {num}"] = true
     GRM_L["{name}'s Promote Rule {num}"] = true
     GRM_L["{name}'s Demote Rule {num}"] = true
@@ -1484,19 +1481,19 @@ GRML.SpanishMX = function()
     GRM_L["Search to find a player quicker"] = true
 
     -- Additonal slash command
-    GRM_L["dead"] = true            -- slash command for checking dead names
-    GRM_L["deadnames"] = true       -- slash command for checking dead names
+    GRM_L["dead"] = true    -- slash command for checking dead names
+    GRM_L["deadnames"] = true    -- slash command for checking dead names
     GRM_L["TabName"] = true
     GRM_L["Add unique player GUID to chat window to copy"] = true
     GRM_L["Achievement Announce"] = ACHIEVEMENT
     GRM_L["Only Guild Members with GRM installed will see."] = true
 
     -- R1.935
-    GRM_L["Search"] = "Buscar" -- This is the global string for "Search"
+    GRM_L["Search"] = "Buscar"    -- This is the global string for "Search"
 
     -- R1.936
     GRM_L["Use '{name} search PlayerName' to also find guild members"] = true
-    GRM_L["{custom1} to Copy Name to Chat"] = true  -- "Shift-Click to Copy Name to Chat" is the default
+    GRM_L["{custom1} to Copy Name to Chat"] = true    -- "Shift-Click to Copy Name to Chat" is the default
 
     -- R1.944
     GRM_L["Promote Player if in Guild for"] = true
@@ -1510,15 +1507,15 @@ GRML.SpanishMX = function()
     GRM_L["Ignore Rule With Text Match"] = true
     GRM_L["This only searches the officer note for the safe tag"] = true
     GRM_L["Examples of simple tags:"] = true
-    GRM_L["Do Not Kick" ] = true
-    GRM_L["[S]"] = true  -- While this is just a tag, it is short for the word "Safe"
+    GRM_L["Do Not Kick"] = true
+    GRM_L["[S]"] = true    -- While this is just a tag, it is short for the word "Safe"
     GRM_L["Safe"] = true
     GRM_L["Must be an exact match"] = true
     GRM_L["No safe tag '{name}' in officer note"] = true
     GRM_L["Safe Text Match:"] = true
 
     -- R1.946
-    GRM_L["GRM Tools" ] = true
+    GRM_L["GRM Tools"] = true
     GRM_L["Style Choices:"] = true
     GRM_L["Applies only to date format used for note"] = true
 
@@ -1555,7 +1552,7 @@ GRML.SpanishMX = function()
     GRM_L["Their Rank is too Low. All data is restricted."] = true
     GRM_L["Your Rank is too Low. Player is restricting all data."] = true
     GRM_L["Sync is Currently Disabled. Do you wish to re-enable?"] = true
-    GRM_L["SYNC DATA"] = true       -- AddonUsers Tab in Options
+    GRM_L["SYNC DATA"] = true    -- AddonUsers Tab in Options
     GRM_L["Players"] = true
     GRM_L["Bans"] = true
     GRM_L["Details"] = true
@@ -1564,7 +1561,7 @@ GRML.SpanishMX = function()
     GRM_L["Syncing all data except ban list. Your rank is too low."] = true
     GRM_L["Currently Syncing With: {name}"] = true
     GRM_L["Sync has begun after waiting in queue for {num} seconds"] = true
-    GRM_L["Not Determined"] = true  -- Ban List
+    GRM_L["Not Determined"] = true    -- Ban List
 
     --R1.97
     GRM_L["You are added to the sync queue. Position: {num}"] = true
@@ -1579,7 +1576,7 @@ GRML.SpanishMX = function()
     GRM_L["Guild Transfer Tool"] = true
     GRM_L["Transfer Tool Guide"] = true
     GRM_L["Step-by-Step guide on how to use transfer tool"] = true
-    GRM_L["Step {num}:"] = true  -- Step 1: , Step 2: etc...
+    GRM_L["Step {num}:"] = true    -- Step 1: , Step 2: etc...
     GRM_L["Click \"Set Restore Point\" to the guild you are currently in (remove save first if one already exists)."] = true
     GRM_L["Initiate the guild transfer process."] = true
     GRM_L["Log into the new guild on the new server."] = true
@@ -1593,7 +1590,7 @@ GRML.SpanishMX = function()
     -- R1.972
     GRM_L["Show Player Level"] = true
     GRM_L["Show Mythic+ Rating"] = true
-    GRM_L["M+ Rating:" ] = true
+    GRM_L["M+ Rating:"] = true
     GRM_L["Do Not Show if at Max Level {num}"] = true
     GRM_L["Not on Server"] = true
     GRM_L["Mythic+ rating will only appear on members at max level {num}."] = true
@@ -1642,8 +1639,8 @@ GRML.SpanishMX = function()
     GRM_L["{num} Join Dates Have Been Confirmed."] = true
     GRM_L["Searching Log..."] = true
 
-    -- R1.990
-    GRM_L["M+ Score" ] = true
+    -- R1.980
+    GRM_L["M+ Score"] = true
     GRM_L["Search Public, Officer, and Custom Notes"] = true
     GRM_L["Note Search"] = true
     GRM_L["Tips"] = true    -- Options > Help tab - "Tips" as in helpful info.
@@ -1659,18 +1656,18 @@ GRML.SpanishMX = function()
     GRM_L["Anniversaries, Birthdays, and Other Events can be viewed."] = true
     GRM_L["Please confirm the removal of {num} events."] = true
     GRM_L["Show Offline Members"] = true
-    GRM_L["{num}/{custom1} Online"] = true  -- Format on GRM Roster "10/154 Online"
+    GRM_L["{num}/{custom1} Online"] = true    -- Format on GRM Roster "10/154 Online"
     GRM_L["Hide Options"] = true
     GRM_L["Show Options"] = true
     GRM_L["Show Mains"] = true
     GRM_L["Show Alts"] = true
     GRM_L["Show Tag"] = true
-    GRM_L["Group Alts With Main"] = true  -- Roster Options - grouping alts under the main.
+    GRM_L["Group Alts With Main"] = true    -- Roster Options - grouping alts under the main.
     GRM_L["If enabled, sorting will be based on the Mains"] = true
-    GRM_L["Rows:"] = true       -- Referencing the number of rows on the Guild Roster
+    GRM_L["Rows:"] = true    -- Referencing the number of rows on the Guild Roster
     GRM_L["{num} Rows"] = true
     GRM_L["Right-Click to Reset to {num} Rows"] = true
-    GRM_L["Mythic+ Rating is"] = true -- New Macro rule
+    GRM_L["Mythic+ Rating is"] = true    -- New Macro rule
     GRM_L["Mythic+ Rating:"] = true
     GRM_L["Mythic+ Rating: {num}"] = true
     GRM_L["Mythic+ Rating greater or equal to {num}"] = true
@@ -1679,7 +1676,7 @@ GRML.SpanishMX = function()
 
     -- R1.983
     GRM_L["Special Rules that don't fit nicely into the other categories."] = true
-    GRM_L["Special"] = true     -- Macro Tool tab "Special"
+    GRM_L["Special"] = true    -- Macro Tool tab "Special"
     GRM_L["Special Rules Not Available at Current Rank"] = true
     GRM_L["Add Special Rule"] = true
     GRM_L["The \"Special\" rules bypass any safe and ignore restrictions."] = true
@@ -1703,7 +1700,7 @@ GRML.SpanishMX = function()
     GRM_L["WARNING! Keybind is already in use for \"{name}\"."] = true
 
     -- R1.986
-    GRM_L["D"] = true -- Hardcore mode death tag [D] -- Change to any letter
+    GRM_L["D"] = true    -- Hardcore mode death tag [D] -- Change to any letter
     GRM_L["Classic Hardcore Mode"] = true
     GRM_L["Hardcore"] = true
     GRM_L["Include Date Player Died"] = true
@@ -1712,9 +1709,9 @@ GRML.SpanishMX = function()
     GRM_L["{name} has died at level {num}."] = true
     GRM_L["Player is Still Alive"] = true
     GRM_L["{name} is no longer reported as Dead."] = true
-    GRM_L["The \"{custom1}\" indicates the player is dead." ] = true
+    GRM_L["The \"{custom1}\" indicates the player is dead."] = true
     GRM_L["Your rank does not have permission to remove the tag."] = true
-    GRM_L["R.I.P. - {custom1}"] = true      -- "R.I.P. - 15/09/2023"
+    GRM_L["R.I.P. - {custom1}"] = true    -- "R.I.P. - 15/09/2023"
     GRM_L["Dead"] = true
     GRM_L["Total Deaths Recorded: {num}"] = true
     GRM_L["Time of Death"] = true
@@ -1750,9 +1747,9 @@ GRML.SpanishMX = function()
     GRM_L["Apply to Mains at:"] = true
     GRM_L["Only Selected Ranks"] = true
     GRM_L["Ignore if Offline for:"] = true
-    GRM_L["{custom1} to Change."] = true        -- "Click to change"
+    GRM_L["{custom1} to Change."] = true    -- "Click to change"
     GRM_L["Sync Alts to Main:"] = true
-    GRM_L["Main's Rank: {name}"] = true      -- Example: "Main's Rank: Guild Leader"
+    GRM_L["Main's Rank: {name}"] = true    -- Example: "Main's Rank: Guild Leader"
     GRM_L["Alt's Rank: {name}"] = true
     GRM_L["Destination Rank: {name}"] = true
     GRM_L["Up 1 Rank"] = true
@@ -1778,13 +1775,13 @@ GRML.SpanishMX = function()
     GRM_L["You will not be asked this again."] = true
     GRM_L["Please note, GRM will now track the deaths behind the scenes. If you wish to see the full server message, you will need to manually enable in the General Chat Settings."] = true
     GRM_L["Join \"{name}\" Channel to Track Deaths"] = true
-    GRM_L["HardcoreDeaths"] = true      -- Default Placeholder
+    GRM_L["HardcoreDeaths"] = true    -- Default Placeholder
     GRM_L["Configuring channel... one moment."] = true
 
     -- R1.9911
     GRM_L["Data collected. Ban list updated."] = true
     GRM_L["Birthday set for {name} and {num} alt: {custom1}"] = true
-    GRM_L["Birthday set for {name} and {num} alts: {custom1}"] = true       -- Plural version
+    GRM_L["Birthday set for {name} and {num} alts: {custom1}"] = true    -- Plural version
     GRM_L["{name} has set {name2}'s Birthday, and {num} alt: {custom1}"] = true
     GRM_L["{name} has set {name2}'s Birthday, and {num} alts: {custom1}"] = true
     GRM_L["{name}'s Birthday has been removed."] = true
@@ -1800,7 +1797,7 @@ GRML.SpanishMX = function()
     GRM_L["Alts/Mains"] = true
     GRM_L["Custom Notes"] = true
     GRM_L["Birthdays"] = true
-    GRM_L["Normalized Realm Names is Acceptable" ] = true
+    GRM_L["Normalized Realm Names is Acceptable"] = true
     GRM_L["Example: \'Aerie Peak\' or \'AeriePeak\'"] = true
     GRM_L["Banned Player in Group: {name} - Identify Verified and Ban List Updated"] = true
     GRM_L["{name}'s Profile Succcessfully Updated!"] = true
@@ -1816,16 +1813,16 @@ GRML.SpanishMX = function()
 
     --R1.9914
     -- PROFESSION TRACKING DETAILS
-    GRM_L["BS"] = true      -- Blacksmithing
-    GRM_L["LW"] = true      -- Leatherworking
-    GRM_L["Alc"] = true     -- Alchemy
+    GRM_L["BS"] = true    -- Blacksmithing
+    GRM_L["LW"] = true    -- Leatherworking
+    GRM_L["Alc"] = true    -- Alchemy
     GRM_L["Herb"] = true    -- Herbalism
     GRM_L["Mine"] = true    -- Mining
-    GRM_L["TL"] = true      -- Tailoring
-    GRM_L["Eng"] = true     -- Engineering
+    GRM_L["TL"] = true    -- Tailoring
+    GRM_L["Eng"] = true    -- Engineering
     GRM_L["Ench"] = true    -- Enchanting
     GRM_L["Skin"] = true    -- Skinning
-    GRM_L["JC"] = true      -- Jewelcrafting
+    GRM_L["JC"] = true    -- Jewelcrafting
     GRM_L["Insc"] = true    -- Inscription
     GRM_L["Classic"] = true
     GRM_L["Classic Era, HC, and SOD"] = true    -- Classic Era, Hardcore, and Season of Discovery is the acronymns
@@ -1844,15 +1841,15 @@ GRML.SpanishMX = function()
     GRM_L["Note too long: Free up {num} characters"] = true
     GRM_L["Click to Continue - {num} Members Remaining"] = true
     GRM_L["Choose Destination:"] = true
-    GRM_L["Click to Set\nProfession Details"] = true        --\n is a line break -- It just looks better this way. Remove translation if you can write itm ore concise
-    GRM_L["This will add or update available profession details to every member's {name}."] = true      -- ...every member's public note [officer, [custom ]
+    GRM_L["Click to Set\nProfession Details"] = true    --\n is a line break -- It just looks better this way. Remove translation if you can write itm ore concise
+    GRM_L["This will add or update available profession details to every member's {name}."] = true    -- ...every member's public note [officer, [custom ]
     GRM_L["Auto-update will occur once per session, shortly after logging in. You will not need to click this button again."] = true
     GRM_L["Auto-update is disabled. This will only update your notes a single time"] = true
     GRM_L["Cancel Auto-Update"] = true
     GRM_L["Only Available for Officers"] = true
     GRM_L["One moment. Processing profession data..."] = true
     GRM_L["Update profession ranks (Classic Era Only)"] = true
-    GRM_L["Prof"] = true        -- /grm prof SLASH COMMAND -- Make your own slash command
+    GRM_L["Prof"] = true    -- /grm prof SLASH COMMAND -- Make your own slash comm.0and
     GRM_L["Realm Name"] = true
     GRM_L["{name} is no longer in the guild"] = true
     GRM_L["{custom1} Entry to Open Player Window"] = true
@@ -1890,7 +1887,7 @@ GRML.SpanishMX = function()
     GRM_L["{num} notes have had profession details removed."] = true
     -- Main/Alt Display Settings
     GRM_L["Alt, Main, and Nickname settings"] = true
-    GRM_L["Names"] = true       -- Represents the Options "Names" tab
+    GRM_L["Names"] = true    -- Represents the Options "Names" tab
     GRM_L["Main and Alt Formatting"] = true
     GRM_L["Show both {name} and {name2} tags in Chat"] = true
     GRM_L["Show Main Name in Chat"] = true
@@ -1908,7 +1905,7 @@ GRML.SpanishMX = function()
     GRM_L["Would you like to recreate these chat windows for messages unique to the GRM addon?"] = true
     GRM_L["Add Channel"] = true
     GRM_L["Add Channels"] = true
-    GRM_L["Set to {name}"] = true   -- Referencing the default chat channel "Set to General"
+    GRM_L["Set to {name}"] = true    -- Referencing the default chat channel "Set to General"
     GRM_L["Keep Only {name}"] = true
     GRM_L["GRM will now send all messages to the default \"{name}\" channel"] = true
     GRM_L["The missing GRM channel has been recreated."] = true
@@ -1964,7 +1961,7 @@ GRML.SpanishMX = function()
     GRM_L["The web app can extract your GRM logs to Text, CSV, or JSON"] = true
     GRM_L["Alt Group Limit Audit"] = true
     GRM_L["None Found"] = true
-    GRM_L["altlimit"] = true        -- Slash command for alt group limit audit (original Eng always works, so feel free to change)
+    GRM_L["altlimit"] = true    -- Slash command for alt group limit audit (original Eng always works, so feel free to change)
 
     -- 1.99346
     GRM_L["View Official GRM Website"] = true
@@ -1975,14 +1972,10 @@ GRML.SpanishMX = function()
     GRM_L["Expansion Change Detected - Updating player server IDs..."] = true
     GRM_L["Database updated with new server IDs!"] = true
 
-    -- 1.99347
-    GRM_L["No"] = true
-    GRM_L["Loading..."] = true
-    
     -- 1.99372
     GRM_L["No"] = true
     GRM_L["Loading..."] = true
-    
+
     -- 1.99373
     GRM_L["Standard"] = true
     GRM_L["Move Anywhere"] = true
@@ -2011,32 +2004,32 @@ GRML.SpanishMX = function()
     GRM_L["API restricted by Blizzard - Officer note editing not possible."] = true
     GRM_L["(Unavailable in Retail)"] = true
     GRM_L["The Global Control string in your guild info needs to be updated. GRM no longer has the ability to do it. Please type /grm and go to the Options and Officer tab to re-obtain a new control text string to manually copy over."] = true
-    
+
     -- 1.99384
     GRM_L["NOTICE - Note Editing Restrictions Active - Unable to Edit"] = true
     GRM_L["Public Note Locations:"] = true
     GRM_L["Officer Note Locations:"] = true
     GRM_L["Due to addon limitations, the {num} public or officer notes cannot be edited automatically. You must edit manually."] = true
     GRM_L["Disregard notes located in Public or Officer notes"] = true
-    
+
     -- R1.99386
     GRM_L["Unable to Retrieve. Addons currently restricted."] = true
     GRM_L["The Log is already empty."] = true
     GRM_L["Only the visible non-filtered log entries will be cleared. Do you really wish to delete the {num} log entries?"] = true
     GRM_L["Only the currently filtered {num} log entries will be removed."] = true
-    
+
     -- R1.99387
-    GRM_L["Custom note exceeds maximum character limit of {num} and cannot be saved." ] = true
+    GRM_L["Custom note exceeds maximum character limit of {num} and cannot be saved."] = true
     GRM_L["Appended custom note for {name} exceeds the maximum character limit of {num} and cannot be saved."] = true
-    
+
     -- R1.99388
     GRM_L["You must be in a guild to view the Guild Log!"] = true
     GRM_L["You must be in a guild to view the Guild Macro Tool!"] = true
-    
+
     -- R1.99389
     GRM_L["Analyzing Guild Event Log..."] = true
     GRM_L["Relevant Log Entries Added: {num}"] = true
-    
+
     -- R1.9942
     GRM_L["Profession feature has been globally set to FULLY DISABLED."] = true
     GRM_L["Profession auto-updating has been globally DISABLED."] = true
@@ -2050,8 +2043,8 @@ GRML.SpanishMX = function()
     GRM_L["You do not have permission to edit the officer note."] = true
     GRM_L["This will remove the profession details from all player Custom Notes. Public and Officer Notes are restricted at your rank."] = true
     GRM_L["This will remove the profession details from all player notes: public, and custom. Officer Notes are restricted at your rank."] = true
-    GRM_L["This will remove the profession details from all player notes: officer, and custom. Public Notes are restricted at your rank." ] = true
-    
+    GRM_L["This will remove the profession details from all player notes: officer, and custom. Public Notes are restricted at your rank."] = true
+
     -- Nickname Update
     -- 1.995
     GRM_L["Player Nicknames must be no longer than {num} letters in length"] = true
@@ -2063,9 +2056,7 @@ GRML.SpanishMX = function()
     GRM_L["A shared nickname ({name}) has been set to {name2}'s alt group."] = true
     GRM_L["A nickname ({name}) has been set to {name2}"] = true
     GRM_L["{name} has removed the shared nickname from {name2}'s alt group."] = true
-    GRM_L["{name} has removed {name2}'s nickname."] = true
     GRM_L["Invalid Character: \"|\" is not allowed when making a nickname."] = true
-    GRM_L["Nicknames cannot contain special symbols like \'{name}\'"] = true
 
     -- Patching update
     GRM_L["The GRM update process has stalled due to a Lua error. Please report this bug to addon author on Discord!"] = true
@@ -2117,7 +2108,7 @@ GRML.SpanishMX = function()
     -- Forever labeling
     GRM_L["(Forever)"] = true
     GRM_L["Only Available in Classic or Forever"] = true
-    
+
     -- 1.9952
     GRM_L["First:"] = true
     GRM_L["Last:"] = true
@@ -2125,7 +2116,7 @@ GRML.SpanishMX = function()
     GRM_L["It is |CFFFF0000CRITICAL|r the player's First and Last name are spelled correctly, with the correct case, or they cannot be tracked correctly."] = true
     GRM_L["Please Enter a Valid Player First Name"] = true
     GRM_L["Please Enter a Valid Player Last Name"] = true
-    
+
     -- 1.9953
     GRM_L["Columns Manager"] = true
     GRM_L["Click in order to add columns:"] = true
@@ -2143,12 +2134,12 @@ GRML.SpanishMX = function()
     GRM_L["Click to add to Active Columns (or drag into position above)."] = true
     GRM_L["Only available in Cataclysm or later."] = true
     GRM_L["Reputation"] = true
-    
+
     -- 1.99531
     GRM_L["Addons Restricted while engaged in PVP. GRM initialization will continue when the {name} ends."] = true
     GRM_L["Addons Restricted while engaged in a Boss Fight. GRM initialization will continue when the combat ends"] = true
     GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = true
-    
+
     -- 1.9954
     GRM_L["Guild Statistics"] = true
     GRM_L["No Nickname"] = true
@@ -2169,8 +2160,6 @@ GRML.SpanishMX = function()
     GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
     GRM_L["Highlight All"] = true
     GRM_L["Close"] = true
-    GRM_L["All"] = true
-    GRM_L["Days"] = true
     GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
@@ -2225,5 +2214,5 @@ GRML.SpanishMX = function()
     GRM_L["Average Alts per Main"] = true
     GRM_L["Verified"] = true
     GRM_L["Refreshed!"] = true
-    
+
 end

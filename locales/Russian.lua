@@ -1006,6 +1006,7 @@ GRML.Russian = function()
     -- CLASSIC
     GRM_L["Social"] = "Социальное"
     GRM_L["Roster"] = "Состав"
+    GRM_L["roster"] = true
     GRM_L["Feature is disabled in WoW Classic"] = "Функция отключена в WoW Classic"
     GRM_L["Feature is disabled in TBC Classic"] = "Функция отключена в WoW TBC"    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
     GRM_L["(Classic)"] = "(Класика)"    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
@@ -2159,8 +2160,6 @@ GRML.Russian = function()
     GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
     GRM_L["Highlight All"] = true
     GRM_L["Close"] = true
-    GRM_L["All"] = true
-    GRM_L["Days"] = true
     GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
@@ -2215,8 +2214,7 @@ GRML.Russian = function()
     GRM_L["Average Alts per Main"] = true
     GRM_L["Verified"] = true
     GRM_L["Refreshed!"] = true
-    
-end
 
+end
 
     -- Anazing work Максим#0406 on Discord - Incredible work, really!

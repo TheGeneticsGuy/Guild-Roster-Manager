@@ -1006,6 +1006,7 @@ GRML.German = function()
     -- CLASSIC
     GRM_L["Social"] = "Soziales"
     GRM_L["Roster"] = "Liste"
+    GRM_L["roster"] = true
     GRM_L["Feature is disabled in WoW Classic"] = "Funktion in WoW Classic deaktiviert"
     GRM_L["Feature is disabled in TBC Classic"] = "Funktion in TBC Classic deaktiviert"    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
     GRM_L["(Classic)"] = "(Classic)"    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
@@ -2159,8 +2160,6 @@ GRML.German = function()
     GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
     GRM_L["Highlight All"] = true
     GRM_L["Close"] = true
-    GRM_L["All"] = true
-    GRM_L["Days"] = true
     GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
@@ -2215,9 +2214,8 @@ GRML.German = function()
     GRM_L["Average Alts per Main"] = true
     GRM_L["Verified"] = true
     GRM_L["Refreshed!"] = true
-    
-end
 
+end
 
     -- THANK YOU @Nehry for this full translation up to R1.20
     -- TY @Mythos for cleaning up translation work done up to R1.88
