@@ -3631,7 +3631,12 @@ local function JoinDateTooltip(self)
 end
 
 local function PlayerNameTooltip(self)
-    if not (self.ContextMenu and self.ContextMenu:IsVisible()) and not StaticPopup1:IsVisible() and self.GRM_MemberDetailNameText:IsMouseOver(1, -1, -1, 1) and GRM.GetMouseFocus(self) then
+    local contextVisible = self.ContextMenu and GRM.SafeBool(self.ContextMenu:IsVisible(), false)
+    local popupVisible   = StaticPopup1 and GRM.SafeBool(StaticPopup1:IsVisible(), false)
+    local isOverName     = GRM.SafeBool(self.GRM_MemberDetailNameText:IsMouseOver(1, -1, -1, 1), false)
+    local hasFocus       = isOverName and GRM.SafeBool(GRM.GetMouseFocus(self), false)
+
+    if not contextVisible and not popupVisible and isOverName and hasFocus then
         local textR, textG, textB = self.GRM_MemberDetailNameText:GetTextColor()
         self.GRM_MemberDetailServerNameToolTip:SetOwner(self.GRM_JoinDateText, "ANCHOR_CURSOR")
         self.GRM_MemberDetailServerNameToolTip:AddLine(GRM_G.currentName, textR, textG, textB)

@@ -2,10 +2,33 @@
 
 *12.1.7 Released*
 
+***NEW FEATURE - Updated Guild Audit - With Statistics***
+
+The audit window has been overhauled a bit. There is a new Nicknames column, but much of the backend work has been re-done in efforts to compartmentalize it. Due to the limitations of the Core GRM window, the audit is also now it's own window.
+
+**Key Features**
+
+* Audit Window is now housing to tools
+
+![Audit_Tools](https://i.imgur.com/QqNLeby.png)
+
+* Nickname column added to the audit
+
+* New Statistics Window - Access with `/grm stats` or by opening the audit window and clicking the Guild Stats button.
+
+![Stats Window](https://i.imgur.com/HISjiT1.png)
+
 ***Quality of Life***
 
 * `/grm roster` now also opens the custom GRM Roster.
 
+***BUG FIXES***
+
+* Fixed a bug that was causing the addon to never full load for some
+
+* Fixed a bug that could cause the sync to crashed when sharing some alt data.
+
+* Fixed a bug that could spam some Lua errors if mousing over our GRM frames when in a BG or other protected "secret" circumstances. Blizz now appears to be protecting certain boolean variables as "secret" now so I wrote a new secret check for bools to be used in tooling tool. Geesh!
 
 
 ## **VERSION 1.99531 - November 20th, 2026**

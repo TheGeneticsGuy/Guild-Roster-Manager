@@ -113,6 +113,16 @@ GRM.issecretvalue = function( value )
     return false
 end
 
+-- Method:          GRM.SafeBool()
+-- What it Does:    Returns a boolean value, but if the value is a secret value, it returns a fallback value instead
+-- Purpose:         Compatibility of all builds
+GRM.SafeBool = function(value, fallback)
+    if GRM.issecretvalue(value) then
+        return fallback or false
+    end
+    return value and true or false
+end
+
 -- Method:          GRM.GetMaxPlayerLevelByExpansion()
 -- What it Does:    Returns the max player based on the current expansion, not the build. 
 -- Purpose:         With things like  pre-patches, the actual real max level will not yet be expansion level, like 80, but not yet 90 for Midnight 12.0.
