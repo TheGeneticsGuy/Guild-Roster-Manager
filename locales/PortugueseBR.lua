@@ -53,8 +53,8 @@ GRML.PortugueseBR = function()
     GRM_L["Officer's Note:"] = "Nota de Oficial:"
     GRM_L["Officer's Note"] = "Nota de Oficial"
     GRM_L["Zone:"] = "Zona:"
-    GRM_L["(main)"] = true
-    GRM_L["( Main )"] = true    -- Context: This one is used on player data window, the other is smaller used in the alts list...
+    GRM_L["(main)"] = "(main)"
+    GRM_L["( Main )"] = "( Main )"    -- Context: This one is used on player data window, the other is smaller used in the alts list...
     GRM_L["Set as Main"] = "Setar como Main"
     GRM_L["Set as Alt"] = "Setar como Alt"
     GRM_L["Remove"] = "Remover"
@@ -66,12 +66,12 @@ GRML.PortugueseBR = function()
     GRM_L["Click here to set an Officer's Note"] = "Clique aqui para setar a Nota de Officer"
     GRM_L["Unable to Edit Officer Note at Rank"] = "Não é possível editar a Nota de Officer no Cargo"
     GRM_L["Unable to View Officer Note at Rank"] = "Não é possível ver a Nota de Officer no Cargo"
-    GRM_L["Online"] = true
+    GRM_L["Online"] = "Online"
     GRM_L["( Active )"] = "( Ativo )"    -- I included the parentheses here as I am not sure if any languages abstain from them, or use other notation. Feel free to remove if necessary
-    GRM_L["( AFK )"] = true
+    GRM_L["( AFK )"] = "( LDT )"
     GRM_L["( Busy )"] = "( Ocupado )"
     GRM_L["( Mobile )"] = "( Móvel )"
-    GRM_L["( Offline )"] = true
+    GRM_L["( Offline )"] = "( Offline )"
     GRM_L["Set Join Date"] = "Setar Data de Entrada"
     GRM_L["Edit Promo Date"] = "Editar Data de Promoção"
     GRM_L["Edit Join Date"] = "Editar Data de Entrada"
@@ -79,7 +79,7 @@ GRML.PortugueseBR = function()
     GRM_L["Group Invite"] = "Invite de Grupo"
     GRM_L["Date Promoted"] = "Data que foi Promovido"
     GRM_L["Last Online"] = "Última vez online"
-    GRM_L["Time In:"] = true    -- Context: "Time In" the current zone...
+    GRM_L["Time In:"] = "Tempo em:"    -- Context: "Time In" the current zone...
     GRM_L["Date Joined"] = "Data que Entrou"
     GRM_L["Join Date?"] = "Data que Entrou?"
     GRM_L["Player Was Previously Banned!"] = "Jogador foi Banido Anteriormente!"
@@ -138,7 +138,7 @@ GRML.PortugueseBR = function()
     GRM_L["Old Guild Rank:"] = "Velho Cargo de Guilda:"
     GRM_L["Additional Notes:"] = "Nota Adicional:"
     GRM_L["{name} has REINVITED {name2} to the guild"] = "{name} RECONVIDOU {name2} para a guilda"
-    GRM_L["(LVL: {num})"] = true    -- Context: LVL means Player Level - so Ex: (LVL: 110)
+    GRM_L["(LVL: {num})"] = "(NÍV: {num})"    -- Context: LVL means Player Level - so Ex: (LVL: 110)
     GRM_L["{name} has REJOINED the guild"] = "{name} REENTROU na guilda"
     GRM_L["{name} has JOINED the guild!"] = "{name} ENTROU na guilda!"
     GRM_L["Date Left:"] = "Data de Saída:"
@@ -175,7 +175,7 @@ GRML.PortugueseBR = function()
     GRM_L["Please Select Event to Add to Calendar"] = "Por Favor Selecione o Evento á ser Adicionado ao Calendário"
     GRM_L["{name}'s event has already been added to the calendar!"] = "o evento de {name} já foi adicionado ao calendário!"
     GRM_L["Please wait {num} more seconds to Add Event to the Calendar!"] = "Por Favor espere mais {num} segundos para Adicionar Evento ao Calendário!"
-    GRM_L["{name}'s Event Removed From the Queue!"] = true
+    GRM_L["{name}'s Event Removed From the Queue!"] = "Evento de {name} removido da fila!"
     GRM_L["Full Description:"] = "Descrição Total:"
 
     -- BAN WINDOW
@@ -209,8 +209,8 @@ GRML.PortugueseBR = function()
     GRM_L["No Reason Given"] = "Não Informado"
 
     -- ADDON USERS WINDOW
-    GRM_L["SYNC USERS"] = true
-    GRM_L["Ok!"] = true
+    GRM_L["SYNC USERS"] = "USUÁRIOS SYNC"
+    GRM_L["Ok!"] = "Ok!"
     GRM_L["Their Rank too Low"] = "Cargos Deles é Muito Baixo"
     GRM_L["Your Rank too Low"] = "Seu Cargo é Muito Baixo"
     GRM_L["Outdated Version"] = "Versão Desatualizada"
@@ -220,7 +220,7 @@ GRML.PortugueseBR = function()
     GRM_L["ONE Person is Online. Recommend It!"] = "UMA Pessoa está Online. Recomende!"
     GRM_L["{num} others are Online! Recommend It!"] = "Outros {num} estão Online! Recomende!"
     GRM_L["GRM Sync Info"] = "Informações de Sincronização do GRM"
-    GRM_L["Ver: {custom1}"] = true    -- Context:  Ver: R1.125  - Ver is short for Version
+    GRM_L["Ver: {custom1}"] = "Ver: {custom1}"    -- Context:  Ver: R1.125  - Ver is short for Version
     GRM_L["Name:"] = "Nome:"
     GRM_L["Version"] = "Versão"
     GRM_L["Sync"] = "Sincronia"
@@ -284,13 +284,13 @@ GRML.PortugueseBR = function()
     GRM_L["Display Changes"] = "Exibir Alterações"
 
     -- AUDIT WINDOW
-    GRM_L["AUDIT"] = true    -- Audit Tab name
+    GRM_L["AUDIT"] = "AUDIT"    -- Audit Tab name
     GRM_L["No Date Set"] = "Sem Data Setada"
-    GRM_L["Main"] = true
+    GRM_L["Main"] = "Main"
     GRM_L["Main or Alt?"] = "Main ou Alt?"
-    GRM_L["Alt"] = true
+    GRM_L["Alt"] = "Alt"
     GRM_L["Total Incomplete: {num} / {custom1}"] = "Total Incompletos: {num} / {custom1}"    -- Context: Total incomplete: 50 / 100    (50 out of 100)
-    GRM_L["Mains:\n{num}"] = true    -- Context: Number of "main" toons
+    GRM_L["Mains:\n{num}"] = "Mains:\n{num}"    -- Context: Number of "main" toons
     GRM_L["Unique Accounts:\n{num}"] = "Contas Únicas:\n{num}"
     GRM_L["All Complete"] = "Tudo Concluído"    -- Context: All dates have been added and are known, thus it states it is "All Complete"
     GRM_L["Set Incomplete to Unknown"] = "Setar Incompletos para Desconhecido"    -- Context: Implied to set ALL incomplete to unknown
@@ -300,43 +300,43 @@ GRML.PortugueseBR = function()
     GRM_L["Name"] = "Nome"
     GRM_L["Join Date"] = "Entrada"
     GRM_L["Promo Date"] = "Promovido"
-    GRM_L["Main/Alt"] = true
+    GRM_L["Main/Alt"] = "Main/Alt"
     GRM_L["Only Show Incomplete Guildies"] = "Apenas Exibir Membros Incompletos"
 
     -- ADDON SYSTEM MESSAGES
-    GRM_L["Guild Roster Manager"] = true
-    GRM_L["GRM:"] = true    -- Abbreviation for "Guild Roster Manager"
-    GRM_L["(Ver:"] = true    -- Ver: is short for Version:
-    GRM_L["GRM Updated:"] = true
-    GRM_L["Configuring Guild Roster Manager for {name} for the first time."] = true
-    GRM_L["Notification Set:"] = true
-    GRM_L["Report When {name} is ACTIVE Again!"] = true
-    GRM_L["Report When {name} Comes Online!"] = true
-    GRM_L["Report When {name} Goes Offline!"] = true
-    GRM_L["A new version of Guild Roster Manager is Available!"] = true
-    GRM_L["Please Upgrade!"] = true
-    GRM_L["Player Does Not Have a Time Machine!"] = true
-    GRM_L["Please choose a valid DAY"] = true
-    GRM_L["{name} has been Removed from the Ban List."] = true
-    GRM_L["Scanning for Guild Changes Now. One Moment..."] = true
-    GRM_L["Initializing Sync Action. One Moment..."] = true
-    GRM_L["No Players Currently Online to Sync With..."] = true
-    GRM_L["SYNC is currently not possible! Unable to Sync with guildies when guild chat is restricted."] = true
+    GRM_L["Guild Roster Manager"] = "Guild Roster Manager"
+    GRM_L["GRM:"] = "GRM:"    -- Abbreviation for "Guild Roster Manager"
+    GRM_L["(Ver:"] = "(Ver:"    -- Ver: is short for Version:
+    GRM_L["GRM Updated:"] = "GRM Atualizado:"
+    GRM_L["Configuring Guild Roster Manager for {name} for the first time."] = "Configurando o Guild Roster Manager para {name} pela primeira vez."
+    GRM_L["Notification Set:"] = "Notificação:"
+    GRM_L["Report When {name} is ACTIVE Again!"] = "Avisar quando {name} estiver ATIVO novamente!"
+    GRM_L["Report When {name} Comes Online!"] = "Avisar quando {name} ficar Online!"
+    GRM_L["Report When {name} Goes Offline!"] = "Avisar quando {name} ficar Offline!"
+    GRM_L["A new version of Guild Roster Manager is Available!"] = "Uma nova versão do Guild Roster Manager está disponível!"
+    GRM_L["Please Upgrade!"] = "Por favor, atualize!"
+    GRM_L["Player Does Not Have a Time Machine!"] = "O jogador não tem uma máquina do tempo!"
+    GRM_L["Please choose a valid DAY"] = "Escolha um DIA válido"
+    GRM_L["{name} has been Removed from the Ban List."] = "{name} foi removido da Lista de Banidos."
+    GRM_L["Scanning for Guild Changes Now. One Moment..."] = "Verificando alterações na guilda. Um momento..."
+    GRM_L["Initializing Sync Action. One Moment..."] = "Iniciando sincronização. Um momento..."
+    GRM_L["No Players Currently Online to Sync With..."] = "Nenhum jogador online para sincronizar..."
+    GRM_L["SYNC is currently not possible! Unable to Sync with guildies when guild chat is restricted."] = "SYNC indisponível! Não é possível sincronizar com membros quando o chat da guilda está restrito."
     GRM_L["Manual Scan Complete"] = true
-    GRM_L["Analyzing guild for the first time..."] = true
-    GRM_L["Building Profiles on ALL \"{name}\" members"] = true    -- {name} will be the Guild Name, for context
-    GRM_L["NOTIFICATION:"] = true    -- Context:  "Notification: Player is no longer AFK"
-    GRM_L["{name} is now ONLINE!"] = true
-    GRM_L["{name} is now OFFLINE!"] = true
-    GRM_L["{name} is No Longer AFK or Busy!"] = true
-    GRM_L["{name} is No Longer AFK or Busy, but they Went OFFLINE!"] = true
-    GRM_L["{name}'s saved data has been wiped!"] = true
-    GRM_L["Wiping all Saved Roster Data Account Wide! Rebuilding from Scratch..."] = true
-    GRM_L["Wiping all saved Guild data! Rebuilding from scratch..."] = true
+    GRM_L["Analyzing guild for the first time..."] = "Analisando a guilda pela primeira vez..."
+    GRM_L["Building Profiles on ALL \"{name}\" members"] = "Criando perfis para TODOS os membros de \"{name}\""    -- {name} will be the Guild Name, for context
+    GRM_L["NOTIFICATION:"] = "NOTIFICAÇÃO:"    -- Context:  "Notification: Player is no longer AFK"
+    GRM_L["{name} is now ONLINE!"] = "{name} está ONLINE agora!"
+    GRM_L["{name} is now OFFLINE!"] = "{name} está OFFLINE agora!"
+    GRM_L["{name} is No Longer AFK or Busy!"] = "{name} não está mais AFK ou Ocupado!"
+    GRM_L["{name} is No Longer AFK or Busy, but they Went OFFLINE!"] = "{name} não está mais AFK ou Ocupado, mas ficou OFFLINE!"
+    GRM_L["{name}'s saved data has been wiped!"] = "Os dados salvos de {name} foram apagados!"
+    GRM_L["Wiping all Saved Roster Data Account Wide! Rebuilding from Scratch..."] = "Apagando todos os dados salvos da conta! Reconstruindo do zero..."
+    GRM_L["Wiping all saved Guild data! Rebuilding from scratch..."] = "Apagando todos os dados salvos da guilda! Reconstruindo do zero..."
     GRM_L["Guild Log has been RESET!"] = true
-    GRM_L["{name} is now set as \"main\""] = true
-    GRM_L["{name} is no longer set as \"main\""] = true
-    GRM_L["Reset All of {name}'s Data?"] = true
+    GRM_L["{name} is now set as \"main\""] = "{name} agora está definido como \"main\""
+    GRM_L["{name} is no longer set as \"main\""] = "{name} não está mais definido como \"main\""
+    GRM_L["Reset All of {name}'s Data?"] = "Resetar todos os dados de {name}?"
 
     -- /grm help
     GRM_L["Opens Guild Log Window"] = "Abre Janela de Registros da Guilda"
@@ -388,7 +388,7 @@ GRML.PortugueseBR = function()
     GRM_L["GRM ERROR:"] = "ERRO GRM:"
     GRM_L["Com Message too large for server"] = "Mensagem de comunicação muito grande para o servidor"    -- Context: "Com message" is short-hand for "Communications message" - this is a technical error on syncing data.
     GRM_L["Prefix:"] = "Prefixo:"
-    GRM_L["Msg:"] = true    -- Context: Msg is short for Message
+    GRM_L["Msg:"] = "Msg:"    -- Context: Msg is short for Message
     GRM_L["Unable to register prefix > 16 characters: {name}"] = "Não foi possível registrar o prefixo > 16 caracteres: {name}"    -- Context: The {name} is the string code for the prefix. This is for debugging.
 
     --SLASH COMMANDS
@@ -400,7 +400,7 @@ GRML.PortugueseBR = function()
     GRM_L["version"] = "versão"    -- Context: "version" of the addon
     GRM_L["center"] = "centralizar"    -- Context: "center" the movable addon window back to center of screen
     GRM_L["sync"] = "sincronizar"    -- Context: "sync" the data between players one time now.
-    GRM_L["scan"] = true    -- Context: "scan" for guild roster changes one time now.
+    GRM_L["scan"] = "escan"    -- Context: "scan" for guild roster changes one time now.
 
     -- CLASSES
     GRM_L["Deathknight"] = "Cavaleiro da Morte"
@@ -457,8 +457,8 @@ GRML.PortugueseBR = function()
     GRM_L["Month"] = "Mês"
     GRM_L["HourBreak"] = ":"    -- Context, in English, and many languages, 11am = 11:00 -- or in French, 11h00   - the hour break is the ":" or the "h"
 
-    GRM_L["am"] = true
-    GRM_L["pm"] = true
+    GRM_L["am"] = "am"
+    GRM_L["pm"] = "pm"
     GRM_L["24HR_Notation"] = "";    -- if someone is using 24hr time notation in your country, instead of 12hr, how do you notate it? In English, there is no am/pm (though "hours" is technically right, but unnecessary)
 
     GRM_L["{num} year"] = "{num} ano"
@@ -469,24 +469,24 @@ GRML.PortugueseBR = function()
     GRM_L["{num} days"] = "{num} dias"
     GRM_L["< 1 day"] = "< 1 dia"
 
-    GRM_L["{num} yr"] = true
-    GRM_L["{num} yrs"] = true
-    GRM_L["{num} mo"] = true
-    GRM_L["{num} mos"] = true
-    GRM_L["{num} hr"] = true
-    GRM_L["{num} hrs"] = true
+    GRM_L["{num} yr"] = "{num} ano"
+    GRM_L["{num} yrs"] = "{num} anos"
+    GRM_L["{num} mo"] = "{num} mês"
+    GRM_L["{num} mos"] = "{num} meses"
+    GRM_L["{num} hr"] = "{num} hr"
+    GRM_L["{num} hrs"] = "{num} hrs"
     GRM_L["< 1 hour"] = "< 1 hora"
     GRM_L["{num} {custom1}"] = true    -- Context: This is a placeholder for ANY generic time data -- Ex:  "1 year" or "15 months" - The translation is set this is just to set the orientation of the number properly.
 
     -- MISC Punctuation
-    GRM_L[","] = true    -- I know in some Asia languages, a comma is not used, but something similar, for example.
+    GRM_L[","] = ","    -- I know in some Asia languages, a comma is not used, but something similar, for example.
 
     -- Updates 1.126
     GRM_L["General"] = "Geral"
     GRM_L["General:"] = "Geral:"
-    GRM_L["Scan"] = true
+    GRM_L["Scan"] = "Scan"
     GRM_L["Help"] = "Ajuda"
-    GRM_L["UI"] = true    -- UI for User Interface. Abbreviation for changing custom UI featuers, like coloring of <M> main
+    GRM_L["UI"] = "UI"    -- UI for User Interface. Abbreviation for changing custom UI featuers, like coloring of <M> main
     GRM_L["Officer"] = "Oficial"    -- as in, "Officer" rank
     GRM_L["Open Addon Window"] = "Abrir Janela do Addon"
     GRM_L["Sync Addon Settings on All Alts in Same Guild"] = "Sincronizar Configurações de Addon em Todos os Alts na Mesma Guilda"
@@ -497,7 +497,7 @@ GRML.PortugueseBR = function()
     GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = "|CFFE6CC7FClique com o Direito|r para Resetar para 100%"    -- for the Options slider tooltip
     GRM_L["|CFFE6CC7FRight-Click|r to Set Notification of Status Change"] = "|CFFE6CC7FClique com o Direito|r para Setar Notificações de Mudança de Status"
     -- tooltip end
-    GRM_L["GRM"] = true
+    GRM_L["GRM"] = "GRM"
     GRM_L["Include Unknown as Incomplete"] = "Incluir Desconhecido como Incompleto"    -- Context: Unknown in the Audit Tab will be hidden if filtering out complete players
     GRM_L["You Do Not Have Permission to Add Events to Calendar"] = "Você Não Tem Permissão para Adicionar Eventos no Calendário"
     GRM_L["Please Select Which Join Date to Sync"] = "Por Favor Selecione Qual Data de Entrada para Sincronizar"
@@ -516,7 +516,7 @@ GRML.PortugueseBR = function()
     GRM_L["Backup Point Removed for Guild \"{name}\""] = "Ponto de Backup Removido para Guilda \"{name}\""
     GRM_L["Backup Point Restored for Guild \"{name}\""] = "Ponto de Backup Restaurado para Guilda \"{name}\""
     GRM_L["Backup Point Set for Guild \"{name}\""] = "Ponto de Backup Setado para Guilda \"{name}\""
-    GRM_L["Backup"] = true
+    GRM_L["Backup"] = "Backup"
     GRM_L["Horde"] = "Horda"
     GRM_L["Alliance"] = "Aliança"
     GRM_L["Creation Date"] = "Data de Criação"
@@ -539,7 +539,7 @@ GRML.PortugueseBR = function()
     GRM_L["{name} has been removed from the database."] = "{name} foi removido do banco de dados."    -- The Guild Name has been removed from the database
 
     -- update 1.141
-    GRM_L["Only Restrict Incoming Player Data to Rank Threshold, not Outgoing"] = true
+    GRM_L["Only Restrict Incoming Player Data to Rank Threshold, not Outgoing"] = "Restringir apenas dados recebidos de jogadores ao limite de cargo, não enviados"
     GRM_L["Total Entries: {num}"] = "Total de Entradas: {num}"
     GRM_L["Search Filter"] = "Filtro de Pesquisa"
 
@@ -617,7 +617,7 @@ GRML.PortugueseBR = function()
 
     -- R1.1482
     GRM_L["Shift-Click Name On Roster Also Works"] = "Shift-Clique no Nome Da Lista Também Funciona="
-    GRM_L["Tooltip Scale:"] = true
+    GRM_L["Tooltip Scale:"] = "Escala Tooltip:"
     GRM_L["{custom1} to Change the Language"] = "{custom1} para Mudar o Formato de Exibição"
     GRM_L["{custom1} to Change Display Format"] = "{custom1} para Mudar o Formato de Exibição"
     GRM_L["{custom1} to Change the Font"] = "{custom1} para Mudar a Fonte"
@@ -674,12 +674,12 @@ GRML.PortugueseBR = function()
     GRM_L["GRM window will open when combat ends."] = "Janela do GRM vai abrir quando sair de combate."
 
     -- R1.24
-    GRM_L["This also will change the <Alt> format to match"] = true
-    GRM_L["M"] = true    -- Of note, the "M" is short for "Main" and this is the reference to the main tag on alts in guild chat. For use in the Main tagging <M> (M) etc...
-    GRM_L["A"] = true
+    GRM_L["This also will change the <Alt> format to match"] = "Isso também mudará o formato de <Alt> para combinar"
+    GRM_L["M"] = "M"    -- Of note, the "M" is short for "Main" and this is the reference to the main tag on alts in guild chat. For use in the Main tagging <M> (M) etc...
+    GRM_L["A"] = "A"
 
     -- R1.25
-    GRM_L["Include \"Joined:\" tag with the date."] = true    -- the \" is so you include the qutoations in the actual text. You need them or it closes the phrase.
+    GRM_L["Include \"Joined:\" tag with the date."] = "Incluir tag \"Entrou:\" com a data."    -- the \" is so you include the qutoations in the actual text. You need them or it closes the phrase.
     GRM_L["GRM Auto-Detect! {name} has joined the guild and will be set as Main"] = "Auto-Detecção do GRM! {name} entrou na guilda e vai ser setado como Main"    -- Main auto-detect message
 
     -- R1.26
@@ -694,7 +694,7 @@ GRML.PortugueseBR = function()
     GRM_L["Officer Note:"] = "Nota Oficial:"
     GRM_L["Public Note"] = "Nota Pública "
     GRM_L["Officer Note"] = "Nota Oficial"
-    GRM_L["Show Public, Officer, and Custom Notes on Log Entries of Left Players"] = true
+    GRM_L["Show Public, Officer, and Custom Notes on Log Entries of Left Players"] = "Mostrar notas públicas, de oficial e personalizadas em registros de jogadores que saíram"
     GRM_L["Hard Reset"] = "Reset Total"
     GRM_L["Hard reset of ALL GRM data, account-wide. Game will reload!"] = "Reset total de TODOS os dados do GRM. O jogo será recarregado!"
     GRM_L["Only recommend to kick if all player linked alts exceed max time"] = "Apenas recomendar expulsar se todos os alts vinculados do jogador excederem o tempo máximo"
@@ -717,7 +717,7 @@ GRML.PortugueseBR = function()
     GRM_L["Sync With {name} is Complete..."] = "Sincronização Com {name} está Completa..."
     GRM_L["|CFFE6CC7FLeft-Click|r and drag to move this button."] = "|CFFE6CC7FClique com o Esquerdo|r e arraste para mover esse botão."
     GRM_L["{custom1} and drag to move this button anywhere."] = "{custom1} e arraste para mover esse botão pra qualquer lugar."
-    GRM_L["MOTD:"] = true    -- Message Of The Day = M.O.T.D = MOTD -
+    GRM_L["MOTD:"] = "MOTD:"    -- Message Of The Day = M.O.T.D = MOTD -
     GRM_L["minimap"] = "minimapa"
 
     -- R1.31
@@ -797,7 +797,7 @@ GRML.PortugueseBR = function()
 
     -- R1.43
     GRM_L["One moment, requesting additional details on {name} from the server. Ban List will soon update."] = "Um momento, solicitando detalhes adicionais sobre {name} no servidor. A Lista de Ban será atualizada em breve."
-    GRM_L["Unable to identify {name}. Ensure your spelling is accurate and the correct realm is selected!"] = true
+    GRM_L["Unable to identify {name}. Ensure your spelling is accurate and the correct realm is selected!"] = "Não foi possível identificar {name}. Verifique a ortografia e se o reino correto está selecionado!"
     GRM_L["(Unable to Identify)"] = "(Não Foi Possível Identificar)"    -- As in, unable to identify on the server, they possibly server transferred off but are still on ban list
     GRM_L["|CFFE6CC7FClick|r to select player class"] = "|CFFE6CC7FClique|r para selecionar a classe do jogador"
     GRM_L["|CFFE6CC7FClick|r to select player's realm."] = "|CFFE6CC7FClique|r para selecionar o reino do jogador."
@@ -822,8 +822,8 @@ GRML.PortugueseBR = function()
     -- 1.56
     -- More slash commands
     GRM_L["kick"] = "expulsar"
-    GRM_L["ban"] = true
-    GRM_L["audit"] = true
+    GRM_L["ban"] = "ban"
+    GRM_L["audit"] = "audit"
     GRM_L["log"] = "registro"
     GRM_L["event"] = "evento"
     GRM_L["events"] = "eventos"
@@ -835,7 +835,7 @@ GRML.PortugueseBR = function()
 
     GRM_L["GRM Date"] = "Data do GRM"
     GRM_L["Note Date"] = "Data da Nota"
-    GRM_L["Status"] = true
+    GRM_L["Status"] = "Status"
     GRM_L["Refresh"] = "Renovar"
     GRM_L["Clear Selection"] = "Limpar Seleção"
     GRM_L["Fix all mismatched note dates with GRM saved date"] = "Corrijir todas as datas de notas incompatíveis com a data salva do GRM"
@@ -877,7 +877,7 @@ GRML.PortugueseBR = function()
     GRM_L["Mismatched dates"] = "Datas Incompatíveis"
     GRM_L["Matching date found in wrong note location"] = "Data Compatível achada em local errado da nota"
     GRM_L["Date not added to note"] = "Data não adicionada a nota"
-    GRM_L["Mismatched dates, and found in wrong note location"] = true
+    GRM_L["Mismatched dates, and found in wrong note location"] = "Datas incompatíveis e encontradas no local errado da nota"
     GRM_L["Mismatched date found in multiple locations, including correct"] = "Data Incompatível achada em locais múltiplos, inclusive o certo"
     GRM_L["Mismatched date found in multiple incorrect note locations"] = "Data Incompatível achada em múltiplos locais incorretos de nota"
     GRM_L["Matching date found in multiple incorrect note locations"] = "Data Compatível achada em múltiplos locais errados da nota"
@@ -894,7 +894,7 @@ GRML.PortugueseBR = function()
 
     -- 1.57
     GRM_L["Full Log Message:"] = "Mensagem de Log Completa:"
-    GRM_L["Log Entry Tooltip"] = true
+    GRM_L["Log Entry Tooltip"] = "Tooltip de Registro"
     GRM_L["1 entry has been removed from the log"] = "1 entrada foi removida do registro"
     GRM_L["{num} entries have been removed from the log"] = "{num} entradaa foram removidas do registro"
 
@@ -941,7 +941,7 @@ GRML.PortugueseBR = function()
     GRM_L["Kick"] = "Expulsar"
     GRM_L["Promote"] = "Promover"
     GRM_L["Demote"] = "Rebaixar"
-    GRM_L["Macro:"] = true
+    GRM_L["Macro:"] = "Macro:"
     GRM_L["Macro Size: {num}/255"] = "Tamanho da Macro: {num}/255"    -- "Macro Size: 242/255"
     GRM_L["Action"] = "Ação"
     GRM_L["Ignored Action:"] = "Ação Ignorada:"    -- As in, the action being ignored, be it kick or promote or demote.
@@ -1004,9 +1004,9 @@ GRML.PortugueseBR = function()
     GRM_L["Macro Tool: {num}"] = "Ferramenta de Macro: {num}"
 
     -- CLASSIC
-    GRM_L["Social"] = true
+    GRM_L["Social"] = "Social"
     GRM_L["Roster"] = "Lista"
-    GRM_L["roster"] = true
+    GRM_L["roster"] = "membros"
     GRM_L["Feature is disabled in WoW Classic"] = "Recurso desativado no WoW Clássico"
     GRM_L["Feature is disabled in TBC Classic"] = "Recurso desativado no TBC Clássico"    -- Just laying groundwork now in case Blizz ever releases it. Calendar was not added until WOTLK
     GRM_L["(Classic)"] = "(Clássico)"    -- tooltip tag that shows only on the minimap mosueover version tooltip in Classic
@@ -1034,1185 +1034,1185 @@ GRML.PortugueseBR = function()
     GRM_L["If the date is accurate, right click and select 'Confirm Date'"] = "Se a data estiver precisa, clique com o direito e selecione 'Confirmar Data'"
 
     -- 1.74
-    GRM_L["Class Colorize Names in Guild Member Alerts"] = true
-    GRM_L["All player custom notes re-enabled for sync and their checkboxes set."] = true
+    GRM_L["Class Colorize Names in Guild Member Alerts"] = "Colorir nomes por classe nos alertas de membros da guilda"
+    GRM_L["All player custom notes re-enabled for sync and their checkboxes set."] = "Todas as notas personalizadas de jogadores foram reativadas para sincronização e suas caixas marcadas."
 
     -- 1.75
-    GRM_L["!note"] = true    -- !note in English will always work. This gives you the option of creating your own key to register a public note.
-    GRM_L["No officer online to set {name}'s note"] = true
-    GRM_L["No officer is currently online to update your note"] = true
-    GRM_L["Allow Guild Members to Type \"!note notehere\" to Set Their Own Public Note"] = true
-    GRM_L["Enabled"] = true    -- As in, the opposite of Disabled
-    GRM_L["'!note' trigger has been globally ENABLED"] = true
-    GRM_L["'!note' trigger has been globally DISABLED"] = true
+    GRM_L["!note"] = "!nota"    -- !note in English will always work. This gives you the option of creating your own key to register a public note.
+    GRM_L["No officer online to set {name}'s note"] = "Nenhum oficial online para definir a nota de {name}"
+    GRM_L["No officer is currently online to update your note"] = "Nenhum oficial está online no momento para atualizar sua nota"
+    GRM_L["Allow Guild Members to Type \"!note notehere\" to Set Their Own Public Note"] = "Permitir que membros digitem \"!nota suanota\" para definir sua nota pública"
+    GRM_L["Enabled"] = "Ativado"    -- As in, the opposite of Disabled
+    GRM_L["'!note' trigger has been globally ENABLED"] = "Gatilho '!nota' foi ATIVADO globalmente"
+    GRM_L["'!note' trigger has been globally DISABLED"] = "Gatilho '!nota' foi DESATIVADO globalmente"
 
     -- 1.76
-    GRM_L["Same Rank"] = true    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
-    GRM_L["Higher Rank"] = true    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
-    GRM_L["Limited Features. There is no Calendar in Classic"] = true    -- Events Tab top warning
-    GRM_L["This only affects settings for your current guild: {name}"] = true    -- Tooltip for Options > General > Sync settings to all alts in same guild
-    GRM_L["GC"] = true    -- Options window, acronym for "Global Controls" and will be adjacent to all settings that have global controls
-    GRM_L["*GC = Global Control - Use Guild Info to Force Setting For All"] = true    -- Top left Options window
+    GRM_L["Same Rank"] = "Mesmo posto"    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
+    GRM_L["Higher Rank"] = "Posto maior"    -- Macro Tool, Ignore List window - tooltip info on why no action is being done on some players who may be on it.
+    GRM_L["Limited Features. There is no Calendar in Classic"] = "Recursos limitados. Não há Calendário no Classic"    -- Events Tab top warning
+    GRM_L["This only affects settings for your current guild: {name}"] = "Isso afeta apenas as configurações da sua guilda atual: {name}"    -- Tooltip for Options > General > Sync settings to all alts in same guild
+    GRM_L["GC"] = "CG"    -- Options window, acronym for "Global Controls" and will be adjacent to all settings that have global controls
+    GRM_L["*GC = Global Control - Use Guild Info to Force Setting For All"] = "*CG = Controle Global - Usa Info da Guilda para forçar config. para todos"    -- Top left Options window
     GRM_L["Set Global Controls"] = true    -- Options > Officer Tab > Bottom left export button
-    GRM_L["Global Control Values Set in Guild Info"] = true    -- Export GuildInfo tool tooltip
-    GRM_L["Configure your settings. Click to set in Guild Info"] = true    -- Tooltip line 2- same as above
-    GRM_L["Unable to add globals controls to GuildInfo. There is not enough room."] = true    -- If export of globals is not able to complete
-    GRM_L["Global controls exported to the guild info note. Updating..."] = true    -- Success in exporting
-    GRM_L["Your rank cannot edit the Guild Info"] = true    -- Mouseover tooltip helper for people without MOTD edit access
-    GRM_L["All global controls are already set. You must Edit or Remove the settings manually in the guild Info."] = true;
-    GRM_L["Do you really want to wipe all GRM data and settings account-wide?"] = true
-    GRM_L["Are you sure your settings are configured and ready for global controls?"] = true
-    GRM_L["Players the same rank or higher will not be shown"] = true
-    GRM_L["Macro"] = true    -- For the slash command  /grm tool or /grm macro - same thing
+    GRM_L["Global Control Values Set in Guild Info"] = "Valores de Controle Global definidos na Info da Guilda"    -- Export GuildInfo tool tooltip
+    GRM_L["Configure your settings. Click to set in Guild Info"] = "Configure suas opções. Clique para definir na Info da Guilda"    -- Tooltip line 2- same as above
+    GRM_L["Unable to add globals controls to GuildInfo. There is not enough room."] = "Não foi possível adicionar controles globais à Info da Guilda. Não há espaço suficiente."    -- If export of globals is not able to complete
+    GRM_L["Global controls exported to the guild info note. Updating..."] = "Controles globais exportados para a nota de info da guilda. Atualizando..."    -- Success in exporting
+    GRM_L["Your rank cannot edit the Guild Info"] = "Seu posto não pode editar a Info da Guilda"    -- Mouseover tooltip helper for people without MOTD edit access
+    GRM_L["All global controls are already set. You must Edit or Remove the settings manually in the guild Info."] = "Todos os controles globais já estão definidos. Você deve editar ou remover as configurações manualmente na Info da Guilda.";
+    GRM_L["Do you really want to wipe all GRM data and settings account-wide?"] = "Você realmente quer apagar todos os dados e configurações do GRM em toda a conta?"
+    GRM_L["Are you sure your settings are configured and ready for global controls?"] = "Tem certeza de que suas configurações estão prontas para os controles globais?"
+    GRM_L["Players the same rank or higher will not be shown"] = "Jogadores do mesmo posto ou superior não serão exibidos"
+    GRM_L["Macro"] = "Macro"    -- For the slash command  /grm tool or /grm macro - same thing
 
     -- 1.77
-    GRM_L["Add Custom Rule"] = true    -- Kick Macro Tool - custom rule button right side
-    GRM_L["Former Members"] = true    -- Export tool
-    GRM_L["Data Export"] = true
-    GRM_L["*Max Export is 500 Log Entries at a Time"] = true
-    GRM_L["*Max Export is 500 Members at a Time"] = true
-    GRM_L["*Max Export is 500 Former Members at a Time"] = true
-    GRM_L["*Export obeys the current log display filters"] = true
-    GRM_L["Select Line Range:"] = true
-    GRM_L["Select Member Range:"] = true
-    GRM_L["Export Selection"] = true
-    GRM_L["Export Next {num}"] = true    -- As in, "Export next 500" names or log lines
-    GRM_L["Export Prev {num}"] = true    -- As in, Export Previous name
-    GRM_L["Total Members: {num}"] = true
-    GRM_L["Total Former Members: {num}"] = true
-    GRM_L["Class"] = true    -- As in Class Name, there is currently a "Class:" we need one with the colon
-    GRM_L["Guild Rep"] = true    -- Guild Faction reputation (abbreviated)
-    GRM_L["Last Online (Days)"] = true
-    GRM_L["Spreadsheet Headers"] = true
-    GRM_L["Auto Include Headers"] = true    -- Auto include headers on the export frame, as in the column headers for each category on member and former mebers
-    GRM_L["These will only be included if exporting from the top of the table"] = true    -- tooltip for the auto-Included export checkbutton
-    GRM_L["Export"] = true
-    GRM_L["This will be rounded to the nearest day"] = true
-    GRM_L["Clearing Log Export. A filter setting has been changed."] = true    -- If the filter settings have been modified, the export string should be cleared and re-done
-    GRM_L["No Tag"] = true    -- Main Tag
-    GRM_L["Delimiter:"] = true    -- Delimiter selection for Export window
-    GRM_L["The selected delimiter will be removed from all notes on export"] = true
-    GRM_L["Choose thoughtfully"] = true
-    GRM_L["{name}'s note has been updated!"] = true
-    GRM_L["Locked. Press ESC"] = true    -- Mouseover Locked text in top right.
-    GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = true
-    GRM_L["Feel free to recommend a delimiter you wish to use to the author"] = true
-    GRM_L["Export Tool"] = true
+    GRM_L["Add Custom Rule"] = "Adicionar regra"    -- Kick Macro Tool - custom rule button right side
+    GRM_L["Former Members"] = "Ex-membros"    -- Export tool
+    GRM_L["Data Export"] = "Exportar Dados"
+    GRM_L["*Max Export is 500 Log Entries at a Time"] = "*Máximo de exportação é 500 registros por vez"
+    GRM_L["*Max Export is 500 Members at a Time"] = "*Máximo de exportação é 500 membros por vez"
+    GRM_L["*Max Export is 500 Former Members at a Time"] = "*Máximo de exportação é 500 ex-membros por vez"
+    GRM_L["*Export obeys the current log display filters"] = "*A exportação obedece aos filtros de exibição de registro atuais"
+    GRM_L["Select Line Range:"] = "Intervalo de linhas:"
+    GRM_L["Select Member Range:"] = "Intervalo de membros:"
+    GRM_L["Export Selection"] = "Exportar Seleção"
+    GRM_L["Export Next {num}"] = "Exportar Próx. {num}"    -- As in, "Export next 500" names or log lines
+    GRM_L["Export Prev {num}"] = "Exportar Ant. {num}"    -- As in, Export Previous name
+    GRM_L["Total Members: {num}"] = "Total de Membros: {num}"
+    GRM_L["Total Former Members: {num}"] = "Total de ex-membros: {num}"
+    GRM_L["Class"] = "Classe"    -- As in Class Name, there is currently a "Class:" we need one with the colon
+    GRM_L["Guild Rep"] = "Rep. Guilda"    -- Guild Faction reputation (abbreviated)
+    GRM_L["Last Online (Days)"] = "Últ. Online (Dias)"
+    GRM_L["Spreadsheet Headers"] = "Cabeçalhos da planilha"
+    GRM_L["Auto Include Headers"] = "Incluir cabeç. auto."    -- Auto include headers on the export frame, as in the column headers for each category on member and former mebers
+    GRM_L["These will only be included if exporting from the top of the table"] = "Só serão incluídos ao exportar do topo da tabela"    -- tooltip for the auto-Included export checkbutton
+    GRM_L["Export"] = "Exportar"
+    GRM_L["This will be rounded to the nearest day"] = "Isso será arredondado para o dia mais próximo"
+    GRM_L["Clearing Log Export. A filter setting has been changed."] = "Limpando exportação de log. Um filtro foi alterado."    -- If the filter settings have been modified, the export string should be cleared and re-done
+    GRM_L["No Tag"] = "Sem Tag"    -- Main Tag
+    GRM_L["Delimiter:"] = "Delimitador:"    -- Delimiter selection for Export window
+    GRM_L["The selected delimiter will be removed from all notes on export"] = "O delimitador selecionado será removido de todas as notas ao exportar"
+    GRM_L["Choose thoughtfully"] = "Escolha com cuidado"
+    GRM_L["{name}'s note has been updated!"] = "A nota de {name} foi atualizada!"
+    GRM_L["Locked. Press ESC"] = "Travado. Pressione ESC"    -- Mouseover Locked text in top right.
+    GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = "|CFFE6CC7FClique|r para selecionar p/ remoção"
+    GRM_L["Feel free to recommend a delimiter you wish to use to the author"] = "Sinta-se à vontade para recomendar um delimitador ao autor"
+    GRM_L["Export Tool"] = "Exportação"
     GRM_L["Opens the Data Export Tool"] = true
-    GRM_L["Opens the Advanced Macro Tool"] = true
+    GRM_L["Opens the Advanced Macro Tool"] = "Abre a ferramenta avançada de macros"
 
     -- 1.78
-    GRM_L["Hurray!"] = true    -- A short cheer! Like "Yay!" except "Hurray!"
-    GRM_L["{name} has Reached the {num} Level Cap! {custom1}"] = true    -- Arkaan has Reached the 120 Level Cap! Hurray!
+    GRM_L["Hurray!"] = "Viva!"    -- A short cheer! Like "Yay!" except "Hurray!"
+    GRM_L["{name} has Reached the {num} Level Cap! {custom1}"] = "{name} atingiu o nível máximo {num}! {custom1}"    -- Arkaan has Reached the 120 Level Cap! Hurray!
 
     -- 1.80
-    GRM_L["Core Window:"] = true
-    GRM_L["Mouseover Player Details:"] = true
-    GRM_L["Macro Tool:"] = true
-    GRM_L["Export Tool:"] = true
-    GRM_L["Audit Join Date Tool:"] = true
-    GRM_L["Right-Click to Reset"] = true
-    GRM_L["WARNING: Clear the text box before re-scaling or you may lock up your system"] = true
-    GRM_L["Resets ALL settings, not just the ones on this page"] = true
-    GRM_L["Open MouseOver"] = true
-    GRM_L["Open Macro Tool"] = true
-    GRM_L["Open Export Tool"] = true
-    GRM_L["Open Join Date Tool"] = true
+    GRM_L["Core Window:"] = "Janela principal:"
+    GRM_L["Mouseover Player Details:"] = "Detalhes ao passar o mouse:"
+    GRM_L["Macro Tool:"] = "Macros:"
+    GRM_L["Export Tool:"] = "Exportação:"
+    GRM_L["Audit Join Date Tool:"] = "Auditar data de entrada:"
+    GRM_L["Right-Click to Reset"] = "Botão dir. p/ redefinir"
+    GRM_L["WARNING: Clear the text box before re-scaling or you may lock up your system"] = "AVISO: Limpe a caixa de texto antes de redimensionar ou seu sistema pode travar"
+    GRM_L["Resets ALL settings, not just the ones on this page"] = "Redefine TODAS as configurações, não apenas as desta página"
+    GRM_L["Open MouseOver"] = "Abrir MouseOver"
+    GRM_L["Open Macro Tool"] = "Abrir Macros"
+    GRM_L["Open Export Tool"] = "Abrir Exportação"
+    GRM_L["Open Join Date Tool"] = "Abrir Data de Entrada"
 
     -- 1.81
-    GRM_L["Race"] = true
-    GRM_L["Sex"] = true
-    GRM_L["Male"] = true
-    GRM_L["Female"] = true
-    GRM_L["{name} {name2}"] = true    -- This might seem weird, but the format is "Race Sex" In other words, "Orc Male" or "Nightborne Female" and so on. Adjust how you see fit, it appears in the mouseover tooltip on the player name
+    GRM_L["Race"] = "Raça"
+    GRM_L["Sex"] = "Sexo"
+    GRM_L["Male"] = "Masc."
+    GRM_L["Female"] = "Fem."
+    GRM_L["{name} {name2}"] = "{name} {name2}"    -- This might seem weird, but the format is "Race Sex" In other words, "Orc Male" or "Nightborne Female" and so on. Adjust how you see fit, it appears in the mouseover tooltip on the player name
 
     -- 1.82
-    GRM_L["Disabled While Player is Grouped"] = true
-    GRM_L["SYNC is currently disabled while you are grouped. Due to server restricted addon to addon talk data caps, and in an effort to avoid clogging up the shared global comm space of all addons, sync will be temporarily restricted while grouped."] = true
+    GRM_L["Disabled While Player is Grouped"] = "Desativado Enquanto o Jogador Está em Grupo"
+    GRM_L["SYNC is currently disabled while you are grouped. Due to server restricted addon to addon talk data caps, and in an effort to avoid clogging up the shared global comm space of all addons, sync will be temporarily restricted while grouped."] = "A SINC está atualmente desativada enquanto você está em grupo. Devido aos limites de dados de comunicação entre addons impostos pelo servidor e para evitar congestionar o canal global compartilhado, a sincronização será temporariamente restrita em grupo."
 
     -- 1.85
-    GRM_L["The note is too long. Only the first {num} characters will be set."] = true
+    GRM_L["The note is too long. Only the first {num} characters will be set."] = "A nota é muito longa. Apenas os primeiros {num} caracteres serão definidos."
     GRM_L["Apply Only to Selected Ranks"] = true
-    GRM_L["Unable to create hotkey macro. Player is currently in combat and action is restricted. It will auto-build once out of combat."] = true
-    GRM_L["No player data found, recommend full removal."] = true
-    GRM_L["OR"] = true    -- "Or" as in  This OR that  Use this button OR that button -- Advanced JD audit tool.
-    GRM_L["Use Promo Date"] = true
-    GRM_L["Use Join Date"] = true
-    GRM_L["Send to Promo Date"] = true
-    GRM_L["Send to Join Date"] = true
-    GRM_L["(Press Tab to Cycle)"] = true
-    GRM_L["(Press Enter to Select)"] = true
-    GRM_L["Setting join date to destination index {num} is not valid. Value must be between 0 and 3. Setting to default of Officer Note."] = true
-    GRM_L["Join Dates Globally Changed to no longer be added to the note when a player joins the guild"] = true
-    GRM_L["Your Guild Leader has disabled adding join dates to player notes"] = true
-    GRM_L["Unable to Modify. Global setting DISABLES adding the join date automatically. "] = true
-    GRM_L["General Sync"] = true
-    GRM_L["Ban Sync"] = true
-    GRM_L["Custom Sync"] = true
-    GRM_L["Auto Join date"] = true
-    GRM_L["Include Headers"] = true;
-    GRM_L["Join Header"] = true;
-    GRM_L["ReJoin Header"] = true;
-    GRM_L["!note Control"] = true
-    GRM_L["You need to clear {num} characters to fit the control tags"] = true
-    GRM_L["A new format exists for global settings controls."] = true
-    GRM_L["Go to GRM window > Options > Officer Tab > \"Set Global Controls\""] = true
-    GRM_L["Remove the old format when all guildies have updated properly. You may wish to leave it in Guild Info until then."] = true
-    GRM_L["It may take up to 60 seconds for other guild members to detect the changes and update."] = true
-    GRM_L["Resets only the settings on this page"] = true
-    GRM_L["Resets only the Export Settings"] = true
-    GRM_L["Resets all Macro Tool Rules and Settings"] = true
-    GRM_L["Are you sure you want to reset all Macro Tool Rules and Settings?"] = true
-    GRM_L["Export settings to unify sync controls, timestamp format, and so on with your officers and members."] = true
-    GRM_L["Consult with your guild leader and export settings to unify sync controls, timestamp format, and so on."] = true
-    GRM_L["Global controls have not yet been set!"] = true
-    GRM_L["Include Birthdays as Incomplete"] = true
-    GRM_L["Make room and transfer before clearing"] = true
-    GRM_L["1 player has a join date listed in the incorrect note."] = true    -- Singular (Join Date Audit tool - bottom button mouseover) - rare tooltip use
-    GRM_L["{num} players have join dates listed in the incorrect note."] = true    -- Plural (same)
-    GRM_L["Otherwise, {num} notes are ready to be cleared from the incorrect location"] = true    -- Plural (same tooltip)
-    GRM_L["Otherwise, 1 note is ready to be cleared from the incorrect location"] = true    -- Plural (same tooltip)
+    GRM_L["Unable to create hotkey macro. Player is currently in combat and action is restricted. It will auto-build once out of combat."] = "Não foi possível criar a macro de atalho. O jogador está em combate e a ação está restrita. Ela será criada automaticamente ao sair de combate."
+    GRM_L["No player data found, recommend full removal."] = "Nenhum dado do jogador encontrado, recomenda-se remoção completa."
+    GRM_L["OR"] = "OU"    -- "Or" as in  This OR that  Use this button OR that button -- Advanced JD audit tool.
+    GRM_L["Use Promo Date"] = "Usar Data Promo."
+    GRM_L["Use Join Date"] = "Usar Data Entr."
+    GRM_L["Send to Promo Date"] = "Enviar p/ Data Promo."
+    GRM_L["Send to Join Date"] = "Enviar p/ Data Entr."
+    GRM_L["(Press Tab to Cycle)"] = "(Tab para Alternar)"
+    GRM_L["(Press Enter to Select)"] = "(Enter para Selecionar)"
+    GRM_L["Setting join date to destination index {num} is not valid. Value must be between 0 and 3. Setting to default of Officer Note."] = "Definir a data de entrada para o índice de destino {num} não é válido. O valor deve estar entre 0 e 3. Definindo para o padrão: Nota do oficial."
+    GRM_L["Join Dates Globally Changed to no longer be added to the note when a player joins the guild"] = "Datas de entrada alteradas globalmente para não serem mais adicionadas à nota quando um jogador entra na guilda"
+    GRM_L["Your Guild Leader has disabled adding join dates to player notes"] = "Seu Líder de Guilda desativou a adição de datas de entrada às notas dos jogadores"
+    GRM_L["Unable to Modify. Global setting DISABLES adding the join date automatically. "] = "Não foi possível modificar. A configuração global DESATIVA a adição automática da data de entrada."
+    GRM_L["General Sync"] = "Sinc Geral"
+    GRM_L["Ban Sync"] = "Sinc Ban"
+    GRM_L["Custom Sync"] = "Sinc Pers."
+    GRM_L["Auto Join date"] = "Data Entr. Auto"
+    GRM_L["Include Headers"] = "Incluir Cabeç.";
+    GRM_L["Join Header"] = "Cabeç. Entr.";
+    GRM_L["ReJoin Header"] = "Cabeç. Reentr.";
+    GRM_L["!note Control"] = "Controle !note"
+    GRM_L["You need to clear {num} characters to fit the control tags"] = "Você precisa liberar {num} caracteres para caber as tags de controle"
+    GRM_L["A new format exists for global settings controls."] = "Existe um novo formato para os controles de configurações globais."
+    GRM_L["Go to GRM window > Options > Officer Tab > \"Set Global Controls\""] = "Vá para a janela do GRM > Opções > Aba Oficial > \"Definir Controles Globais\""
+    GRM_L["Remove the old format when all guildies have updated properly. You may wish to leave it in Guild Info until then."] = "Remova o formato antigo quando todos os membros da guilda tiverem atualizado. Você pode deixá-lo nas Informações da Guilda até lá."
+    GRM_L["It may take up to 60 seconds for other guild members to detect the changes and update."] = "Pode levar até 60 segundos para outros membros da guilda detectarem as mudanças e atualizarem."
+    GRM_L["Resets only the settings on this page"] = "Redefine apenas as configurações desta página"
+    GRM_L["Resets only the Export Settings"] = "Redefine apenas as Configurações de Exportação"
+    GRM_L["Resets all Macro Tool Rules and Settings"] = "Redefine todas as Regras e Configurações da Ferramenta de Macro"
+    GRM_L["Are you sure you want to reset all Macro Tool Rules and Settings?"] = "Tem certeza de que deseja redefinir todas as Regras e Configurações da Ferramenta de Macro?"
+    GRM_L["Export settings to unify sync controls, timestamp format, and so on with your officers and members."] = "Exporte configurações para unificar controles de sinc, formato de data/hora e mais com seus oficiais e membros."
+    GRM_L["Consult with your guild leader and export settings to unify sync controls, timestamp format, and so on."] = "Consulte o líder da sua guilda e exporte as configurações para unificar controles de sinc, formato de data/hora e mais."
+    GRM_L["Global controls have not yet been set!"] = "Os controles globais ainda não foram definidos!"
+    GRM_L["Include Birthdays as Incomplete"] = "Incluir Aniversários como Incompletos"
+    GRM_L["Make room and transfer before clearing"] = "Libere espaço e transfira antes de limpar"
+    GRM_L["1 player has a join date listed in the incorrect note."] = "1 jogador tem uma data de entrada listada na nota incorreta."    -- Singular (Join Date Audit tool - bottom button mouseover) - rare tooltip use
+    GRM_L["{num} players have join dates listed in the incorrect note."] = "{num} jogadores têm datas de entrada listadas na nota incorreta."    -- Plural (same)
+    GRM_L["Otherwise, {num} notes are ready to be cleared from the incorrect location"] = "Caso contrário, {num} notas estão prontas para serem limpas do local incorreto"    -- Plural (same tooltip)
+    GRM_L["Otherwise, 1 note is ready to be cleared from the incorrect location"] = "Caso contrário, 1 nota está pronta para ser limpa do local incorreto"    -- Plural (same tooltip)
     GRM_L["There are currently {num} dates that can be added to the {name}"] = "No momento, há {num} datas para adicionar a {name}."
-    GRM_L["The previous action still has 1 recommended task. It is advised to do that first."] = true    -- Singular
-    GRM_L["The previous action still has {num} recommended tasks. It is advised to do those first."] = true    -- Plural
-    GRM_L["Step {num}"] = true    -- Like Step 1 , Step 2 , etc.
+    GRM_L["The previous action still has 1 recommended task. It is advised to do that first."] = "A ação anterior ainda tem 1 tarefa recomendada. É aconselhável fazê-la primeiro."    -- Singular
+    GRM_L["The previous action still has {num} recommended tasks. It is advised to do those first."] = "A ação anterior ainda tem {num} tarefas recomendadas. É aconselhável fazê-las primeiro."    -- Plural
+    GRM_L["Step {num}"] = "Passo {num}"    -- Like Step 1 , Step 2 , etc.
 
     -- R1.86
-    GRM_L["What tags look like:"] = true
+    GRM_L["What tags look like:"] = "Como as tags ficam:"
     GRM_L["Add Join Date to:"] = "Adicionar Data de Entrada para:"
 
     -- R1.87
-    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = true
-    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = true
-    GRM_L["Edit"] = true
-    GRM_L["|CFFE6CC7FClick|r to Change the Rule Name"] = true
-    GRM_L["Apply to All Ranks"] = true
-    GRM_L["Please select at least 1 RANK to apply this rule to."] = true
-    GRM_L["Apply to All Levels"] = true
-    GRM_L["Apply Only to Level Range"] = true
-    GRM_L["Level Range:"] = true
-    GRM_L["{num} to {custom1}"] = true    -- Example: "Level Range: 100 to 120"
-    GRM_L["1 to {num}"] = true    -- Same principle.
-    GRM_L["Require Text Match"] = true
-    GRM_L["Click to Set"] = true
-    GRM_L["Inactivity:"] = true
-    GRM_L["Notify if inactive for {num} {name}"] = true    -- Notify if inactive for 15 Days  or Notify if inactive for 10 Months
-    GRM_L["Rule Filter: {name}"] = true
-    GRM_L["Ranks:"] = true
-    GRM_L["All Ranks"] = true
-    GRM_L["Note Match:"] = true
-    GRM_L["Please Set a Name for this Rule. It can be 1 to 30 characters in length."] = true
-    GRM_L["This will also clear all of your saved rules."] = true
-    GRM_L["Within Level Range: {num} - {custom1}"] = true    -- Qued macro tool tooltip
-    GRM_L["Note match: {name}"] = true    -- Same
-    GRM_L["Matching Rank"] = true    -- ''
-    GRM_L["Right-Click|r to Edit or Remove custom rule"] = true    -- Please keep the '|r' immediately after the click info - as it indicates a text color change point
-    GRM_L["(Applies Only to Classic)"] = true    -- For the Options... rather than removing them all
+    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = "|CFFE6CC7FClique esq.|r para Desativar Regra"
+    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = "|CFFE6CC7FClique esq.|r para Ativar Regra"
+    GRM_L["Edit"] = "Edit"
+    GRM_L["|CFFE6CC7FClick|r to Change the Rule Name"] = "|CFFE6CC7FClique|r para Mudar o Nome da Regra"
+    GRM_L["Apply to All Ranks"] = "Aplicar a Todos Postos"
+    GRM_L["Please select at least 1 RANK to apply this rule to."] = "Selecione pelo menos 1 POSTO para aplicar esta regra."
+    GRM_L["Apply to All Levels"] = "Aplicar a Todos Níveis"
+    GRM_L["Apply Only to Level Range"] = "Aplicar Apenas à Faixa de Nível"
+    GRM_L["Level Range:"] = "Faixa de Nível:"
+    GRM_L["{num} to {custom1}"] = "{num} a {custom1}"    -- Example: "Level Range: 100 to 120"
+    GRM_L["1 to {num}"] = "1 a {num}"    -- Same principle.
+    GRM_L["Require Text Match"] = "Exigir Texto Igual"
+    GRM_L["Click to Set"] = "Clique p/ Def."
+    GRM_L["Inactivity:"] = "Inatividade:"
+    GRM_L["Notify if inactive for {num} {name}"] = "Notificar se inativo por {num} {name}"    -- Notify if inactive for 15 Days  or Notify if inactive for 10 Months
+    GRM_L["Rule Filter: {name}"] = "Filtro da Regra: {name}"
+    GRM_L["Ranks:"] = "Postos:"
+    GRM_L["All Ranks"] = "Todos Postos"
+    GRM_L["Note Match:"] = "Nota Igual:"
+    GRM_L["Please Set a Name for this Rule. It can be 1 to 30 characters in length."] = "Defina um Nome para esta Regra. Ele pode ter de 1 a 30 caracteres."
+    GRM_L["This will also clear all of your saved rules."] = "Isso também limpará todas as suas regras salvas."
+    GRM_L["Within Level Range: {num} - {custom1}"] = "Na Faixa de Nível: {num} - {custom1}"    -- Qued macro tool tooltip
+    GRM_L["Note match: {name}"] = "Nota igual: {name}"    -- Same
+    GRM_L["Matching Rank"] = "Posto Igual"    -- ''
+    GRM_L["Right-Click|r to Edit or Remove custom rule"] = "Clique direito|r para Editar ou Remover regra personalizada"    -- Please keep the '|r' immediately after the click info - as it indicates a text color change point
+    GRM_L["(Applies Only to Classic)"] = "(Aplica-se Apenas ao Classic)"    -- For the Options... rather than removing them all
 
     -- R1.88
     -- Group Info Module
-    GRM_L["GRM Info"] = true
-    GRM_L["GRM Group Info"] = true
-    GRM_L["Group Info"] = true
-    GRM_L["Click to Lock Info Window"] = true
-    GRM_L["Guildies: {num}"] = true
-    GRM_L["Former Guildies: {num}"] = true
-    GRM_L["Other {name} Members: {num}"] = true    -- "Other Zul'jin Members: 5"  - basically just your realm name. This can be useful to know who in your raid is your realm as you can trade more freely.
-    GRM_L["Total in Group: {num}"] = true
-    GRM_L["Date Left"] = true
-    GRM_L["1 Alt Still in Guild"] = true
-    GRM_L["{num} Alts Still in Guild"] = true
-    GRM_L["Known Alts:"] = true
-    GRM_L["Close Enough to Trade"] = true
-    GRM_L["Plugins"] = true    -- plural
-    GRM_L["Plugin"] = true    -- Singular
-    GRM_L["Module"] = true
-    GRM_L["GRM Optional Modules"] = true
-    GRM_L["Enable Module"] = true
-    GRM_L["Show Interactable Distance Indicator"] = true
-    GRM_L["No GRM Modules Currently Installed"] = true
-    GRM_L["Custom Color"] = true
-    GRM_L["{name} is listed as the Main"] = true
+    GRM_L["GRM Info"] = "Info GRM"
+    GRM_L["GRM Group Info"] = "Info Grupo GRM"
+    GRM_L["Group Info"] = "Info Grupo"
+    GRM_L["Click to Lock Info Window"] = "Clique para Travar Janela Info"
+    GRM_L["Guildies: {num}"] = "Membros: {num}"
+    GRM_L["Former Guildies: {num}"] = "Ex-membros: {num}"
+    GRM_L["Other {name} Members: {num}"] = "Outros Membros de {name}: {num}"    -- "Other Zul'jin Members: 5"  - basically just your realm name. This can be useful to know who in your raid is your realm as you can trade more freely.
+    GRM_L["Total in Group: {num}"] = "Total no Grupo: {num}"
+    GRM_L["Date Left"] = "Data de Saída"
+    GRM_L["1 Alt Still in Guild"] = "1 Alt Ainda na Guilda"
+    GRM_L["{num} Alts Still in Guild"] = "{num} Alts Ainda na Guilda"
+    GRM_L["Known Alts:"] = "Alts Conhecidos:"
+    GRM_L["Close Enough to Trade"] = "Perto para Trocar"
+    GRM_L["Plugins"] = "Plugins"    -- plural
+    GRM_L["Plugin"] = "Plugin"    -- Singular
+    GRM_L["Module"] = "Módulo"
+    GRM_L["GRM Optional Modules"] = "Módulos Opcionais GRM"
+    GRM_L["Enable Module"] = "Ativar Módulo"
+    GRM_L["Show Interactable Distance Indicator"] = "Mostrar Indicador de Distância de Interação"
+    GRM_L["No GRM Modules Currently Installed"] = "Nenhum Módulo GRM Instalado no Momento"
+    GRM_L["Custom Color"] = "Cor Personalizada"
+    GRM_L["{name} is listed as the Main"] = "{name} está listado como o Main"
     GRM_L["Kick Banned in Guild"] = true
-    GRM_L["Kick macro created. Press Hotkey to Remove Banned Players Still in Guild"] = true
-    GRM_L["Easily remove all Banned players still in the Guild with the Macro Tool"] = true
-    GRM_L["GRM will automatically send messages to the \"{name}\" window if you remove all custom channels."] = true
-    GRM_L["Multi-Channel support. Just separate with commas"] = true
-    GRM_L["Disable tooltip. Only show popout window."] = true
+    GRM_L["Kick macro created. Press Hotkey to Remove Banned Players Still in Guild"] = "Macro de expulsão criada. Pressione o Atalho para Remover Jogadores Banidos Ainda na Guilda"
+    GRM_L["Easily remove all Banned players still in the Guild with the Macro Tool"] = "Remova facilmente todos os jogadores Banidos ainda na Guilda com a Ferramenta de Macro"
+    GRM_L["GRM will automatically send messages to the \"{name}\" window if you remove all custom channels."] = "O GRM enviará mensagens automaticamente para a janela \"{name}\" se você remover todos os canais personalizados."
+    GRM_L["Multi-Channel support. Just separate with commas"] = "Suporte a múltiplos canais. Apenas separe com vírgulas"
+    GRM_L["Disable tooltip. Only show popout window."] = "Desativar dica de tela. Mostrar apenas janela popout."
 
     -- R1.89
-    GRM_L["GRM API Error:"] = true
-    GRM_L["The guild name \"{name}\" cannot be found in the database. Ensure proper formatting."] = true
-    GRM_L["The player name \"{name}\" cannot be found in the database. Ensure proper spelling."] = true
-    GRM_L["Unable to change officer notes at current rank"] = true
-    GRM_L["Player is not currently in a Guild"] = true
-    GRM_L["Mains Only"] = true
-    GRM_L["Alts Only"] = true
-    GRM_L["Custom Public Notes:"] = true    -- Updated from Custom Notes
-    GRM_L["Leave unchecked to export every member of the guild"] = true
-    GRM_L["Only the 10 most recent rank changes will be included"] = true
-    GRM_L["When you are ready to remove the players, press the Hot-Key {name} 1 time to complete all actions"] = true
-    GRM_L["When you are ready to remove the players, press the Hot-Key {name} {num} times to complete all actions"] = true
-    GRM_L["This only affects GRM tooltips"] = true
-    GRM_L["Unable to remove players from the guild at current rank."] = true
-    GRM_L["Unable to promote players within the guild at current rank."] = true
-    GRM_L["Unable to demote players within the guild at current rank."] = true
-    GRM_L["Feature disabled."] = true
+    GRM_L["GRM API Error:"] = "Erro de API do GRM:"
+    GRM_L["The guild name \"{name}\" cannot be found in the database. Ensure proper formatting."] = "O nome da guilda \"{name}\" não foi encontrado no banco de dados. Verifique a formatação."
+    GRM_L["The player name \"{name}\" cannot be found in the database. Ensure proper spelling."] = "O nome do jogador \"{name}\" não foi encontrado no banco de dados. Verifique a ortografia."
+    GRM_L["Unable to change officer notes at current rank"] = "Não é possível alterar notas do oficial no posto atual"
+    GRM_L["Player is not currently in a Guild"] = "O jogador não está em uma Guilda no momento"
+    GRM_L["Mains Only"] = "Apenas Mains"
+    GRM_L["Alts Only"] = "Apenas Alts"
+    GRM_L["Custom Public Notes:"] = "Notas Públicas Pers.:"    -- Updated from Custom Notes
+    GRM_L["Leave unchecked to export every member of the guild"] = "Deixe desmarcado para exportar todos os membros da guilda"
+    GRM_L["Only the 10 most recent rank changes will be included"] = "Apenas as 10 alterações de posto mais recentes serão incluídas"
+    GRM_L["When you are ready to remove the players, press the Hot-Key {name} 1 time to complete all actions"] = "Quando estiver pronto para remover os jogadores, pressione o Atalho {name} 1 vez para concluir todas as ações"
+    GRM_L["When you are ready to remove the players, press the Hot-Key {name} {num} times to complete all actions"] = "Quando estiver pronto para remover os jogadores, pressione o Atalho {name} {num} vezes para concluir todas as ações"
+    GRM_L["This only affects GRM tooltips"] = "Isso afeta apenas as dicas de tela do GRM"
+    GRM_L["Unable to remove players from the guild at current rank."] = "Não é possível remover jogadores da guilda no posto atual."
+    GRM_L["Unable to promote players within the guild at current rank."] = "Não é possível promover jogadores na guilda no posto atual."
+    GRM_L["Unable to demote players within the guild at current rank."] = "Não é possível rebaixar jogadores na guilda no posto atual."
+    GRM_L["Feature disabled."] = "Recurso desativado."
     GRM_L["Does NOT apply to Ban List"] = "NÃO se aplica para Lista de Bans"
-    GRM_L["This only applies to Alt/Main Groupings, Join Dates, Promotion Dates, Birthdates, and Custom Notes."] = true
-    GRM_L["Custom Notes can be Restricted Further Below"] = true
-    GRM_L["All ranks will receive the outgoing player data. Only players of the selected rank or higher can modify and share that data."] = true
-    GRM_L["Default Open Tab:"] = true
-    GRM_L["{num} guild members have incomplete info."] = true
-    GRM_L["Just 1 guild member still has incomplete info. Great job!"] = true
-    GRM_L["No Audit Necessary! Great Work!"] = true
-    GRM_L["GRM Audit Report:"] = true    -- Appears after the player's first sync that game secssion.
-    GRM_L["100% complete. Great work!"] = true
-    GRM_L["{num}% complete."] = true
-    GRM_L["Only 1 member with incomplete data."] = true    -- singular phrase
-    GRM_L["{num} members with incomplete data."] = true    -- plural version of it
-    GRM_L["Colorize Names in Chat Window to Match Class"] = true
-    GRM_L["Only Match Empty Notes"] = true
+    GRM_L["This only applies to Alt/Main Groupings, Join Dates, Promotion Dates, Birthdates, and Custom Notes."] = "Isso se aplica apenas a Agrupamentos de Alt/Main, Datas de Entrada, Datas de Promoção, Aniversários e Notas Personalizadas."
+    GRM_L["Custom Notes can be Restricted Further Below"] = "Notas Personalizadas podem ser Restringidas Mais Abaixo"
+    GRM_L["All ranks will receive the outgoing player data. Only players of the selected rank or higher can modify and share that data."] = "Todos os cargos receberão os dados enviados. Apenas jogadores do cargo selecionado ou superior podem modificar e compartilhar esses dados."
+    GRM_L["Default Open Tab:"] = "Aba Padrão:"
+    GRM_L["{num} guild members have incomplete info."] = "{num} membros da guilda têm dados incompletos."
+    GRM_L["Just 1 guild member still has incomplete info. Great job!"] = "Apenas 1 membro da guilda ainda tem dados incompletos. Bom trabalho!"
+    GRM_L["No Audit Necessary! Great Work!"] = "Auditoria desnecessária! Bom trabalho!"
+    GRM_L["GRM Audit Report:"] = "Auditoria GRM:"    -- Appears after the player's first sync that game secssion.
+    GRM_L["100% complete. Great work!"] = "100% completo. Bom trabalho!"
+    GRM_L["{num}% complete."] = "{num}% completo."
+    GRM_L["Only 1 member with incomplete data."] = "Apenas 1 membro com dados incompletos."    -- singular phrase
+    GRM_L["{num} members with incomplete data."] = "{num} membros com dados incompletos."    -- plural version of it
+    GRM_L["Colorize Names in Chat Window to Match Class"] = "Colorir nomes no chat conforme a classe"
+    GRM_L["Only Match Empty Notes"] = "Só Notas Vazias"
     -- macro Tool
-    GRM_L["Empty Note match: {name}"] = true
-    GRM_L["Empty Notes"] = true
-    GRM_L["Public"] = true
-    GRM_L["Custom"] = true
-    GRM_L["Apply Rules to:"] = true    -- Macro tool rule (top selection)
-    GRM_L["All"] = true    -- As in, apply to everyone.
-    GRM_L["Player is an Alt"] = true
-    GRM_L["Player is a Main"] = true
-    GRM_L["This only applies to KNOWN alts. Unconfigured will be excluded."] = true
-    GRM_L["Main/Alt: {name}"] = true
-    GRM_L["Kick Players at Selected Rank(s) after"] = true
-    GRM_L["Use Cautiously. Applies to all at rank, regardless of being active or inactive."] = true
-    GRM_L["This will only apply to players with verified promotion dates."] = true
-    GRM_L["Time at Rank: {name}"] = true
-    GRM_L["Notify if at Rank for {num} {name}"] = true    -- "Notify if at Rank for 30 Days" or "Notify if at Rank for 12 Months"
-    GRM_L["Player Guild Rep is"] = true    -- Ex: "Player Guild Rep is < Honored" or "Player Guild Rep is = Neutral"  -- Dropdown selection options immediately follow this line. If ordering of boxes before the line would be better, please inform me and I can accomadate your localization efforts
-    GRM_L["|CFFE6CC7FClick|r to Change Rep"] = true
-    GRM_L["Guild Rep:"] = true
-    GRM_L["Guild Rep lower than {name}"] = true
-    GRM_L["Guild Rep equal to {name}"] = true
-    GRM_L["Guild Rep higher than {name}"] = true
-    GRM_L["Rep: {name} - {name2}"] = true
-    GRM_L["Custom Log Entry Message"] = true
-    GRM_L["Press ENTER to Save"] = true
-    GRM_L["{name} matches {num} macro tool rules. Kick Recommended!"] = true
-    GRM_L["{name} matches {num} macro tool rule. Kick Recommended!"] = true
+    GRM_L["Empty Note match: {name}"] = "Nota vazia: {name}"
+    GRM_L["Empty Notes"] = "Notas Vazias"
+    GRM_L["Public"] = "Pública"
+    GRM_L["Custom"] = "Custom."
+    GRM_L["Apply Rules to:"] = "Aplicar Regras a:"    -- Macro tool rule (top selection)
+    GRM_L["All"] = "Tod"    -- As in, apply to everyone.
+    GRM_L["Player is an Alt"] = "Jogador é um Alt"
+    GRM_L["Player is a Main"] = "Jogador é um Main"
+    GRM_L["This only applies to KNOWN alts. Unconfigured will be excluded."] = "Isso se aplica apenas a alts CONHECIDOS. Não configurados serão excluídos."
+    GRM_L["Main/Alt: {name}"] = "Main/Alt: {name}"
+    GRM_L["Kick Players at Selected Rank(s) after"] = "Expulsar jogadores do(s) cargo(s) selecionado(s) após"
+    GRM_L["Use Cautiously. Applies to all at rank, regardless of being active or inactive."] = "Use com cuidado. Aplica-se a todos no cargo, ativos ou inativos."
+    GRM_L["This will only apply to players with verified promotion dates."] = "Isso se aplica apenas a jogadores com datas de promoção verificadas."
+    GRM_L["Time at Rank: {name}"] = "Tempo no Cargo: {name}"
+    GRM_L["Notify if at Rank for {num} {name}"] = "Notificar se estiver no cargo por {num} {name}"    -- "Notify if at Rank for 30 Days" or "Notify if at Rank for 12 Months"
+    GRM_L["Player Guild Rep is"] = "Rep. na Guilda é"    -- Ex: "Player Guild Rep is < Honored" or "Player Guild Rep is = Neutral"  -- Dropdown selection options immediately follow this line. If ordering of boxes before the line would be better, please inform me and I can accomadate your localization efforts
+    GRM_L["|CFFE6CC7FClick|r to Change Rep"] = "|CFFE6CC7FClique|r para mudar Rep."
+    GRM_L["Guild Rep:"] = "Rep. Guilda:"
+    GRM_L["Guild Rep lower than {name}"] = "Rep. na guilda menor que {name}"
+    GRM_L["Guild Rep equal to {name}"] = "Rep. na guilda igual a {name}"
+    GRM_L["Guild Rep higher than {name}"] = "Rep. na guilda maior que {name}"
+    GRM_L["Rep: {name} - {name2}"] = "Rep: {name} - {name2}"
+    GRM_L["Custom Log Entry Message"] = "Mensagem de Log Customizada"
+    GRM_L["Press ENTER to Save"] = "Pressione ENTER p/ Salvar"
+    GRM_L["{name} matches {num} macro tool rules. Kick Recommended!"] = "{name} corresponde a {num} regras de macro. Expulsão recomendada!"
+    GRM_L["{name} matches {num} macro tool rule. Kick Recommended!"] = "{name} corresponde a {num} regra de macro. Expulsão recomendada!"
     -- Classic Only
-    GRM_L["Shift Rank Up"] = true
-    GRM_L["The Guild Rank \"{name}\" has Shifted up from rank {num} to {custom1}"] = true
-    GRM_L["The Guild Rank \"{name}\" has Shifted lower from rank {num} to {custom1}"] = true
-    GRM_L["After shifting the rank up by 1, the window will automatically close"] = true
-    GRM_L["After shifting the down by 1, the window will automatically close"] = true
-    GRM_L["Addon restrictions require manual selection of guild rank"] = true
-    GRM_L["Shift Rank Down"] = true
+    GRM_L["Shift Rank Up"] = "Subir Cargo"
+    GRM_L["The Guild Rank \"{name}\" has Shifted up from rank {num} to {custom1}"] = "O cargo da guilda \"{name}\" subiu de {num} para {custom1}"
+    GRM_L["The Guild Rank \"{name}\" has Shifted lower from rank {num} to {custom1}"] = "O posto de guilda \"{name}\" desceu do posto {num} para {custom1}"
+    GRM_L["After shifting the rank up by 1, the window will automatically close"] = "Após subir o posto em 1, a janela será fechada automaticamente"
+    GRM_L["After shifting the down by 1, the window will automatically close"] = "Após descer o posto em 1, a janela será fechada automaticamente"
+    GRM_L["Addon restrictions require manual selection of guild rank"] = "Restrições do addon exigem seleção manual do posto de guilda"
+    GRM_L["Shift Rank Down"] = "Descer Posto"
 
     -- R1.90
-    GRM_L["GRM WARNING!!! FAILURE TO LOAD THIS KEY: {name}\nPLEASE REPORT TO ADDON DEV! THANK YOU!"] = true
-    GRM_L["Sync is disabled for {num} seconds after logging in. Please wait {custom1} seconds longer."] = true    -- if sync is triggered after logon too soon
-    GRM_L["Type '/grm sync' to initiate a one-time sync."] = true
+    GRM_L["GRM WARNING!!! FAILURE TO LOAD THIS KEY: {name}\nPLEASE REPORT TO ADDON DEV! THANK YOU!"] = "AVISO DO GRM!!! FALHA AO CARREGAR ESTA CHAVE: {name}\nPOR FAVOR, REPORTE AO DEV DO ADDON! OBRIGADO!"
+    GRM_L["Sync is disabled for {num} seconds after logging in. Please wait {custom1} seconds longer."] = "A sinc. fica desativada por {num} segundos após entrar. Aguarde mais {custom1} segundos."    -- if sync is triggered after logon too soon
+    GRM_L["Type '/grm sync' to initiate a one-time sync."] = "Digite '/grm sync' para iniciar uma sincronização única."
     -- Due to language differences on the edit box, this is to explain where to put the edit box. In Englist it will appear: "Auto Trigger Sync [ 30 ] Seconds After Logging On" - Please place the edit box in the appropriate position for your translation.
     GRM_L["Before Auto Trigger"] = "Auto Trigger Sync"
     GRM_L["After Auto Trigger"] = "Seconds After Logging On"
-    GRM_L["Report When Other Members Have Outdated Versions"] = true
+    GRM_L["Report When Other Members Have Outdated Versions"] = "Reportar Quando Outros Membros Tiverem Versões Desatualizadas"
 
     -- Macro Tool update promote/demote
     -- R1.92
-    GRM_L["Inactive"] = true
-    GRM_L["Promote Player if at Rank for"] = true
-    GRM_L["Demote Player if Inactive for"] = true
-    GRM_L["Apply Promotions Regardless of Activity"] = true
-    GRM_L["Apply Only to Active Players"] = true
-    GRM_L["Player is considered inactive if offline for"] = true
-    GRM_L["Ignore inactivity if at least one player linked alt is active"] = true
-    GRM_L["Promote to Rank:"] = true
-    GRM_L["Demote to Rank:"] = true
-    GRM_L["Only recommend to Demote if all player linked alts exceed max time"] = true
-    GRM_L["Unable to promote players to this rank"] = true
-    GRM_L["Unable to demote players to this rank"] = true
-    GRM_L["Unable to promote players at this rank."] = true
-    GRM_L["Unable to demote players from this rank."] = true
-    GRM_L["Unable to kick players at this rank"] = true
-    GRM_L["Unable to promote players at this rank to \"{name}\""] = true
-    GRM_L["Unable to demote players at this rank to \"{name}\""] = true
-    GRM_L["Disable chat log spam while using the Macro Tool"] = true
-    GRM_L["When you are ready to Promote the player, press the Hot-Key {name} 1 time to complete all actions"] = true    -- Similar entries demote/promote plura/singular versions
-    GRM_L["When you are ready to Demote the player, press the Hot-Key {name} 1 time to complete all actions"] = true    -- ''
-    GRM_L["When you are ready to Promote the players, press the Hot-Key {name} {num} times to complete all actions"] = true    -- ''
-    GRM_L["When you are ready to Demote the players, press the Hot-Key {name} {num} times to complete all actions"] = true    -- ''
+    GRM_L["Inactive"] = "Inativo"
+    GRM_L["Promote Player if at Rank for"] = "Promover jogador se no posto por"
+    GRM_L["Demote Player if Inactive for"] = "Rebaixar jogador se inativo por"
+    GRM_L["Apply Promotions Regardless of Activity"] = "Aplicar promoções independente da atividade"
+    GRM_L["Apply Only to Active Players"] = "Aplicar apenas a jogadores ativos"
+    GRM_L["Player is considered inactive if offline for"] = "Jogador é considerado inativo se offline por"
+    GRM_L["Ignore inactivity if at least one player linked alt is active"] = "Ignorar inatividade se ao menos um alt vinculado estiver ativo"
+    GRM_L["Promote to Rank:"] = "Promover ao posto:"
+    GRM_L["Demote to Rank:"] = "Rebaixar ao posto:"
+    GRM_L["Only recommend to Demote if all player linked alts exceed max time"] = "Só recomendar rebaixar se todos os alts vinculados excederem o tempo máx."
+    GRM_L["Unable to promote players to this rank"] = "Não é possível promover jogadores para este posto"
+    GRM_L["Unable to demote players to this rank"] = "Não é possível rebaixar jogadores para este posto"
+    GRM_L["Unable to promote players at this rank."] = "Não é possível promover jogadores neste posto."
+    GRM_L["Unable to demote players from this rank."] = "Não é possível rebaixar jogadores deste posto."
+    GRM_L["Unable to kick players at this rank"] = "Não é possível expulsar jogadores neste posto"
+    GRM_L["Unable to promote players at this rank to \"{name}\""] = "Não é possível promover jogadores neste posto para \"{name}\""
+    GRM_L["Unable to demote players at this rank to \"{name}\""] = "Não é possível rebaixar jogadores neste posto para \"{name}\""
+    GRM_L["Disable chat log spam while using the Macro Tool"] = "Desativar spam no chat ao usar a Ferramenta de Macro"
+    GRM_L["When you are ready to Promote the player, press the Hot-Key {name} 1 time to complete all actions"] = "Quando estiver pronto para Promover o jogador, pressione o atalho {name} 1 vez para concluir todas as ações"    -- Similar entries demote/promote plura/singular versions
+    GRM_L["When you are ready to Demote the player, press the Hot-Key {name} 1 time to complete all actions"] = "Quando estiver pronto para Rebaixar o jogador, pressione o atalho {name} 1 vez para concluir todas as ações"    -- ''
+    GRM_L["When you are ready to Promote the players, press the Hot-Key {name} {num} times to complete all actions"] = "Quando estiver pronto para Promover os jogadores, pressione o atalho {name} {num} vezes para concluir todas as ações"    -- ''
+    GRM_L["When you are ready to Demote the players, press the Hot-Key {name} {num} times to complete all actions"] = "Quando estiver pronto para Rebaixar os jogadores, pressione o atalho {name} {num} vezes para concluir todas as ações"    -- ''
 
     -- Mouseover tooltip on the macro button on the roster
-    GRM_L["Players to Kick:"] = true
-    GRM_L["Players to Promote:"] = true
-    GRM_L["Players to Demote:"] = true
+    GRM_L["Players to Kick:"] = "Jogad. p/ Expulsar:"
+    GRM_L["Players to Promote:"] = "Jogadores p/ Promover:"
+    GRM_L["Players to Demote:"] = "Jogadores p/ Rebaixar:"
 
-    GRM_L["Hello {custom1}"] = true
+    GRM_L["Hello {custom1}"] = "Olá {custom1}"
 
     -- Consideration for plural/singular
-    GRM_L["Player has been at rank for more than {num} Day"] = true
-    GRM_L["Player has been at rank for more than {num} Days"] = true
-    GRM_L["Player has been at rank for more than {num} Month"] = true
-    GRM_L["Player has been at rank for more than {num} Months"] = true
+    GRM_L["Player has been at rank for more than {num} Day"] = "Jogador está no posto há mais de {num} Dia"
+    GRM_L["Player has been at rank for more than {num} Days"] = "Jogador está no posto há mais de {num} Dias"
+    GRM_L["Player has been at rank for more than {num} Month"] = "Jogador está no posto há mais de {num} Mês"
+    GRM_L["Player has been at rank for more than {num} Months"] = "Jogador está no posto há mais de {num} Meses"
 
     -- Promote?Demote tooltup updates on the rules
     GRM_L["Time at Rank:"] = "Tempo no Cargo:"
-    GRM_L["Destination Rank:"] = true
-    GRM_L["# Moves:"] = true    -- This is shorthand in American English for "Number of Ranks:" - This is top right on macro tool promote/demote - indicating the number of ranks player needs to be promoted or demoted
-    GRM_L["Notify if at current rank for {num} {name}"] = true
+    GRM_L["Destination Rank:"] = "Posto de destino:"
+    GRM_L["# Moves:"] = "Nº Mov.:"    -- This is shorthand in American English for "Number of Ranks:" - This is top right on macro tool promote/demote - indicating the number of ranks player needs to be promoted or demoted
+    GRM_L["Notify if at current rank for {num} {name}"] = "Notificar se no cargo atual por {num} {name}"
 
     -- Macro Tool Log reporting
-    GRM_L["{name} matches {num} macro tool rules. Promotion Recommended!"] = true    -- I know, a little redundancy here, but I don't want to go back to the kick rules above and modify for all. Just copy/paste the first sentence for each singular/plural.
-    GRM_L["{name} matches {num} macro tool rule. Promotion Recommended!"] = true
-    GRM_L["{name} matches {num} macro tool rules. Demotion Recommended!"] = true
-    GRM_L["{name} matches {num} macro tool rule. Demotion Recommended!"] = true
+    GRM_L["{name} matches {num} macro tool rules. Promotion Recommended!"] = "{name} atende a {num} regras de macro. Promoção recomendada!"    -- I know, a little redundancy here, but I don't want to go back to the kick rules above and modify for all. Just copy/paste the first sentence for each singular/plural.
+    GRM_L["{name} matches {num} macro tool rule. Promotion Recommended!"] = "{name} atende a {num} regra de macro. Promoção recomendada!"
+    GRM_L["{name} matches {num} macro tool rules. Demotion Recommended!"] = "{name} atende a {num} regras de macro. Rebaixamento recomendado!"
+    GRM_L["{name} matches {num} macro tool rule. Demotion Recommended!"] = "{name} atende a {num} regra de macro. Rebaixamento recomendado!"
 
     -- 1.921
     -- These are going to be used to cleanup some of the string formatting in the future
     GRM_L["Click"] = "Clique"    -- Referencing a mouse click
     GRM_L["Ctrl-Click"] = "Ctrl-Clique"    -- Ctrl = Control
-    GRM_L["Alt-Click"] = true
-    GRM_L["Shift-Click"] = true
-    GRM_L["Ctrl-Shift-Click"] = true
-    GRM_L["Alt-Shiift-Click"] = true
+    GRM_L["Alt-Click"] = "Alt-Clique"
+    GRM_L["Shift-Click"] = "Shift-Clique"
+    GRM_L["Ctrl-Shift-Click"] = "Ctrl-Shift-Clique"
+    GRM_L["Alt-Shiift-Click"] = "Alt-Shift-Clique"
     GRM_L["Right-Click"] = "Clique com o Direito"
-    GRM_L["Left-Click"] = true
-    GRM_L["Ctrl-Left-Click"] = true
+    GRM_L["Left-Click"] = "Clique esq."
+    GRM_L["Ctrl-Left-Click"] = "Ctrl-Clique esq."
 
-    GRM_L["{custom1} to add player to all 3 macro tool ignore lists"] = true    -- custom1 = "Ctrl-Click"  - it is basically a macro action
-    GRM_L["{custom1} to remove player from all 3 macro tool ignore lists"] = true
-    GRM_L["{custom1} to push ignore list settings to {name}'s alts"] = true
-    GRM_L["Type \"{name} {name2}\" to Bring Up Macro Tool. {custom1} also work."] = true    -- This is how it looks in final form in English - "Type "/grm macro" to Bring Up Macro Tool (tool, kick, promote, demote also work)""
-    GRM_L["Kick Rules"] = true
-    GRM_L["Promote Rules"] = true
-    GRM_L["Demote Rules"] = true
-    GRM_L["Macro Rule Ignore Lists"] = true
-    GRM_L["Select categories you wish the player to be ignored"] = true
-    GRM_L["Ignoring"] = true
-    GRM_L["Monitoring"] = true
-    GRM_L["Macro Rules"] = true
-    GRM_L["{name}'s alts now share the same macro rule ignore settings."] = true
-    GRM_L["{name} or Press ESC"] = true
-    GRM_L["Please choose a day between {num} and {custom1}"] = true    -- Example: "Please choose a day between 1 and 999"
-    GRM_L["Reactivate monitoring after {num} days."] = true
-    GRM_L["Set Days:"] = true
-    GRM_L["Configured: {custom1}"] = true
-    GRM_L["Time Left: {custom1}"] = true
-    GRM_L["{name} is now being monitored by the kick macro rules after being on the ignore list for {num} days."] = true
-    GRM_L["{name} is now being monitored by the promote macro rules after being on the ignore list for {num} days."] = true
-    GRM_L["{name} is now being monitored by the demote macro rules after being on the ignore list for {num} days."] = true
-    GRM_L["WARNING! Unchecking this setting will reset the timer upon re-enabling."] = true
-    GRM_L["Year"] = true
-    GRM_L["Years"] = true
-    GRM_L["This note will appear with the log notification when a player meets this rule's conditions."] = true
-    GRM_L["Due to limitations with macros a player can only move 1 rank at a time."] = true
-    GRM_L["Disabled at Current Rank"] = true
+    GRM_L["{custom1} to add player to all 3 macro tool ignore lists"] = "{custom1} para adicionar jogador às 3 listas de ignorados"    -- custom1 = "Ctrl-Click"  - it is basically a macro action
+    GRM_L["{custom1} to remove player from all 3 macro tool ignore lists"] = "{custom1} para remover jogador das 3 listas de ignorados"
+    GRM_L["{custom1} to push ignore list settings to {name}'s alts"] = "{custom1} para aplicar lista de ignorados aos alts de {name}"
+    GRM_L["Type \"{name} {name2}\" to Bring Up Macro Tool. {custom1} also work."] = "Digite \"{name} {name2}\" para abrir a ferramenta de macro. {custom1} também funcionam."    -- This is how it looks in final form in English - "Type "/grm macro" to Bring Up Macro Tool (tool, kick, promote, demote also work)""
+    GRM_L["Kick Rules"] = "Regras Exp."
+    GRM_L["Promote Rules"] = "Regras Prom."
+    GRM_L["Demote Rules"] = "Regras Reb."
+    GRM_L["Macro Rule Ignore Lists"] = "Listas de Ignorados (Macro)"
+    GRM_L["Select categories you wish the player to be ignored"] = "Selecione as categorias em que deseja ignorar o jogador"
+    GRM_L["Ignoring"] = "Ignorando"
+    GRM_L["Monitoring"] = "Monitorando"
+    GRM_L["Macro Rules"] = "Regras Macro"
+    GRM_L["{name}'s alts now share the same macro rule ignore settings."] = "Os alts de {name} agora compartilham as mesmas configurações de ignorados."
+    GRM_L["{name} or Press ESC"] = "{name} ou pressione ESC"
+    GRM_L["Please choose a day between {num} and {custom1}"] = "Escolha um dia entre {num} e {custom1}"    -- Example: "Please choose a day between 1 and 999"
+    GRM_L["Reactivate monitoring after {num} days."] = "Reativar monitoramento após {num} dias."
+    GRM_L["Set Days:"] = "Def. dias:"
+    GRM_L["Configured: {custom1}"] = "Configurado: {custom1}"
+    GRM_L["Time Left: {custom1}"] = "Tempo rest.: {custom1}"
+    GRM_L["{name} is now being monitored by the kick macro rules after being on the ignore list for {num} days."] = "{name} agora é monitorado pelas regras de expulsão após {num} dias na lista de ignorados."
+    GRM_L["{name} is now being monitored by the promote macro rules after being on the ignore list for {num} days."] = "{name} agora é monitorado pelas regras de promoção após {num} dias na lista de ignorados."
+    GRM_L["{name} is now being monitored by the demote macro rules after being on the ignore list for {num} days."] = "{name} agora é monitorado pelas regras de rebaixamento após {num} dias na lista de ignorados."
+    GRM_L["WARNING! Unchecking this setting will reset the timer upon re-enabling."] = "AVISO! Desmarcar esta opção reiniciará o cronômetro ao reativar."
+    GRM_L["Year"] = "Ano"
+    GRM_L["Years"] = "Anos"
+    GRM_L["This note will appear with the log notification when a player meets this rule's conditions."] = "Esta nota aparecerá na notificação de log quando um jogador atender às condições desta regra."
+    GRM_L["Due to limitations with macros a player can only move 1 rank at a time."] = "Devido a limitações de macros, um jogador só pode mudar 1 cargo por vez."
+    GRM_L["Disabled at Current Rank"] = "Desativado no cargo atual"
 
     -- 1.922
-    GRM_L["Verifying Macro Changes. One moment."] = true
-    GRM_L["Not all macro changes validated. One moment..."] = true
-    GRM_L["Macro rank changes have been validated!"] = true
-    GRM_L["Warning! Macro changes were not able to be validated. Please verify expected results before using the macro tool further."] = true
+    GRM_L["Verifying Macro Changes. One moment."] = "Verificando alterações de macro. Um momento."
+    GRM_L["Not all macro changes validated. One moment..."] = "Nem todas as alterações de macro foram validadas. Um momento..."
+    GRM_L["Macro rank changes have been validated!"] = "As alterações de rank da macro foram validadas!"
+    GRM_L["Warning! Macro changes were not able to be validated. Please verify expected results before using the macro tool further."] = "Aviso! As alterações da macro não puderam ser validadas. Verifique os resultados esperados antes de continuar usando a ferramenta."
 
     -- 1.93
-    GRM_L["Customize Color"] = true
-    GRM_L["Officer Only Access"] = true    -- Tooltip on the advanced join date tool button
-    GRM_L["Player no longer has officer access. Advanced Join Date Tool has been closed."] = true
+    GRM_L["Customize Color"] = "Personalizar Cor"
+    GRM_L["Officer Only Access"] = "Acesso Apenas Oficiais"    -- Tooltip on the advanced join date tool button
+    GRM_L["Player no longer has officer access. Advanced Join Date Tool has been closed."] = "O jogador não tem mais acesso de oficial. A ferramenta avançada de data de entrada foi fechada."
     GRM_L["{custom1} to open Player Window"] = "{custom1} para abrir a Janela do Jogador"
     GRM_L["{custom1} for Additional Options"] = "{custom1} para Opções Adicionais"
 
     --1.93
-    GRM_L["Unable to notify yourself if you go offline."] = true
-    GRM_L["{custom1} to sync join date among all alts in grouping."] = true
-    GRM_L["Total Patch Time:"] = true
-    GRM_L["Do you really want to import the join date for the selected player?"] = true
-    GRM_L["Do you really want to import the join date for the {num} selected players?"] = true
-    GRM_L["Do you really want to import the join date for 1 player?"] = true
-    GRM_L["Do you really want to import the join date for {num} players?"] = true
-    GRM_L["Dates to be imported: {num}"] = true
-    GRM_L["{num} join dates have not been imported yet! Do that first!"] = true
-    GRM_L["1 player's join date has not been imported yet! Do that first!"] = true
-    GRM_L["It is recommended to follow the steps in order"] = true
-    GRM_L["It's {name}'s Birthday today!!!"] = true
-    GRM_L["Announce if Player's Birthday when they Login."] = true
-    GRM_L["Happy Birthday, {name}!"] = true
-    GRM_L["This event has not yet been added to the calender. Are you sure?"] = true
-    GRM_L["{num} events have not yet been added to the calendar. Are you sure?"] = true
-    GRM_L["There are no events listed here to remove."] = true
-    GRM_L["All events have been removed."] = true
+    GRM_L["Unable to notify yourself if you go offline."] = "Não é possível notificar a si mesmo se você ficar offline."
+    GRM_L["{custom1} to sync join date among all alts in grouping."] = "{custom1} para sincronizar a data de entrada entre todos os alts do grupo."
+    GRM_L["Total Patch Time:"] = "Tempo Total de Patch:"
+    GRM_L["Do you really want to import the join date for the selected player?"] = "Deseja mesmo importar a data de entrada do jogador selecionado?"
+    GRM_L["Do you really want to import the join date for the {num} selected players?"] = "Deseja mesmo importar a data de entrada dos {num} jogadores selecionados?"
+    GRM_L["Do you really want to import the join date for 1 player?"] = "Deseja mesmo importar a data de entrada de 1 jogador?"
+    GRM_L["Do you really want to import the join date for {num} players?"] = "Deseja mesmo importar a data de entrada de {num} jogadores?"
+    GRM_L["Dates to be imported: {num}"] = "Datas para importar: {num}"
+    GRM_L["{num} join dates have not been imported yet! Do that first!"] = "{num} datas de entrada ainda não foram importadas! Faça isso primeiro!"
+    GRM_L["1 player's join date has not been imported yet! Do that first!"] = "A data de entrada de 1 jogador ainda não foi importada! Faça isso primeiro!"
+    GRM_L["It is recommended to follow the steps in order"] = "É recomendado seguir os passos em ordem"
+    GRM_L["It's {name}'s Birthday today!!!"] = "Hoje é o aniversário de {name}!!!"
+    GRM_L["Announce if Player's Birthday when they Login."] = "Anunciar se for aniversário do jogador quando ele logar."
+    GRM_L["Happy Birthday, {name}!"] = "Feliz Aniversário, {name}!"
+    GRM_L["This event has not yet been added to the calender. Are you sure?"] = "Este evento ainda não foi adicionado ao calendário. Tem certeza?"
+    GRM_L["{num} events have not yet been added to the calendar. Are you sure?"] = "{num} eventos ainda não foram adicionados ao calendário. Tem certeza?"
+    GRM_L["There are no events listed here to remove."] = "Não há eventos listados aqui para remover."
+    GRM_L["All events have been removed."] = "Todos os eventos foram removidos."
     GRM_L["Ignore All Events"] = true
-    GRM_L["Day:"] = true    -- Events window title header on list
-    GRM_L["Copy"] = true    -- Macro tool - copying
-    GRM_L["There are {num} players in your guild on dead accounts."] = true
-    GRM_L["There is 1 player in your guild on a dead account."] = true
-    GRM_L["Click CONFIRM to review the names, IGNORE to remove this pop-up permanently, or CANCEL to be reminded next session."] = true
-    GRM_L["Would you like to remove them?"] = true
-    GRM_L["You can re-check in the future by typing '/grm dead'"] = true
-    GRM_L["Ignore"] = true
-    GRM_L["Dead Account"] = true
-    GRM_L["Kicking {name}'s alts"] = true
-    GRM_L["Kicking Banned Player"] = true
+    GRM_L["Day:"] = "Dia:"    -- Events window title header on list
+    GRM_L["Copy"] = "Copiar"    -- Macro tool - copying
+    GRM_L["There are {num} players in your guild on dead accounts."] = "Há {num} jogadores na sua guilda em contas inativas."
+    GRM_L["There is 1 player in your guild on a dead account."] = "Há 1 jogador na sua guilda em uma conta inativa."
+    GRM_L["Click CONFIRM to review the names, IGNORE to remove this pop-up permanently, or CANCEL to be reminded next session."] = "Clique em CONFIRMAR para revisar os nomes, IGNORAR para remover este aviso permanentemente, ou CANCELAR para ser lembrado na próxima sessão."
+    GRM_L["Would you like to remove them?"] = "Gostaria de removê-los?"
+    GRM_L["You can re-check in the future by typing '/grm dead'"] = "Você pode verificar novamente no futuro digitando '/grm dead'"
+    GRM_L["Ignore"] = "Ignorar"
+    GRM_L["Dead Account"] = "Conta Inativa"
+    GRM_L["Kicking {name}'s alts"] = "Expulsando alts de {name}"
+    GRM_L["Kicking Banned Player"] = "Expulsando Jogador Banido"
 
-    GRM_L["Open any GRM window: {name}, {name2}, {custom1}, etc."] = true
-    GRM_L["Does a one-time check for dead accounts"] = true
-    GRM_L["Dead player accounts found: {num}"] = true
-    GRM_L["Rule Sync Enabled"] = true
-    GRM_L["Rule Sync Disabled"] = true
-    GRM_L["Created By: {name}"] = true    -- Macro rule tooltip
-    GRM_L["{name}'s Kick Rule {num}"] = true
-    GRM_L["{name}'s Promote Rule {num}"] = true
-    GRM_L["{name}'s Demote Rule {num}"] = true
-    GRM_L["Kick Rule {num}"] = true
-    GRM_L["Sync: {name}"] = true
-    GRM_L["Macro Rules Sync Result:"] = true
-    GRM_L["Kick Rules Added: {num}"] = true
-    GRM_L["Kick Rules Removed: {num}"] = true
+    GRM_L["Open any GRM window: {name}, {name2}, {custom1}, etc."] = "Abrir qualquer janela do GRM: {name}, {name2}, {custom1}, etc."
+    GRM_L["Does a one-time check for dead accounts"] = "Faz uma verificação única por contas inativas"
+    GRM_L["Dead player accounts found: {num}"] = "Contas inativas encontradas: {num}"
+    GRM_L["Rule Sync Enabled"] = "Sinc. Regras Ativada"
+    GRM_L["Rule Sync Disabled"] = "Sinc. Regras Desativ."
+    GRM_L["Created By: {name}"] = "Criado por: {name}"    -- Macro rule tooltip
+    GRM_L["{name}'s Kick Rule {num}"] = "Regra Expuls. {num} de {name}"
+    GRM_L["{name}'s Promote Rule {num}"] = "Regra de Promoção {num} de {name}"
+    GRM_L["{name}'s Demote Rule {num}"] = "Regra de Rebaixamento {num} de {name}"
+    GRM_L["Kick Rule {num}"] = "Regra Expuls. {num}"
+    GRM_L["Sync: {name}"] = "Sinc: {name}"
+    GRM_L["Macro Rules Sync Result:"] = "Result. Sinc. Regras Macro:"
+    GRM_L["Kick Rules Added: {num}"] = "Regras Expuls. Adic.: {num}"
+    GRM_L["Kick Rules Removed: {num}"] = "Regras Expuls. Remov.: {num}"
     GRM_L["Promote Rules Added: {num}"] = true
-    GRM_L["Promote Rules Removed: {num}"] = true
-    GRM_L["Demote Rules Added: {num}"] = true
+    GRM_L["Promote Rules Removed: {num}"] = "Regras de Promoção Removidas: {num}"
+    GRM_L["Demote Rules Added: {num}"] = "Regras Rebaix. Adic.: {num}"
     GRM_L["Demote Rules Removed: {num}"] = true
-    GRM_L["Macro Rule Sync:"] = true
-    GRM_L["Kick Rule \"{name}\" Removed by {name2}"] = true
-    GRM_L["Promote Rule \"{name}\" Removed by {name2}"] = true
-    GRM_L["Demote Rule \"{name}\" Removed by {name2}"] = true
-    GRM_L["Reject"] = true
-    GRM_L["Player Search"] = true
-    GRM_L["Search to find a player quicker"] = true
+    GRM_L["Macro Rule Sync:"] = "Sinc. Regras Macro:"
+    GRM_L["Kick Rule \"{name}\" Removed by {name2}"] = "Regra de Expulsão \"{name}\" removida por {name2}"
+    GRM_L["Promote Rule \"{name}\" Removed by {name2}"] = "Regra de Promoção \"{name}\" removida por {name2}"
+    GRM_L["Demote Rule \"{name}\" Removed by {name2}"] = "Regra de Rebaixamento \"{name}\" removida por {name2}"
+    GRM_L["Reject"] = "Rejeitar"
+    GRM_L["Player Search"] = "Buscar Jogador"
+    GRM_L["Search to find a player quicker"] = "Busque para encontrar um jogador mais rápido"
 
     -- Additonal slash command
-    GRM_L["dead"] = true    -- slash command for checking dead names
-    GRM_L["deadnames"] = true    -- slash command for checking dead names
-    GRM_L["TabName"] = true
-    GRM_L["Add unique player GUID to chat window to copy"] = true
+    GRM_L["dead"] = "mortos"    -- slash command for checking dead names
+    GRM_L["deadnames"] = "nomesmortos"    -- slash command for checking dead names
+    GRM_L["TabName"] = "NomeAba"
+    GRM_L["Add unique player GUID to chat window to copy"] = "Adicionar GUID único do jogador ao chat para copiar"
     GRM_L["Achievement Announce"] = ACHIEVEMENT
-    GRM_L["Only Guild Members with GRM installed will see."] = true
+    GRM_L["Only Guild Members with GRM installed will see."] = "Apenas membros da guilda com GRM instalado verão."
 
     -- R1.935
     GRM_L["Search"] = "Procurar"    -- This is the global string for "Search"
 
     -- R1.936
-    GRM_L["Use '{name} search PlayerName' to also find guild members"] = true
-    GRM_L["{custom1} to Copy Name to Chat"] = true    -- "Shift-Click to Copy Name to Chat" is the default
+    GRM_L["Use '{name} search PlayerName' to also find guild members"] = "Use '{name} search NomeDoJogador' para também encontrar membros da guilda"
+    GRM_L["{custom1} to Copy Name to Chat"] = "{custom1} para Copiar Nome para o Chat"    -- "Shift-Click to Copy Name to Chat" is the default
 
     -- R1.944
-    GRM_L["Promote Player if in Guild for"] = true
-    GRM_L["Time in Guild: {name}"] = true
-    GRM_L["Time in Guild:"] = true
-    GRM_L["Notify if a member for at least {num} {name}"] = true
-    GRM_L["Player has been a member for more than {num} Day"] = true
-    GRM_L["Player has been a member for more than {num} Days"] = true
-    GRM_L["Player has been a member for more than {num} Month"] = true
-    GRM_L["Player has been a member for more than {num} Months"] = true
+    GRM_L["Promote Player if in Guild for"] = "Promover jogador se na guilda por"
+    GRM_L["Time in Guild: {name}"] = "Tempo na Guilda: {name}"
+    GRM_L["Time in Guild:"] = "Tempo na Guilda:"
+    GRM_L["Notify if a member for at least {num} {name}"] = "Notificar se membro por pelo menos {num} {name}"
+    GRM_L["Player has been a member for more than {num} Day"] = "Jogador é membro há mais de {num} Dia"
+    GRM_L["Player has been a member for more than {num} Days"] = "Jogador é membro há mais de {num} Dias"
+    GRM_L["Player has been a member for more than {num} Month"] = "Jogador é membro há mais de {num} Mês"
+    GRM_L["Player has been a member for more than {num} Months"] = "Jogador é membro há mais de {num} Meses"
     GRM_L["Ignore Rule With Text Match"] = true
-    GRM_L["This only searches the officer note for the safe tag"] = true
-    GRM_L["Examples of simple tags:"] = true
-    GRM_L["Do Not Kick"] = true
-    GRM_L["[S]"] = true    -- While this is just a tag, it is short for the word "Safe"
-    GRM_L["Safe"] = true
-    GRM_L["Must be an exact match"] = true
-    GRM_L["No safe tag '{name}' in officer note"] = true
-    GRM_L["Safe Text Match:"] = true
+    GRM_L["This only searches the officer note for the safe tag"] = "Isso busca apenas a nota do oficial pela tag segura"
+    GRM_L["Examples of simple tags:"] = "Exemplos de tags simples:"
+    GRM_L["Do Not Kick"] = "Não Expulsar"
+    GRM_L["[S]"] = "[P]"    -- While this is just a tag, it is short for the word "Safe"
+    GRM_L["Safe"] = "Prot."
+    GRM_L["Must be an exact match"] = "Deve ser exatamente igual"
+    GRM_L["No safe tag '{name}' in officer note"] = "Sem tag de proteção '{name}' na nota do oficial"
+    GRM_L["Safe Text Match:"] = "Texto de Proteção:"
 
     -- R1.946
-    GRM_L["GRM Tools"] = true
-    GRM_L["Style Choices:"] = true
-    GRM_L["Applies only to date format used for note"] = true
+    GRM_L["GRM Tools"] = "Ferram. GRM"
+    GRM_L["Style Choices:"] = "Opções de Estilo:"
+    GRM_L["Applies only to date format used for note"] = "Aplica-se apenas ao formato de data usado na nota"
 
     -- R1.947
-    GRM_L["Currently syncing with {name}. Please wait until after sync completes to activate again."] = true
-    GRM_L["Be Informed When GRM is out of date."] = true
-    GRM_L["This only reports to chat once per session."] = true
-    GRM_L["Player GUID"] = true
-    GRM_L["Remove Alt-Code Letters From Names"] = true
-    GRM_L["Only Show Players Currently Online"] = true
-    GRM_L["{name} matches rules for a promotion and is currently online."] = true
-    GRM_L["{name} matches rules for a demotion and is currently online."] = true
-    GRM_L["Please choose a valid Month"] = true
-    GRM_L["Warcraft was not released until 2004. Please choose a valid year."] = true
+    GRM_L["Currently syncing with {name}. Please wait until after sync completes to activate again."] = "Sincronizando com {name}. Aguarde o término para ativar novamente."
+    GRM_L["Be Informed When GRM is out of date."] = "Ser informado quando o GRM estiver desatualizado."
+    GRM_L["This only reports to chat once per session."] = "Isso aparece no chat apenas uma vez por sessão."
+    GRM_L["Player GUID"] = "GUID Jogador"
+    GRM_L["Remove Alt-Code Letters From Names"] = "Remover Letras com Alt-Code dos Nomes"
+    GRM_L["Only Show Players Currently Online"] = "Mostrar Apenas Jogadores Online"
+    GRM_L["{name} matches rules for a promotion and is currently online."] = "{name} cumpre as regras para promoção e está online."
+    GRM_L["{name} matches rules for a demotion and is currently online."] = "{name} cumpre as regras para rebaixamento e está online."
+    GRM_L["Please choose a valid Month"] = "Escolha um Mês válido"
+    GRM_L["Warcraft was not released until 2004. Please choose a valid year."] = "Warcraft só foi lançado em 2004. Escolha um ano válido."
 
     --R1.953
-    GRM_L["{name} has rejoined their original alt group."] = true
+    GRM_L["{name} has rejoined their original alt group."] = "{name} voltou ao seu grupo original de alts."
 
     --R1.96
-    GRM_L["Not Currentlly Syncing"] = true;
-    GRM_L["Sync with {name} Successful"] = true
-    GRM_L["Sync failed at this point:"] = true
-    GRM_L["Sync with {name} next."] = true
-    GRM_L["Sync is Currently Disabled"] = true
-    GRM_L["Sync has failed..."] = true
-    GRM_L["Start Sync"] = true
-    GRM_L["Initializing Sync"] = true
-    GRM_L["Initializing Sync. One Moment..."] = true
-    GRM_L["No Member is Available to Sync"] = true
-    GRM_L["Outgoing Ban Data Restricted"] = true
-    GRM_L["Incoming Ban Data Restricted"] = true
-    GRM_L["Sync Ok, but their rank is too low to make changes."] = true
-    GRM_L["Sync Ok, but your rank is too low to sync your changes."] = true
-    GRM_L["Their Rank is too Low. All data is restricted."] = true
-    GRM_L["Your Rank is too Low. Player is restricting all data."] = true
-    GRM_L["Sync is Currently Disabled. Do you wish to re-enable?"] = true
-    GRM_L["SYNC DATA"] = true    -- AddonUsers Tab in Options
-    GRM_L["Players"] = true
-    GRM_L["Bans"] = true
-    GRM_L["Details"] = true
-    GRM_L["Syncing all player data."] = true
-    GRM_L["Syncing all data except ban list. Player rank is too low."] = true
-    GRM_L["Syncing all data except ban list. Your rank is too low."] = true
-    GRM_L["Currently Syncing With: {name}"] = true
-    GRM_L["Sync has begun after waiting in queue for {num} seconds"] = true
-    GRM_L["Not Determined"] = true    -- Ban List
+    GRM_L["Not Currentlly Syncing"] = "Não está sincronizando";
+    GRM_L["Sync with {name} Successful"] = "Sinc com {name} concluída"
+    GRM_L["Sync failed at this point:"] = "A sinc falhou neste ponto:"
+    GRM_L["Sync with {name} next."] = "Sinc com {name} a seguir."
+    GRM_L["Sync is Currently Disabled"] = "Sinc está desativada"
+    GRM_L["Sync has failed..."] = "A sinc falhou..."
+    GRM_L["Start Sync"] = "Iniciar Sinc"
+    GRM_L["Initializing Sync"] = "Iniciando Sinc"
+    GRM_L["Initializing Sync. One Moment..."] = "Iniciando Sinc. Um momento..."
+    GRM_L["No Member is Available to Sync"] = "Nenhum membro disponível para sinc"
+    GRM_L["Outgoing Ban Data Restricted"] = "Envio de dados de banimento restrito"
+    GRM_L["Incoming Ban Data Restricted"] = "Recebimento de dados de banimento restrito"
+    GRM_L["Sync Ok, but their rank is too low to make changes."] = "Sinc OK, mas o cargo dele é muito baixo para fazer alterações."
+    GRM_L["Sync Ok, but your rank is too low to sync your changes."] = "Sinc OK, mas seu cargo é muito baixo para sincronizar alterações."
+    GRM_L["Their Rank is too Low. All data is restricted."] = "Cargo muito baixo. Todos os dados estão restritos."
+    GRM_L["Your Rank is too Low. Player is restricting all data."] = "Seu cargo é muito baixo. O jogador restringiu todos os dados."
+    GRM_L["Sync is Currently Disabled. Do you wish to re-enable?"] = "A Sinc está desativada. Deseja reativar?"
+    GRM_L["SYNC DATA"] = "DADOS SINC"    -- AddonUsers Tab in Options
+    GRM_L["Players"] = "Jogad."
+    GRM_L["Bans"] = "Bans"
+    GRM_L["Details"] = "Detalhes"
+    GRM_L["Syncing all player data."] = "Sinc. todos os dados."
+    GRM_L["Syncing all data except ban list. Player rank is too low."] = "Sincronizando tudo, exceto a lista de banidos. Posto do jogador muito baixo."
+    GRM_L["Syncing all data except ban list. Your rank is too low."] = "Sincronizando tudo, exceto a lista de banidos. Seu posto é muito baixo."
+    GRM_L["Currently Syncing With: {name}"] = "Sincronizando com: {name}"
+    GRM_L["Sync has begun after waiting in queue for {num} seconds"] = "Sincronização iniciada após {num} segundos na fila"
+    GRM_L["Not Determined"] = "Indeterminado"    -- Ban List
 
     --R1.97
-    GRM_L["You are added to the sync queue. Position: {num}"] = true
-    GRM_L["Sync Queue Position Update: {num}"] = true
-    GRM_L["Data has been transferred from the old Guild \"{name}\""] = true
-    GRM_L["Restore Date:"] = true
-    GRM_L["Guild Name"] = true
-    GRM_L["Sync with {name} complete."] = true
-    GRM_L["Transfer Data"] = true
-    GRM_L["Please confirm that \"{name}\" has transferred. Clicking YES will import all guild data."] = true
-    GRM_L["Set Restore Point"] = true
-    GRM_L["Guild Transfer Tool"] = true
-    GRM_L["Transfer Tool Guide"] = true
-    GRM_L["Step-by-Step guide on how to use transfer tool"] = true
-    GRM_L["Step {num}:"] = true    -- Step 1: , Step 2: etc...
-    GRM_L["Click \"Set Restore Point\" to the guild you are currently in (remove save first if one already exists)."] = true
-    GRM_L["Initiate the guild transfer process."] = true
-    GRM_L["Log into the new guild on the new server."] = true
-    GRM_L["Open the Restore Tab again and click \"Transfer Data\" from your old guild. Confirm YES."] = true
-    GRM_L["If you are satisfied with the transfer, remove the restore point to lower memory use next session."] = true
-    GRM_L["Ensure that the new guild rank structure is identical to the previous (name changes are fine)."] = true
-    GRM_L["Transferred from old server"] = true
-    GRM_L["{name} has transferred servers and REJOINED the Guild."] = true
-    GRM_L["Group Info Module is Outdated."] = true
+    GRM_L["You are added to the sync queue. Position: {num}"] = "Você entrou na fila de sincronização. Posição: {num}"
+    GRM_L["Sync Queue Position Update: {num}"] = "Posição na fila de sinc.: {num}"
+    GRM_L["Data has been transferred from the old Guild \"{name}\""] = "Dados transferidos da guilda antiga \"{name}\""
+    GRM_L["Restore Date:"] = "Data de rest.:"
+    GRM_L["Guild Name"] = "Nome da Guilda"
+    GRM_L["Sync with {name} complete."] = "Sincronização com {name} concluída."
+    GRM_L["Transfer Data"] = "Transferir Dados"
+    GRM_L["Please confirm that \"{name}\" has transferred. Clicking YES will import all guild data."] = "Confirme que \"{name}\" foi transferida. Clicar em SIM importará todos os dados da guilda."
+    GRM_L["Set Restore Point"] = "Definir Ponto Rest."
+    GRM_L["Guild Transfer Tool"] = "Transf. de Guilda"
+    GRM_L["Transfer Tool Guide"] = "Guia de Transferência"
+    GRM_L["Step-by-Step guide on how to use transfer tool"] = "Guia passo a passo de como usar a ferramenta de transferência"
+    GRM_L["Step {num}:"] = "Passo {num}:"    -- Step 1: , Step 2: etc...
+    GRM_L["Click \"Set Restore Point\" to the guild you are currently in (remove save first if one already exists)."] = "Clique em \"Definir Ponto Rest.\" na guilda atual (remova o anterior se já existir)."
+    GRM_L["Initiate the guild transfer process."] = "Inicie o processo de transferência da guilda."
+    GRM_L["Log into the new guild on the new server."] = "Entre na nova guilda no novo servidor."
+    GRM_L["Open the Restore Tab again and click \"Transfer Data\" from your old guild. Confirm YES."] = "Abra a aba Restaurar novamente e clique em \"Transferir Dados\" da guilda antiga. Confirme SIM."
+    GRM_L["If you are satisfied with the transfer, remove the restore point to lower memory use next session."] = "Se estiver satisfeito, remova o ponto de restauração para reduzir o uso de memória."
+    GRM_L["Ensure that the new guild rank structure is identical to the previous (name changes are fine)."] = "Garanta que a estrutura de postos da nova guilda seja idêntica à anterior (mudar nomes é permitido)."
+    GRM_L["Transferred from old server"] = "Transferido do servidor antigo"
+    GRM_L["{name} has transferred servers and REJOINED the Guild."] = "{name} transferiu de servidor e VOLTOU para a guilda."
+    GRM_L["Group Info Module is Outdated."] = "Módulo de Info do Grupo desatualizado."
 
     -- R1.972
-    GRM_L["Show Player Level"] = true
-    GRM_L["Show Mythic+ Rating"] = true
-    GRM_L["M+ Rating:"] = true
-    GRM_L["Do Not Show if at Max Level {num}"] = true
-    GRM_L["Not on Server"] = true
-    GRM_L["Mythic+ rating will only appear on members at max level {num}."] = true
+    GRM_L["Show Player Level"] = "Mostrar Nív. Jogador"
+    GRM_L["Show Mythic+ Rating"] = "Mostrar Pontuação M+"
+    GRM_L["M+ Rating:"] = "Pontos M+:"
+    GRM_L["Do Not Show if at Max Level {num}"] = "Não mostrar no nível máx. {num}"
+    GRM_L["Not on Server"] = "Fora do Servidor"
+    GRM_L["Mythic+ rating will only appear on members at max level {num}."] = "A pontuação M+ só aparecerá para membros no nível máx. {num}."
 
     -- R1.973
-    GRM_L["You are currently syncing. Please wait until sync completes to transfer the guild data."] = true
-    GRM_L["Mythic+ Score"] = true
-    GRM_L["Show Member Faction"] = true
-    GRM_L["Faction"] = true
-    GRM_L["Alts:"] = true
-    GRM_L["Alts"] = true
+    GRM_L["You are currently syncing. Please wait until sync completes to transfer the guild data."] = "Sincronizando no momento. Aguarde a conclusão para transferir os dados da guilda."
+    GRM_L["Mythic+ Score"] = "Pontuação M+"
+    GRM_L["Show Member Faction"] = "Mostrar Facção Membro"
+    GRM_L["Faction"] = "Facção"
+    GRM_L["Alts:"] = "Alts:"
+    GRM_L["Alts"] = "Alts"
 
     -- R1.975
-    GRM_L["Export a full list of names in the queue."] = true
+    GRM_L["Export a full list of names in the queue."] = "Exporta uma lista completa de nomes na fila."
 
     -- R1.977
-    GRM_L["Guild Roster"] = true
-    GRM_L["GRM Custom Guild Roster"] = true
-    GRM_L["Unable to Promote players at this rank"] = true
-    GRM_L["Unable to Demote players at this rank"] = true
+    GRM_L["Guild Roster"] = "Membros"
+    GRM_L["GRM Custom Guild Roster"] = "Lista de Membros GRM"
+    GRM_L["Unable to Promote players at this rank"] = "Não é possível promover jogadores neste cargo"
+    GRM_L["Unable to Demote players at this rank"] = "Não é possível rebaixar jogadores neste cargo"
     GRM_L["No Rank Permission to Kick"] = true;
-    GRM_L["No Rank Permission to Demote"] = true;
-    GRM_L["No Rank Permission to Promote"] = true;
-    GRM_L["Promote Player to:"] = true
-    GRM_L["Demote Player to:"] = true
-    GRM_L["Lvl"] = true
-    GRM_L["Opens Custom Guild Roster Window"] = true
-    GRM_L["{custom1} to Open"] = true;
-    GRM_L["{custom1} to Promote, Demote, or Kick"] = true
-    GRM_L["Whisper"] = true
-    GRM_L["{custom1} to Whisper"] = true
+    GRM_L["No Rank Permission to Demote"] = "Sem permissão de cargo para rebaixar";
+    GRM_L["No Rank Permission to Promote"] = "Sem permissão de cargo para promover";
+    GRM_L["Promote Player to:"] = "Promover jogador para:"
+    GRM_L["Demote Player to:"] = "Rebaixar jogador para:"
+    GRM_L["Lvl"] = "Nív"
+    GRM_L["Opens Custom Guild Roster Window"] = "Abre a janela personalizada de membros da guilda"
+    GRM_L["{custom1} to Open"] = "{custom1} para abrir";
+    GRM_L["{custom1} to Promote, Demote, or Kick"] = "{custom1} para promover, rebaixar ou expulsar"
+    GRM_L["Whisper"] = "Sussurrar"
+    GRM_L["{custom1} to Whisper"] = "{custom1} para sussurrar"
 
     -- R1.979
-    GRM_L["{name}'s Settings"] = true
-    GRM_L["Reserved for GRM Macro Tool Usage. Please do not delete."] = true
-    GRM_L["Verify Promotion Dates"] = true
+    GRM_L["{name}'s Settings"] = "Config. de {name}"
+    GRM_L["Reserved for GRM Macro Tool Usage. Please do not delete."] = "Reservado para uso da ferramenta de macro do GRM. Não exclua."
+    GRM_L["Verify Promotion Dates"] = "Verificar datas de promo."
     GRM_L["Verify Join Dates"] = true
-    GRM_L["Number of Unverified Promotion Dates: {num}"] = true
-    GRM_L["Number of Unverified Join Dates: {num}"] = true
-    GRM_L["Verify Only if Within Number of Days:"] = true
-    GRM_L["Confirm All"] = true
-    GRM_L["Only Confirm Dates Within {num} Days"] = true
-    GRM_L["1 Promotion Date Has Been Confirmed."] = true;
-    GRM_L["{num} Promotion Dates Have Been Confirmed."] = true
-    GRM_L["1 Join Date Has Been Confirmed."] = true;
-    GRM_L["{num} Join Dates Have Been Confirmed."] = true
-    GRM_L["Searching Log..."] = true
+    GRM_L["Number of Unverified Promotion Dates: {num}"] = "Número de datas de promoção não verificadas: {num}"
+    GRM_L["Number of Unverified Join Dates: {num}"] = "Número de datas de entrada não verificadas: {num}"
+    GRM_L["Verify Only if Within Number of Days:"] = "Verificar apenas se dentro do número de dias:"
+    GRM_L["Confirm All"] = "Confirmar tudo"
+    GRM_L["Only Confirm Dates Within {num} Days"] = "Confirmar apenas datas dentro de {num} dias"
+    GRM_L["1 Promotion Date Has Been Confirmed."] = "1 data de promoção foi confirmada.";
+    GRM_L["{num} Promotion Dates Have Been Confirmed."] = "{num} datas de promoção foram confirmadas."
+    GRM_L["1 Join Date Has Been Confirmed."] = "1 data de entrada foi confirmada.";
+    GRM_L["{num} Join Dates Have Been Confirmed."] = "{num} datas de entrada foram confirmadas."
+    GRM_L["Searching Log..."] = "Buscando no log..."
 
     -- R1.980
-    GRM_L["M+ Score"] = true
-    GRM_L["Search Public, Officer, and Custom Notes"] = true
-    GRM_L["Note Search"] = true
-    GRM_L["Tips"] = true    -- Options > Help tab - "Tips" as in helpful info.
-    GRM_L["Hold the CONTROL key down to scroll 3x the speed"] = true
-    GRM_L["Hold the SHIFT key down to scroll instantly to the top or bottom"] = true
+    GRM_L["M+ Score"] = "Pont. M+"
+    GRM_L["Search Public, Officer, and Custom Notes"] = "Buscar notas públicas, de oficial e personalizadas"
+    GRM_L["Note Search"] = "Buscar notas"
+    GRM_L["Tips"] = "Dicas"    -- Options > Help tab - "Tips" as in helpful info.
+    GRM_L["Hold the CONTROL key down to scroll 3x the speed"] = "Segure a tecla CONTROL para rolar 3x mais rápido"
+    GRM_L["Hold the SHIFT key down to scroll instantly to the top or bottom"] = "Segure a tecla SHIFT para rolar instantaneamente para o topo ou base"
 
     -- R1.981
-    GRM_L["Player Level Range:"] = true
+    GRM_L["Player Level Range:"] = "Faixa de nível:"
 
     -- R1.982
-    GRM_L["Announce Member Join Date Anniversaries."] = true
+    GRM_L["Announce Member Join Date Anniversaries."] = "Anunciar aniversários de entrada dos membros."
     GRM_L["Announce Player Birthdates."] = true
-    GRM_L["Anniversaries, Birthdays, and Other Events can be viewed."] = true
-    GRM_L["Please confirm the removal of {num} events."] = true
-    GRM_L["Show Offline Members"] = true
-    GRM_L["{num}/{custom1} Online"] = true    -- Format on GRM Roster "10/154 Online"
-    GRM_L["Hide Options"] = true
-    GRM_L["Show Options"] = true
-    GRM_L["Show Mains"] = true
-    GRM_L["Show Alts"] = true
-    GRM_L["Show Tag"] = true
-    GRM_L["Group Alts With Main"] = true    -- Roster Options - grouping alts under the main.
-    GRM_L["If enabled, sorting will be based on the Mains"] = true
-    GRM_L["Rows:"] = true    -- Referencing the number of rows on the Guild Roster
-    GRM_L["{num} Rows"] = true
-    GRM_L["Right-Click to Reset to {num} Rows"] = true
-    GRM_L["Mythic+ Rating is"] = true    -- New Macro rule
-    GRM_L["Mythic+ Rating:"] = true
-    GRM_L["Mythic+ Rating: {num}"] = true
-    GRM_L["Mythic+ Rating greater or equal to {num}"] = true
-    GRM_L["Mythic+ Rating equal to {num}"] = true
-    GRM_L["Mythic+ Rating less than {num}"] = true
+    GRM_L["Anniversaries, Birthdays, and Other Events can be viewed."] = "Aniversários, datas comemorativas e outros eventos podem ser visualizados."
+    GRM_L["Please confirm the removal of {num} events."] = "Confirme a remoção de {num} eventos."
+    GRM_L["Show Offline Members"] = "Mostrar Membros Offline"
+    GRM_L["{num}/{custom1} Online"] = "{num}/{custom1} Online"    -- Format on GRM Roster "10/154 Online"
+    GRM_L["Hide Options"] = "Ocultar Opções"
+    GRM_L["Show Options"] = "Mostrar Opções"
+    GRM_L["Show Mains"] = "Ver Mains"
+    GRM_L["Show Alts"] = "Ver Alts"
+    GRM_L["Show Tag"] = "Ver Tag"
+    GRM_L["Group Alts With Main"] = "Agrupar Alts com Main"    -- Roster Options - grouping alts under the main.
+    GRM_L["If enabled, sorting will be based on the Mains"] = "Se ativado, a ordenação será baseada nos Mains"
+    GRM_L["Rows:"] = "Lin.:"    -- Referencing the number of rows on the Guild Roster
+    GRM_L["{num} Rows"] = "{num} Linhas"
+    GRM_L["Right-Click to Reset to {num} Rows"] = "Clique Direito para Redefinir para {num} Linhas"
+    GRM_L["Mythic+ Rating is"] = "Pontuação M+ é"    -- New Macro rule
+    GRM_L["Mythic+ Rating:"] = "Pontuação M+:"
+    GRM_L["Mythic+ Rating: {num}"] = "Pontuação M+: {num}"
+    GRM_L["Mythic+ Rating greater or equal to {num}"] = "Pontuação Mítica+ maior ou igual a {num}"
+    GRM_L["Mythic+ Rating equal to {num}"] = "Pontuação Mítica+ igual a {num}"
+    GRM_L["Mythic+ Rating less than {num}"] = "Pontuação Mítica+ menor que {num}"
 
     -- R1.983
-    GRM_L["Special Rules that don't fit nicely into the other categories."] = true
-    GRM_L["Special"] = true    -- Macro Tool tab "Special"
-    GRM_L["Special Rules Not Available at Current Rank"] = true
-    GRM_L["Add Special Rule"] = true
-    GRM_L["The \"Special\" rules bypass any safe and ignore restrictions."] = true
-    GRM_L["Unable to promote or demote players within the guild at current rank."] = true
-    GRM_L["Special Rule Match:"] = true
+    GRM_L["Special Rules that don't fit nicely into the other categories."] = "Regras Especiais que não se encaixam bem nas outras categorias."
+    GRM_L["Special"] = "Especial"    -- Macro Tool tab "Special"
+    GRM_L["Special Rules Not Available at Current Rank"] = "Regras Especiais Indisponíveis no Rank Atual"
+    GRM_L["Add Special Rule"] = "Add Regra Especial"
+    GRM_L["The \"Special\" rules bypass any safe and ignore restrictions."] = "As regras \"Especiais\" ignoram quaisquer restrições de segurança e de ignorar."
+    GRM_L["Unable to promote or demote players within the guild at current rank."] = "Não é possível promover ou rebaixar jogadores na guilda no rank atual."
+    GRM_L["Special Rule Match:"] = "Regra Especial:"
 
     -- R1.984
-    GRM_L["Edit Hot Key"] = true
-    GRM_L["Clear"] = true
-    GRM_L["Start Building Your Hot Key"] = true
-    GRM_L["Control"] = true
-    GRM_L["Shift"] = true
-    GRM_L["Confirm New Hot Key?"] = true
-    GRM_L["Please Build Your Hot Key First"] = true
-    GRM_L["Control key is already added."] = true
-    GRM_L["Shift key is already added."] = true
-    GRM_L["Please add only 1 character"] = true
-    GRM_L["Hot Key is the Same"] = true
-    GRM_L["Please add final key"] = true
-    GRM_L["Final Key"] = true
-    GRM_L["WARNING! Keybind is already in use for \"{name}\"."] = true
+    GRM_L["Edit Hot Key"] = "Editar Atalho"
+    GRM_L["Clear"] = "Limpar"
+    GRM_L["Start Building Your Hot Key"] = "Comece a Montar Seu Atalho"
+    GRM_L["Control"] = "Control"
+    GRM_L["Shift"] = "Shift"
+    GRM_L["Confirm New Hot Key?"] = "Confirmar Novo Atalho?"
+    GRM_L["Please Build Your Hot Key First"] = "Monte Seu Atalho Primeiro"
+    GRM_L["Control key is already added."] = "A tecla Control já foi adicionada."
+    GRM_L["Shift key is already added."] = "A tecla Shift já foi adicionada."
+    GRM_L["Please add only 1 character"] = "Adicione apenas 1 caractere"
+    GRM_L["Hot Key is the Same"] = "O Atalho é o Mesmo"
+    GRM_L["Please add final key"] = "Adicione a tecla final"
+    GRM_L["Final Key"] = "Tecla Final"
+    GRM_L["WARNING! Keybind is already in use for \"{name}\"."] = "AVISO! Atalho já em uso para \"{name}\"."
 
     -- R1.986
-    GRM_L["D"] = true    -- Hardcore mode death tag [D] -- Change to any letter
-    GRM_L["Classic Hardcore Mode"] = true
-    GRM_L["Hardcore"] = true
-    GRM_L["Include Date Player Died"] = true
-    GRM_L["Add Death Indicator Tag to Player Note"] = true
-    GRM_L["Hardcore Deaths"] = true
-    GRM_L["{name} has died at level {num}."] = true
-    GRM_L["Player is Still Alive"] = true
-    GRM_L["{name} is no longer reported as Dead."] = true
-    GRM_L["The \"{custom1}\" indicates the player is dead."] = true
-    GRM_L["Your rank does not have permission to remove the tag."] = true
-    GRM_L["R.I.P. - {custom1}"] = true    -- "R.I.P. - 15/09/2023"
-    GRM_L["Dead"] = true
-    GRM_L["Total Deaths Recorded: {num}"] = true
-    GRM_L["Time of Death"] = true
-    GRM_L["Sort Deaths:"] = true
-    GRM_L["*Max Export is 500 Recorded Deaths at a Time"] = true
+    GRM_L["D"] = "M"    -- Hardcore mode death tag [D] -- Change to any letter
+    GRM_L["Classic Hardcore Mode"] = "Modo Classic Hardcore"
+    GRM_L["Hardcore"] = "Hardcore"
+    GRM_L["Include Date Player Died"] = "Incluir data da morte"
+    GRM_L["Add Death Indicator Tag to Player Note"] = "Adicionar tag de morte à nota do jogador"
+    GRM_L["Hardcore Deaths"] = "Mortes Hardcore"
+    GRM_L["{name} has died at level {num}."] = "{name} morreu no nível {num}."
+    GRM_L["Player is Still Alive"] = "Jogador ainda está vivo"
+    GRM_L["{name} is no longer reported as Dead."] = "{name} não consta mais como morto."
+    GRM_L["The \"{custom1}\" indicates the player is dead."] = "O \"{custom1}\" indica que o jogador morreu."
+    GRM_L["Your rank does not have permission to remove the tag."] = "Seu cargo não tem permissão para remover a tag."
+    GRM_L["R.I.P. - {custom1}"] = "R.I.P. - {custom1}"    -- "R.I.P. - 15/09/2023"
+    GRM_L["Dead"] = "Morto"
+    GRM_L["Total Deaths Recorded: {num}"] = "Total de mortes registradas: {num}"
+    GRM_L["Time of Death"] = "Hora da morte"
+    GRM_L["Sort Deaths:"] = "Ordenar mortes:"
+    GRM_L["*Max Export is 500 Recorded Deaths at a Time"] = "*Máx. de exportação: 500 mortes por vez"
 
     -- R1.988
-    GRM_L["In-combat. Hiding all GRM windows"] = true
-    GRM_L["Auto-Hide all GRM windows when entering combat."] = true
+    GRM_L["In-combat. Hiding all GRM windows"] = "Em combate. Ocultando janelas do GRM"
+    GRM_L["Auto-Hide all GRM windows when entering combat."] = "Auto-ocultar janelas do GRM ao entrar em combate."
 
     -- R1.9902
-    GRM_L["Unable to kick or promote or demote players within the guild at current rank."] = true
-    GRM_L["Unable to kick or demote players within the guild at current rank."] = true
-    GRM_L["Unable to kick or promote players within the guild at current rank."] = true
-    GRM_L["Unable to kick players within the guild at current rank."] = true
-    GRM_L["Please Select Special Macro Rule"] = true
-    GRM_L["Alt Group Rank Sync"] = true
-    GRM_L["Repeated Inactivity Monitor"] = true
+    GRM_L["Unable to kick or promote or demote players within the guild at current rank."] = "Impossível expulsar, promover ou rebaixar jogadores no cargo atual."
+    GRM_L["Unable to kick or demote players within the guild at current rank."] = "Impossível expulsar ou rebaixar jogadores no cargo atual."
+    GRM_L["Unable to kick or promote players within the guild at current rank."] = "Impossível expulsar ou promover jogadores no cargo atual."
+    GRM_L["Unable to kick players within the guild at current rank."] = "Impossível expulsar jogadores no cargo atual."
+    GRM_L["Please Select Special Macro Rule"] = "Selecione uma regra de macro especial"
+    GRM_L["Alt Group Rank Sync"] = "Sinc. cargo grupo Alts"
+    GRM_L["Repeated Inactivity Monitor"] = "Monitor de inatividade repetida"
 
     -- R1.9904
-    GRM_L["If disabled, a one time scan is still done at login or reload."] = true
+    GRM_L["If disabled, a one time scan is still done at login or reload."] = "Se desativado, uma varredura única ainda ocorre no login ou reload."
 
     -- R1.9906
-    GRM_L["To access the color wheel, due to a compatibility issue that began in 10.2.5, you will need to reload the UI. Do you wish to reload now?"] = true
+    GRM_L["To access the color wheel, due to a compatibility issue that began in 10.2.5, you will need to reload the UI. Do you wish to reload now?"] = "Para acessar o seletor de cores, devido a um problema de compatibilidade desde o 10.2.5, é necessário recarregar a UI. Deseja recarregar agora?"
 
     -- R1.9907
-    GRM_L["Alt Group Rule {num}"] = true
-    GRM_L["Promote/Demote Alts to Same Rank as Main"] = true
-    GRM_L["Promote/Demote Alts to Rank:"] = true
-    GRM_L["Promote Alts to Same Rank as Main"] = true
-    GRM_L["Promote Alts to Rank:"] = true
-    GRM_L["Please Choose a Destination Rank for Alts."] = true
-    GRM_L["Apply to Mains at:"] = true
-    GRM_L["Only Selected Ranks"] = true
-    GRM_L["Ignore if Offline for:"] = true
-    GRM_L["{custom1} to Change."] = true    -- "Click to change"
-    GRM_L["Sync Alts to Main:"] = true
-    GRM_L["Main's Rank: {name}"] = true    -- Example: "Main's Rank: Guild Leader"
-    GRM_L["Alt's Rank: {name}"] = true
-    GRM_L["Destination Rank: {name}"] = true
-    GRM_L["Up 1 Rank"] = true
-    GRM_L["Up {num} Ranks"] = true
-    GRM_L["Down 1 Rank"] = true
-    GRM_L["Down {num} Ranks"] = true
-    GRM_L["Ignore Alt Promotion if Offline for {num} {name}"] = true
-    GRM_L["No Restrictions"] = true
-    GRM_L["Special Rule"] = true
-    GRM_L["{num} Players are Ready for {name}."] = true
-    GRM_L["1 Player is Ready for {name}."] = true
-    GRM_L["Promotion"] = true
-    GRM_L["Demotion"] = true
-    GRM_L["Disable Demote Option. Only Promote Players"] = true
-    GRM_L["Unable to Move Alts to this Rank"] = true;
+    GRM_L["Alt Group Rule {num}"] = "Regra de grupo Alt {num}"
+    GRM_L["Promote/Demote Alts to Same Rank as Main"] = "Promover/rebaixar Alts para o mesmo cargo do Main"
+    GRM_L["Promote/Demote Alts to Rank:"] = "Promover/rebaixar Alts para cargo:"
+    GRM_L["Promote Alts to Same Rank as Main"] = "Promover Alts para o mesmo cargo do Main"
+    GRM_L["Promote Alts to Rank:"] = "Promover Alts para cargo:"
+    GRM_L["Please Choose a Destination Rank for Alts."] = "Escolha um cargo de destino para os Alts."
+    GRM_L["Apply to Mains at:"] = "Aplicar a Mains em:"
+    GRM_L["Only Selected Ranks"] = "Só cargos selecionados"
+    GRM_L["Ignore if Offline for:"] = "Ignorar se offline por:"
+    GRM_L["{custom1} to Change."] = "{custom1} para alterar."    -- "Click to change"
+    GRM_L["Sync Alts to Main:"] = "Sinc. Alts ao Main:"
+    GRM_L["Main's Rank: {name}"] = "Posto do Main: {name}"    -- Example: "Main's Rank: Guild Leader"
+    GRM_L["Alt's Rank: {name}"] = "Posto do Alt: {name}"
+    GRM_L["Destination Rank: {name}"] = "Posto de Destino: {name}"
+    GRM_L["Up 1 Rank"] = "Subir 1 Posto"
+    GRM_L["Up {num} Ranks"] = "Subir {num} Postos"
+    GRM_L["Down 1 Rank"] = "Descer 1 Posto"
+    GRM_L["Down {num} Ranks"] = "Descer {num} Postos"
+    GRM_L["Ignore Alt Promotion if Offline for {num} {name}"] = "Ignorar Promoção de Alt se Offline por {num} {name}"
+    GRM_L["No Restrictions"] = "Sem Restrições"
+    GRM_L["Special Rule"] = "Regra Especial"
+    GRM_L["{num} Players are Ready for {name}."] = "{num} Jogadores prontos para {name}."
+    GRM_L["1 Player is Ready for {name}."] = "1 Jogador pronto para {name}."
+    GRM_L["Promotion"] = "Promoção"
+    GRM_L["Demotion"] = "Rebaixamento"
+    GRM_L["Disable Demote Option. Only Promote Players"] = "Desativar opção de Rebaixar. Apenas Promover jogadores"
+    GRM_L["Unable to Move Alts to this Rank"] = "Não é possível mover Alts para este Posto";
 
     -- R1.9909
-    GRM_L["When you are ready to Move the player, press the Hot-Key {name} 1 time to complete all actions"] = true
-    GRM_L["When you are ready to move the players, press the Hot-Key {name} {num} times to complete all actions"] = true
+    GRM_L["When you are ready to Move the player, press the Hot-Key {name} 1 time to complete all actions"] = "Quando estiver pronto para mover o jogador, pressione o atalho {name} 1 vez para concluir todas as ações"
+    GRM_L["When you are ready to move the players, press the Hot-Key {name} {num} times to complete all actions"] = "Quando estiver pronto para mover os jogadores, pressione o atalho {name} {num} vezes para concluir todas as ações"
 
     -- R1.99094
-    GRM_L["For GRM to log guild member deaths, you will need to join the \"{name}\" channel. Do you wish to join?"] = true
-    GRM_L["You will not be asked this again."] = true
-    GRM_L["Please note, GRM will now track the deaths behind the scenes. If you wish to see the full server message, you will need to manually enable in the General Chat Settings."] = true
-    GRM_L["Join \"{name}\" Channel to Track Deaths"] = true
-    GRM_L["HardcoreDeaths"] = true    -- Default Placeholder
-    GRM_L["Configuring channel... one moment."] = true
+    GRM_L["For GRM to log guild member deaths, you will need to join the \"{name}\" channel. Do you wish to join?"] = "Para o GRM registrar mortes de membros da guilda, você precisa entrar no canal \"{name}\". Deseja entrar?"
+    GRM_L["You will not be asked this again."] = "Você não será perguntado novamente."
+    GRM_L["Please note, GRM will now track the deaths behind the scenes. If you wish to see the full server message, you will need to manually enable in the General Chat Settings."] = "Atenção: o GRM agora rastreará as mortes em segundo plano. Se desejar ver a mensagem completa do servidor, ative-a manualmente nas Configurações de Bate-papo Geral."
+    GRM_L["Join \"{name}\" Channel to Track Deaths"] = "Entrar no canal \"{name}\" para rastrear mortes"
+    GRM_L["HardcoreDeaths"] = "MortesHardcore"    -- Default Placeholder
+    GRM_L["Configuring channel... one moment."] = "Configurando canal... um momento."
 
     -- R1.9911
-    GRM_L["Data collected. Ban list updated."] = true
-    GRM_L["Birthday set for {name} and {num} alt: {custom1}"] = true
-    GRM_L["Birthday set for {name} and {num} alts: {custom1}"] = true    -- Plural version
-    GRM_L["{name} has set {name2}'s Birthday, and {num} alt: {custom1}"] = true
-    GRM_L["{name} has set {name2}'s Birthday, and {num} alts: {custom1}"] = true
-    GRM_L["{name}'s Birthday has been removed."] = true
-    GRM_L["{name}'s alt grouping has had their Birthday removed"] = true
-    GRM_L["{name} added {name2} to {custom1}'s list of Alts."] = true
-    GRM_L["{name} added to {name2}'s list of Alts."] = true
-    GRM_L["{name} has been removed from {name2}'s list of Alts."] = true
-    GRM_L["{name} has updated {name2}'s custom public note"] = true
-    GRM_L["UnBans"] = true
-    GRM_L["Ban Edits"] = true
+    GRM_L["Data collected. Ban list updated."] = "Dados coletados. Lista de banidos atualizada."
+    GRM_L["Birthday set for {name} and {num} alt: {custom1}"] = "Aniversário definido para {name} e {num} alt: {custom1}"
+    GRM_L["Birthday set for {name} and {num} alts: {custom1}"] = "Aniversário definido para {name} e {num} alts: {custom1}"    -- Plural version
+    GRM_L["{name} has set {name2}'s Birthday, and {num} alt: {custom1}"] = "{name} definiu o Aniversário de {name2} e {num} alt: {custom1}"
+    GRM_L["{name} has set {name2}'s Birthday, and {num} alts: {custom1}"] = "{name} definiu o Aniversário de {name2} e {num} alts: {custom1}"
+    GRM_L["{name}'s Birthday has been removed."] = "O Aniversário de {name} foi removido."
+    GRM_L["{name}'s alt grouping has had their Birthday removed"] = "O Aniversário do grupo de alts de {name} foi removido"
+    GRM_L["{name} added {name2} to {custom1}'s list of Alts."] = "{name} adicionou {name2} à lista de Alts de {custom1}."
+    GRM_L["{name} added to {name2}'s list of Alts."] = "{name} adicionado à lista de Alts de {name2}."
+    GRM_L["{name} has been removed from {name2}'s list of Alts."] = "{name} foi removido da lista de Alts de {name2}."
+    GRM_L["{name} has updated {name2}'s custom public note"] = "{name} atualizou a nota pública personalizada de {name2}"
+    GRM_L["UnBans"] = "Desbans"
+    GRM_L["Ban Edits"] = "Ed. Ban"
     GRM_L["Join Dates"] = "Datas de Entrada"
     GRM_L["Promo Dates"] = "Datas de Promoção"
     GRM_L["Alts/Mains"] = "Alts/Tags de Main"
     GRM_L["Custom Notes"] = "Notas Customizadas"
     GRM_L["Birthdays"] = "Aniversários"
-    GRM_L["Normalized Realm Names is Acceptable"] = true
-    GRM_L["Example: \'Aerie Peak\' or \'AeriePeak\'"] = true
-    GRM_L["Banned Player in Group: {name} - Identify Verified and Ban List Updated"] = true
-    GRM_L["{name}'s Profile Succcessfully Updated!"] = true
-    GRM_L["All {name} Region Realms"] = true
-    GRM_L["Important Notice!!!"] = true
-    GRM_L["Due to the implementation of x-realm guilds, when banning players from servers other than your own, important identification data cannot be obtained. To bypass this limitation, add the ban when still grouped with the player, or while you are targeting them."] = true
-    GRM_L["This only applies to players who have never been a member of your guild and are not on your personal realm ({name})."] = true
-    GRM_L["Remind Me Next Time"] = true
-    GRM_L["Acknowledge"] = true
-    GRM_L["Unfortunately, {name} was not able to be identified. You must be grouped or targeting the player to obtain server identification details."] = true
-    GRM_L["Enable All"] = true
-    GRM_L["Disable All"] = true
+    GRM_L["Normalized Realm Names is Acceptable"] = "Nomes de reinos normalizados são aceitáveis"
+    GRM_L["Example: \'Aerie Peak\' or \'AeriePeak\'"] = "Exemplo: 'Aerie Peak' ou 'AeriePeak'"
+    GRM_L["Banned Player in Group: {name} - Identify Verified and Ban List Updated"] = "Jogador Banido no Grupo: {name} - Identidade verificada e lista de banidos atualizada"
+    GRM_L["{name}'s Profile Succcessfully Updated!"] = "Perfil de {name} atualizado com sucesso!"
+    GRM_L["All {name} Region Realms"] = "Todos os reinos de {name}"
+    GRM_L["Important Notice!!!"] = "Aviso Importante!!!"
+    GRM_L["Due to the implementation of x-realm guilds, when banning players from servers other than your own, important identification data cannot be obtained. To bypass this limitation, add the ban when still grouped with the player, or while you are targeting them."] = "Devido à implementação de guildas entre reinos, ao banir jogadores de outros servidores, dados de identificação importantes não podem ser obtidos. Para contornar isso, adicione o banimento enquanto estiver em grupo com o jogador ou com ele como alvo."
+    GRM_L["This only applies to players who have never been a member of your guild and are not on your personal realm ({name})."] = "Isso se aplica apenas a jogadores que nunca foram membros da sua guilda e não estão no seu reino ({name})."
+    GRM_L["Remind Me Next Time"] = "Lembrar na próxima vez"
+    GRM_L["Acknowledge"] = "Entendi"
+    GRM_L["Unfortunately, {name} was not able to be identified. You must be grouped or targeting the player to obtain server identification details."] = "Infelizmente, não foi possível identificar {name}. Você deve estar em grupo ou com o jogador como alvo para obter os detalhes de identificação do servidor."
+    GRM_L["Enable All"] = "Ativar tudo"
+    GRM_L["Disable All"] = "Desat. tudo"
 
     --R1.9914
     -- PROFESSION TRACKING DETAILS
-    GRM_L["BS"] = true    -- Blacksmithing
-    GRM_L["LW"] = true    -- Leatherworking
-    GRM_L["Alc"] = true    -- Alchemy
-    GRM_L["Herb"] = true    -- Herbalism
-    GRM_L["Mine"] = true    -- Mining
-    GRM_L["TL"] = true    -- Tailoring
-    GRM_L["Eng"] = true    -- Engineering
-    GRM_L["Ench"] = true    -- Enchanting
-    GRM_L["Skin"] = true    -- Skinning
-    GRM_L["JC"] = true    -- Jewelcrafting
-    GRM_L["Insc"] = true    -- Inscription
-    GRM_L["Classic"] = true
-    GRM_L["Classic Era, HC, and SOD"] = true    -- Classic Era, Hardcore, and Season of Discovery is the acronymns
-    GRM_L["Classic Professions"] = true
-    GRM_L["Auto Set and Update Profession Details to Player Notes"] = true
-    GRM_L["Display Settings"] = true
-    GRM_L["Format (If same rank):"] = true
-    GRM_L["Details will only be added to the note if space is available."] = true
-    GRM_L["Profession Update Report"] = true
-    GRM_L["Update will only occur once per session to avoid note change spam."] = true
-    GRM_L["No Professions Have Changed"] = true
-    GRM_L["Total Notes Updated with Profession Details: {num}"] = true
-    GRM_L["Total Notes not able to update: {num}"] = true
-    GRM_L["Click to View All Names"] = true
-    GRM_L["Report Details to Chat if Professions Updated"] = true
-    GRM_L["Note too long: Free up {num} characters"] = true
-    GRM_L["Click to Continue - {num} Members Remaining"] = true
-    GRM_L["Choose Destination:"] = true
-    GRM_L["Click to Set\nProfession Details"] = true    --\n is a line break -- It just looks better this way. Remove translation if you can write itm ore concise
-    GRM_L["This will add or update available profession details to every member's {name}."] = true    -- ...every member's public note [officer, [custom ]
-    GRM_L["Auto-update will occur once per session, shortly after logging in. You will not need to click this button again."] = true
-    GRM_L["Auto-update is disabled. This will only update your notes a single time"] = true
-    GRM_L["Cancel Auto-Update"] = true
-    GRM_L["Only Available for Officers"] = true
-    GRM_L["One moment. Processing profession data..."] = true
-    GRM_L["Update profession ranks (Classic Era Only)"] = true
-    GRM_L["Prof"] = true    -- /grm prof SLASH COMMAND -- Make your own slash comm.0and
-    GRM_L["Realm Name"] = true
-    GRM_L["{name} is no longer in the guild"] = true
-    GRM_L["{custom1} Entry to Open Player Window"] = true
+    GRM_L["BS"] = "FR"    -- Blacksmithing
+    GRM_L["LW"] = "CR"    -- Leatherworking
+    GRM_L["Alc"] = "Alq"    -- Alchemy
+    GRM_L["Herb"] = "Herb"    -- Herbalism
+    GRM_L["Mine"] = "Miner"    -- Mining
+    GRM_L["TL"] = "AL"    -- Tailoring
+    GRM_L["Eng"] = "Eng"    -- Engineering
+    GRM_L["Ench"] = "Encan"    -- Enchanting
+    GRM_L["Skin"] = "Esfol"    -- Skinning
+    GRM_L["JC"] = "JC"    -- Jewelcrafting
+    GRM_L["Insc"] = "Inscr"    -- Inscription
+    GRM_L["Classic"] = "Classic"
+    GRM_L["Classic Era, HC, and SOD"] = "Classic Era, HC e SOD"    -- Classic Era, Hardcore, and Season of Discovery is the acronymns
+    GRM_L["Classic Professions"] = "Profissões Classic"
+    GRM_L["Auto Set and Update Profession Details to Player Notes"] = "Definir e atualizar automaticamente detalhes de profissão nas notas"
+    GRM_L["Display Settings"] = "Config. de exibição"
+    GRM_L["Format (If same rank):"] = "Formato (mesmo posto):"
+    GRM_L["Details will only be added to the note if space is available."] = "Os detalhes só serão adicionados à nota se houver espaço disponível."
+    GRM_L["Profession Update Report"] = "Relatório de profissões"
+    GRM_L["Update will only occur once per session to avoid note change spam."] = "A atualização ocorrerá apenas uma vez por sessão para evitar spam de notas."
+    GRM_L["No Professions Have Changed"] = "Nenhuma profissão foi alterada"
+    GRM_L["Total Notes Updated with Profession Details: {num}"] = "Total de notas atualizadas com profissões: {num}"
+    GRM_L["Total Notes not able to update: {num}"] = "Total de notas não atualizadas: {num}"
+    GRM_L["Click to View All Names"] = "Clique p/ ver todos os nomes"
+    GRM_L["Report Details to Chat if Professions Updated"] = "Relatar detalhes no chat se profissões forem atualizadas"
+    GRM_L["Note too long: Free up {num} characters"] = "Nota muito longa: libere {num} caracteres"
+    GRM_L["Click to Continue - {num} Members Remaining"] = "Clique para continuar - {num} membros restantes"
+    GRM_L["Choose Destination:"] = "Escolher destino:"
+    GRM_L["Click to Set\nProfession Details"] = "Clique p/ definir\nprofissões"    --\n is a line break -- It just looks better this way. Remove translation if you can write itm ore concise
+    GRM_L["This will add or update available profession details to every member's {name}."] = "Isso adicionará ou atualizará os detalhes de profissão disponíveis em {name} de cada membro."    -- ...every member's public note [officer, [custom ]
+    GRM_L["Auto-update will occur once per session, shortly after logging in. You will not need to click this button again."] = "A atualização automática ocorrerá uma vez por sessão, logo após o login. Você não precisará clicar neste botão novamente."
+    GRM_L["Auto-update is disabled. This will only update your notes a single time"] = "A atualização automática está desativada. Isso atualizará suas notas apenas uma vez"
+    GRM_L["Cancel Auto-Update"] = "Cancelar Atualiz. Auto."
+    GRM_L["Only Available for Officers"] = "Disponível apenas para oficiais"
+    GRM_L["One moment. Processing profession data..."] = "Um momento. Processando dados de profissão..."
+    GRM_L["Update profession ranks (Classic Era Only)"] = "Atualizar níveis de profissão (Apenas Classic Era)"
+    GRM_L["Prof"] = "prof"    -- /grm prof SLASH COMMAND -- Make your own slash comm.0and
+    GRM_L["Realm Name"] = "Nome do Reino"
+    GRM_L["{name} is no longer in the guild"] = "{name} não está mais na guilda"
+    GRM_L["{custom1} Entry to Open Player Window"] = "{custom1} no registro para abrir a janela do jogador"
 
     -- R1.99142
-    GRM_L["On higher ranked alt"] = true
-    GRM_L["{num} player can be kicked by higher ranked alt {name}"] = true
-    GRM_L["{num} players can be kicked by higher ranked alt {name}"] = true
-    GRM_L["{num} player can be promoted by higher ranked alt {name}"] = true
-    GRM_L["{num} players can be promoted by higher ranked alt {name}"] = true
-    GRM_L["{num} player can be demoted by higher ranked alt {name}"] = true
-    GRM_L["{num} players can be demoted by higher ranked alt {name}"] = true
-    GRM_L["{num} player is ready to shift ranks by higher ranked alt {name}"] = true
-    GRM_L["{num} players are ready to shift ranks by higher ranked alt {name}"] = true
+    GRM_L["On higher ranked alt"] = "Em alt de cargo maior"
+    GRM_L["{num} player can be kicked by higher ranked alt {name}"] = "{num} jogador pode ser expulso pelo alt de cargo maior {name}"
+    GRM_L["{num} players can be kicked by higher ranked alt {name}"] = "{num} jogadores podem ser expulsos pelo alt de cargo maior {name}"
+    GRM_L["{num} player can be promoted by higher ranked alt {name}"] = "{num} jogador pode ser promovido pelo alt de cargo maior {name}"
+    GRM_L["{num} players can be promoted by higher ranked alt {name}"] = "{num} jogadores podem ser promovidos pelo alt de cargo maior {name}"
+    GRM_L["{num} player can be demoted by higher ranked alt {name}"] = "{num} jogador pode ser rebaixado pelo alt de cargo maior {name}"
+    GRM_L["{num} players can be demoted by higher ranked alt {name}"] = "{num} jogadores podem ser rebaixados pelo alt de cargo maior {name}"
+    GRM_L["{num} player is ready to shift ranks by higher ranked alt {name}"] = "{num} jogador está pronto para mudar de cargo pelo alt de cargo maior {name}"
+    GRM_L["{num} players are ready to shift ranks by higher ranked alt {name}"] = "{num} jogadores estão prontos para mudar de cargo pelo alt de cargo maior {name}"
 
     -- R1.99152
     GRM_L["Unable to kick these alts:"] = true
 
     -- R1.99161
-    GRM_L["One Time Notice"] = true;
-    GRM_L["Blizzard re-introduced the Classic roster, which you currently have enabled. GRM features will be limited. The communities roster will give you access to all of GRM's features."] = true;
-    GRM_L["Would you like to enable the communities roster?"] = true
-    GRM_L["Communities Roster is now Enabled."] = true
+    GRM_L["One Time Notice"] = "Aviso Único";
+    GRM_L["Blizzard re-introduced the Classic roster, which you currently have enabled. GRM features will be limited. The communities roster will give you access to all of GRM's features."] = "A Blizzard reintroduziu a lista de membros Clássica, que está ativada no momento. Os recursos do GRM serão limitados. A lista de comunidades dará acesso a todos os recursos do GRM.";
+    GRM_L["Would you like to enable the communities roster?"] = "Gostaria de ativar a lista de comunidades?"
+    GRM_L["Communities Roster is now Enabled."] = "A lista de comunidades agora está ativada."
 
     -- R1.99165
-    GRM_L["Player is Already in this Alt Group"] = true
+    GRM_L["Player is Already in this Alt Group"] = "O jogador já está neste grupo de alts"
 
     -- R1.99170
-    GRM_L["Unable to invite. You are grouped without privileges."] = true
+    GRM_L["Unable to invite. You are grouped without privileges."] = "Não foi possível convidar. Você está em um grupo sem privilégios."
 
     -- R1.992
-    GRM_L["This will remove the profession details from all player notes: public, officer, and custom."] = true
-    GRM_L["Do you wish to continue?"] = true
-    GRM_L["Click to Remove All Profession Notes"] = true
-    GRM_L["{num} notes have had profession details removed."] = true
+    GRM_L["This will remove the profession details from all player notes: public, officer, and custom."] = "Isso removerá os detalhes de profissão de todas as notas dos jogadores: pública, de oficial e personalizada."
+    GRM_L["Do you wish to continue?"] = "Deseja continuar?"
+    GRM_L["Click to Remove All Profession Notes"] = "Clique para remover todas as notas de profissão"
+    GRM_L["{num} notes have had profession details removed."] = "{num} notas tiveram os detalhes de profissão removidos."
     -- Main/Alt Display Settings
-    GRM_L["Alt, Main, and Nickname settings"] = true
-    GRM_L["Names"] = true    -- Represents the Options "Names" tab
-    GRM_L["Main and Alt Formatting"] = true
-    GRM_L["Show both {name} and {name2} tags in Chat"] = true
+    GRM_L["Alt, Main, and Nickname settings"] = "Configurações de Alt, Main e Apelido"
+    GRM_L["Names"] = "Nomes"    -- Represents the Options "Names" tab
+    GRM_L["Main and Alt Formatting"] = "Formatação de Main e Alt"
+    GRM_L["Show both {name} and {name2} tags in Chat"] = "Mostrar as tags {name} e {name2} no chat"
     GRM_L["Show Main Name in Chat"] = "Mostrar Nome do Main no Chat"
     -- Nickname Settings
-    GRM_L["Nicknames"] = true
-    GRM_L["Show Nickname in Chat"] = true
-    GRM_L["Share Nickname Across All Grouped Alts"] = true
-    GRM_L["Append My Public Nickname to My Guild Messages"] = true
-    GRM_L["Show Nickname instead of Main name"] = true
-    GRM_L["Main name will still show if no nickname has been set"] = true
+    GRM_L["Nicknames"] = "Apelidos"
+    GRM_L["Show Nickname in Chat"] = "Mostrar apelido no chat"
+    GRM_L["Share Nickname Across All Grouped Alts"] = "Compartilhar apelido entre todos os alts agrupados"
+    GRM_L["Append My Public Nickname to My Guild Messages"] = "Anexar meu apelido público às minhas mensagens da guilda"
+    GRM_L["Show Nickname instead of Main name"] = "Mostrar apelido em vez do nome do Main"
+    GRM_L["Main name will still show if no nickname has been set"] = "O nome do Main ainda será exibido se nenhum apelido for definido"
     -- Custom Chat Window Settings
-    GRM_L["Would you like to recreate this chat window for messages unique to the GRM addon?"] = true
-    GRM_L["\"{name}\" Custom Chat Window for GRM appears to be missing."] = true
-    GRM_L["The following Custom Chat Windows for GRM appear to be missing:"] = true
-    GRM_L["Would you like to recreate these chat windows for messages unique to the GRM addon?"] = true
-    GRM_L["Add Channel"] = true
-    GRM_L["Add Channels"] = true
-    GRM_L["Set to {name}"] = true    -- Referencing the default chat channel "Set to General"
-    GRM_L["Keep Only {name}"] = true
-    GRM_L["GRM will now send all messages to the default \"{name}\" channel"] = true
-    GRM_L["The missing GRM channel has been recreated."] = true
-    GRM_L["The {num} missing GRM channels have been recreated"] = true
-    GRM_L["GRM will now only send messages to the following channels:"] = true
-    GRM_L["Ignore Missing"] = true
+    GRM_L["Would you like to recreate this chat window for messages unique to the GRM addon?"] = "Deseja recriar esta janela de chat para mensagens exclusivas do addon GRM?"
+    GRM_L["\"{name}\" Custom Chat Window for GRM appears to be missing."] = "A janela de chat personalizada \"{name}\" do GRM parece estar ausente."
+    GRM_L["The following Custom Chat Windows for GRM appear to be missing:"] = "As seguintes janelas de chat personalizadas do GRM parecem estar ausentes:"
+    GRM_L["Would you like to recreate these chat windows for messages unique to the GRM addon?"] = "Deseja recriar estas janelas de chat para mensagens exclusivas do addon GRM?"
+    GRM_L["Add Channel"] = "Add Canal"
+    GRM_L["Add Channels"] = "Add Canais"
+    GRM_L["Set to {name}"] = "Definir: {name}"    -- Referencing the default chat channel "Set to General"
+    GRM_L["Keep Only {name}"] = "Manter só {name}"
+    GRM_L["GRM will now send all messages to the default \"{name}\" channel"] = "O GRM agora enviará todas as mensagens para o canal padrão \"{name}\""
+    GRM_L["The missing GRM channel has been recreated."] = "O canal ausente do GRM foi recriado."
+    GRM_L["The {num} missing GRM channels have been recreated"] = "Os {num} canais ausentes do GRM foram recriados"
+    GRM_L["GRM will now only send messages to the following channels:"] = "O GRM agora enviará mensagens apenas para os seguintes canais:"
+    GRM_L["Ignore Missing"] = "Ignorar Ausentes"
     -- Macro Rule Settings
-    GRM_L["Search Public, Officer, and Custom Notes for Safe tag"] = true
-    GRM_L["Re-scanning roster for rule match."] = true
+    GRM_L["Search Public, Officer, and Custom Notes for Safe tag"] = "Buscar tag Seguro nas notas Pública, de Oficial e Personalizada"
+    GRM_L["Re-scanning roster for rule match."] = "Reescaneando membros para correspondência de regras."
     -- MISC
-    GRM_L["Pending Feature"] = true
+    GRM_L["Pending Feature"] = "Recurso Pendente"
 
     -- 1.9926
-    GRM_L["Add Message to Note After Demotion"] = true
-    GRM_L["GRM will append the message to existing note if room."] = true
-    GRM_L["However, if there is not enough room, the message will not be added."] = true
-    GRM_L["Enable to forcibly overwrite existing note when not enough room for both."] = true
-    GRM_L["Force Overwrite"] = true
-    GRM_L["{rank}"] = true
-    GRM_L["Add the bracket \'{rank}\' anywhere in message to insert former rank."] = true
-    GRM_L["Ex: - Rank: {rank}"] = true
-    GRM_L["Max Length: {num} letters, including rank name"] = true
+    GRM_L["Add Message to Note After Demotion"] = "Adicionar mensagem à nota após rebaixamento"
+    GRM_L["GRM will append the message to existing note if room."] = "O GRM adicionará a mensagem à nota existente se houver espaço."
+    GRM_L["However, if there is not enough room, the message will not be added."] = "Porém, se não houver espaço suficiente, a mensagem não será adicionada."
+    GRM_L["Enable to forcibly overwrite existing note when not enough room for both."] = "Ative para sobrescrever a nota existente quando não houver espaço para ambas."
+    GRM_L["Force Overwrite"] = "Sobrescrever Nota"
+    GRM_L["{rank}"] = "{cargo}"
+    GRM_L["Add the bracket \'{rank}\' anywhere in message to insert former rank."] = "Adicione '{cargo}' em qualquer lugar da mensagem para inserir o cargo anterior."
+    GRM_L["Ex: - Rank: {rank}"] = "Ex: - Cargo: {cargo}"
+    GRM_L["Max Length: {num} letters, including rank name"] = "Tamanho máx: {num} letras, incluindo o nome do cargo"
 
     -- 1.9931
-    GRM_L["Warning!"] = true
-    GRM_L["Your guild Log has {num} entries. Warcraft addons are limited in how much data can be stored. GRM provides this warning as a cushion to help ensure this is never broken as it would result in a catastrophic overflow error that will potentially destroy the GRM save file."] = true
-    GRM_L["You are currently storing {num} log entries across {custom1} guilds, taking up approximately {custom2}% of the addon's storage capacity."] = true
-    GRM_L["You are currently storing {num} log entries in your guild, taking up approximately {custom1}% of the addon's storage capacity."] = true
-    GRM_L["To Cleanup the log, if you wish to keep the data, please go to the export window by typing `/grm export` and copying the log to an external document. Then, on the log page, click on the \'Open Log Tools\' button on the right side."] = true
-    GRM_L["You are at risk for GRM data loss. It is CRITICAL this is handled imediately. Click OK to acknowledge. You will not be warned again."] = true
-    GRM_L["You are nearing max GRM storage limit. It is CRITICAL this is handled soon. Click OK to acknowledge."] = true
-    GRM_L["Press OK to acknowledge and you will not be reminded again until you are at {num}% capacity."] = true
+    GRM_L["Warning!"] = "Aviso!"
+    GRM_L["Your guild Log has {num} entries. Warcraft addons are limited in how much data can be stored. GRM provides this warning as a cushion to help ensure this is never broken as it would result in a catastrophic overflow error that will potentially destroy the GRM save file."] = "O Log da sua guilda tem {num} registros. Addons do Warcraft têm limite de dados armazenáveis. O GRM exibe este aviso para evitar um erro catastrófico de estouro que pode destruir o arquivo salvo do GRM."
+    GRM_L["You are currently storing {num} log entries across {custom1} guilds, taking up approximately {custom2}% of the addon's storage capacity."] = "Você está armazenando {num} registros de log em {custom1} guildas, ocupando cerca de {custom2}% da capacidade do addon."
+    GRM_L["You are currently storing {num} log entries in your guild, taking up approximately {custom1}% of the addon's storage capacity."] = "Você está armazenando {num} registros de log na sua guilda, ocupando cerca de {custom1}% da capacidade do addon."
+    GRM_L["To Cleanup the log, if you wish to keep the data, please go to the export window by typing `/grm export` and copying the log to an external document. Then, on the log page, click on the \'Open Log Tools\' button on the right side."] = "Para limpar o log mantendo os dados, digite `/grm export` e copie o log para um documento externo. Depois, na página de log, clique em 'Abrir Ferramentas de Log' à direita."
+    GRM_L["You are at risk for GRM data loss. It is CRITICAL this is handled imediately. Click OK to acknowledge. You will not be warned again."] = "Você corre risco de perder dados do GRM. É CRÍTICO resolver isso imediatamente. Clique em OK para confirmar. Você não será avisado novamente."
+    GRM_L["You are nearing max GRM storage limit. It is CRITICAL this is handled soon. Click OK to acknowledge."] = "Você está perto do limite máximo de armazenamento do GRM. É CRÍTICO resolver isso logo. Clique em OK para confirmar."
+    GRM_L["Press OK to acknowledge and you will not be reminded again until you are at {num}% capacity."] = "Pressione OK para confirmar e você não será lembrado novamente até atingir {num}% da capacidade."
 
     -- 1.9933
-    GRM_L["Warning! You cannot combine promotions or demotion with kick macros using this tool. Selecting a player to Kick will remove {num} player(s) you currently have queued up for rank changes."] = true
-    GRM_L["Warning! You cannot combine promotions or demotion with kick macros using this tool. Selecting a player to {custom1} will remove {num} player(s) you currently have qued up to kick."] = true
+    GRM_L["Warning! You cannot combine promotions or demotion with kick macros using this tool. Selecting a player to Kick will remove {num} player(s) you currently have queued up for rank changes."] = "Aviso! Você não pode combinar promoções ou rebaixamentos com macros de expulsão nesta ferramenta. Selecionar um jogador para Expulsar removerá {num} jogador(es) da fila de alteração de cargo."
+    GRM_L["Warning! You cannot combine promotions or demotion with kick macros using this tool. Selecting a player to {custom1} will remove {num} player(s) you currently have qued up to kick."] = "Aviso! Você não pode combinar promoções ou rebaixamentos com macros de expulsão nesta ferramenta. Selecionar um jogador para {custom1} removerá {num} jogador(es) da fila de expulsão."
 
     -- 1.99342
-    GRM_L["Sync is temporarily disabled until the first scan of the guild roster has completed. It has been {num} seconds since logging in."] = true
-    GRM_L["Given the unusually long time of {num} seconds and sync is still not availble, GRM may not be loading properly. If you are experiencing any Lua errors, please report then to the official GRM Discord channel."] = true
+    GRM_L["Sync is temporarily disabled until the first scan of the guild roster has completed. It has been {num} seconds since logging in."] = "A Sinc está temporariamente desativada até a primeira varredura da lista da guilda. Já se passaram {num} segundos desde o login."
+    GRM_L["Given the unusually long time of {num} seconds and sync is still not availble, GRM may not be loading properly. If you are experiencing any Lua errors, please report then to the official GRM Discord channel."] = "Dado o tempo incomum de {num} segundos com a Sinc ainda indisponível, o GRM pode não estar carregando direito. Se houver erros Lua, reporte no Discord oficial do GRM."
 
     -- 1.99344
-    GRM_L["Not in Guild"] = true
+    GRM_L["Not in Guild"] = "Sem Guilda"
 
     -- 1.99345
-    GRM_L["Copy this link to use a web app to Export the contents of your log to a Text, CRV, or JSON file"] = true
-    GRM_L["Use Web App"] = true
-    GRM_L["Total Alts"] = true
-    GRM_L["No Main Set"] = true
-    GRM_L["Alts in Group"] = true
-    GRM_L["Total Alt Groups Over Limit of {num}: {custom1}"] = true
-    GRM_L["Limit must be at least 1 or greater."] = true
-    GRM_L["The web app can extract your GRM logs to Text, CSV, or JSON"] = true
-    GRM_L["Alt Group Limit Audit"] = true
-    GRM_L["None Found"] = true
-    GRM_L["altlimit"] = true    -- Slash command for alt group limit audit (original Eng always works, so feel free to change)
+    GRM_L["Copy this link to use a web app to Export the contents of your log to a Text, CRV, or JSON file"] = "Copie este link para usar um app web e exportar seu log para Texto, CSV ou JSON"
+    GRM_L["Use Web App"] = "Usar App Web"
+    GRM_L["Total Alts"] = "Total de Alts"
+    GRM_L["No Main Set"] = "Sem Main"
+    GRM_L["Alts in Group"] = "Alts no Grupo"
+    GRM_L["Total Alt Groups Over Limit of {num}: {custom1}"] = "Total de grupos de Alts acima do limite de {num}: {custom1}"
+    GRM_L["Limit must be at least 1 or greater."] = "O limite deve ser 1 ou maior."
+    GRM_L["The web app can extract your GRM logs to Text, CSV, or JSON"] = "O aplicativo web pode extrair seus logs do GRM para Texto, CSV ou JSON"
+    GRM_L["Alt Group Limit Audit"] = "Auditoria Limite de Alts"
+    GRM_L["None Found"] = "Nenhum"
+    GRM_L["altlimit"] = "limitealt"    -- Slash command for alt group limit audit (original Eng always works, so feel free to change)
 
     -- 1.99346
-    GRM_L["View Official GRM Website"] = true
-    GRM_L["Want to learn more about GRM, check out the FAQ, changelog, and receive general tips and tricks? Check out the website!"] = true
-    GRM_L["Check out the new GRM website"] = true
+    GRM_L["View Official GRM Website"] = "Ver Site Oficial do GRM"
+    GRM_L["Want to learn more about GRM, check out the FAQ, changelog, and receive general tips and tricks? Check out the website!"] = "Quer saber mais sobre o GRM, ver o FAQ, notas de atualização e receber dicas? Acesse o site!"
+    GRM_L["Check out the new GRM website"] = "Confira o novo site do GRM"
 
     -- 1.99347
-    GRM_L["Expansion Change Detected - Updating player server IDs..."] = true
-    GRM_L["Database updated with new server IDs!"] = true
+    GRM_L["Expansion Change Detected - Updating player server IDs..."] = "Mudança de expansão detectada - Atualizando IDs de servidor dos jogadores..."
+    GRM_L["Database updated with new server IDs!"] = "Banco de dados atualizado com os novos IDs de servidor!"
 
     -- 1.99372
-    GRM_L["No"] = true
-    GRM_L["Loading..."] = true
+    GRM_L["No"] = "Não"
+    GRM_L["Loading..."] = "Carregando..."
 
     -- 1.99373
-    GRM_L["Standard"] = true
-    GRM_L["Move Anywhere"] = true
+    GRM_L["Standard"] = "Padrão"
+    GRM_L["Move Anywhere"] = "Mover Livremente"
 
     -- 1.99374
-    GRM_L["Addons are no longer restricted. Continuing GRM initialization now."] = true
-    GRM_L["Please specify a number limit after the altlimit command."] = true
-    GRM_L["Nickname is too long. Max {num} letters."] = true
-    GRM_L["Invalid Character: \"|\" is not allowed."] = true
-    GRM_L["Nicknames cannot contain special symbols like \'{name}\'"] = true
-    GRM_L["Nickname contains invalid hidden characters."] = true
+    GRM_L["Addons are no longer restricted. Continuing GRM initialization now."] = "Addons não estão mais restritos. Continuando a inicialização do GRM."
+    GRM_L["Please specify a number limit after the altlimit command."] = "Especifique um limite numérico após o comando altlimit."
+    GRM_L["Nickname is too long. Max {num} letters."] = "Apelido muito longo. Máx. de {num} letras."
+    GRM_L["Invalid Character: \"|\" is not allowed."] = "Caractere inválido: \"|\" não é permitido."
+    GRM_L["Nicknames cannot contain special symbols like \'{name}\'"] = "Apelidos não podem conter símbolos especiais como '{name}'"
+    GRM_L["Nickname contains invalid hidden characters."] = "O apelido contém caracteres ocultos inválidos."
 
     -- 1.99383
-    GRM_L["Apply to Max Level Only"] = true
-    GRM_L["Copy this text anywhere into the Guild Info window (preferably the end)."] = true
-    GRM_L["Addon currently restricted by the server from reading Guild Info. Please adjust the settings when addon is not restricted to update global controls."] = true
-    GRM_L["Addon currently restricted by the server from reading Guild Info. Please wait to export the global control text when addon is not restricted."] = true
-    GRM_L["Get Join Date"] = true
-    GRM_L["Copy the Join date to add to your note (Ctrl-C)"] = true
-    GRM_L["{name}'s Join Date is not yet Established."] = true
-    GRM_L["{name}'s Join Date is NOT VERIFIED. Please verify join date before adding."] = true
-    GRM_L["FEATURE DISABLED - Addons restricted from editing Public or Officer notes with Midnight 12.0.1 Launch"] = true
-    GRM_L["Public Note not set"] = true
-    GRM_L["Officer Note not Set"] = true
-    GRM_L["API restricted by Blizzard - Public note editing not possible."] = true
-    GRM_L["API restricted by Blizzard - Officer note editing not possible."] = true
-    GRM_L["(Unavailable in Retail)"] = true
-    GRM_L["The Global Control string in your guild info needs to be updated. GRM no longer has the ability to do it. Please type /grm and go to the Options and Officer tab to re-obtain a new control text string to manually copy over."] = true
+    GRM_L["Apply to Max Level Only"] = "Só no Nível Máximo"
+    GRM_L["Copy this text anywhere into the Guild Info window (preferably the end)."] = "Copie este texto em qualquer lugar na janela de Info. da Guilda (de preferência no final)."
+    GRM_L["Addon currently restricted by the server from reading Guild Info. Please adjust the settings when addon is not restricted to update global controls."] = "Addon atualmente restrito pelo servidor de ler as Info. da Guilda. Ajuste as configurações quando não estiver restrito para atualizar os controles globais."
+    GRM_L["Addon currently restricted by the server from reading Guild Info. Please wait to export the global control text when addon is not restricted."] = "Addon atualmente restrito pelo servidor de ler as Info. da Guilda. Aguarde para exportar o texto de controle global quando não estiver restrito."
+    GRM_L["Get Join Date"] = "Data de Entrada"
+    GRM_L["Copy the Join date to add to your note (Ctrl-C)"] = "Copie a data de entrada para adicionar à sua nota (Ctrl-C)"
+    GRM_L["{name}'s Join Date is not yet Established."] = "A data de entrada de {name} ainda não foi definida."
+    GRM_L["{name}'s Join Date is NOT VERIFIED. Please verify join date before adding."] = "A data de entrada de {name} NÃO ESTÁ VERIFICADA. Verifique antes de adicionar."
+    GRM_L["FEATURE DISABLED - Addons restricted from editing Public or Officer notes with Midnight 12.0.1 Launch"] = "RECURSO DESATIVADO - Addons restritos de editar notas Públicas ou de Oficial com o lançamento de Midnight 12.0.1"
+    GRM_L["Public Note not set"] = "Nota pública vazia"
+    GRM_L["Officer Note not Set"] = "Nota do oficial vazia"
+    GRM_L["API restricted by Blizzard - Public note editing not possible."] = "API restrita pela Blizzard - Não é possível editar a nota pública."
+    GRM_L["API restricted by Blizzard - Officer note editing not possible."] = "API restrita pela Blizzard - Não é possível editar a nota do oficial."
+    GRM_L["(Unavailable in Retail)"] = "(Indisponível no Retail)"
+    GRM_L["The Global Control string in your guild info needs to be updated. GRM no longer has the ability to do it. Please type /grm and go to the Options and Officer tab to re-obtain a new control text string to manually copy over."] = "O texto de Controle Global nas informações da guilda precisa ser atualizado. O GRM não pode mais fazer isso. Digite /grm e vá na aba Opções e Oficial para obter o novo texto e copiá-lo manualmente."
 
     -- 1.99384
-    GRM_L["NOTICE - Note Editing Restrictions Active - Unable to Edit"] = true
-    GRM_L["Public Note Locations:"] = true
-    GRM_L["Officer Note Locations:"] = true
-    GRM_L["Due to addon limitations, the {num} public or officer notes cannot be edited automatically. You must edit manually."] = true
-    GRM_L["Disregard notes located in Public or Officer notes"] = true
+    GRM_L["NOTICE - Note Editing Restrictions Active - Unable to Edit"] = "AVISO - Restrições de edição de notas ativas - Não é possível editar"
+    GRM_L["Public Note Locations:"] = "Locais da Nota Pública:"
+    GRM_L["Officer Note Locations:"] = "Locais da Nota do Oficial:"
+    GRM_L["Due to addon limitations, the {num} public or officer notes cannot be edited automatically. You must edit manually."] = "Devido a limitações do addon, as {num} notas públicas ou de oficial não podem ser editadas automaticamente. Você deve editar manualmente."
+    GRM_L["Disregard notes located in Public or Officer notes"] = "Ignorar notas localizadas nas notas Públicas ou de Oficial"
 
     -- R1.99386
-    GRM_L["Unable to Retrieve. Addons currently restricted."] = true
-    GRM_L["The Log is already empty."] = true
-    GRM_L["Only the visible non-filtered log entries will be cleared. Do you really wish to delete the {num} log entries?"] = true
-    GRM_L["Only the currently filtered {num} log entries will be removed."] = true
+    GRM_L["Unable to Retrieve. Addons currently restricted."] = "Não foi possível obter. Addons restritos no momento."
+    GRM_L["The Log is already empty."] = "O registro já está vazio."
+    GRM_L["Only the visible non-filtered log entries will be cleared. Do you really wish to delete the {num} log entries?"] = "Apenas as entradas de registro visíveis e não filtradas serão limpas. Deseja mesmo excluir as {num} entradas de registro?"
+    GRM_L["Only the currently filtered {num} log entries will be removed."] = "Apenas as {num} entradas de registro filtradas no momento serão removidas."
 
     -- R1.99387
-    GRM_L["Custom note exceeds maximum character limit of {num} and cannot be saved."] = true
-    GRM_L["Appended custom note for {name} exceeds the maximum character limit of {num} and cannot be saved."] = true
+    GRM_L["Custom note exceeds maximum character limit of {num} and cannot be saved."] = "A nota personalizada excede o limite máximo de {num} caracteres e não pode ser salva."
+    GRM_L["Appended custom note for {name} exceeds the maximum character limit of {num} and cannot be saved."] = "A nota personalizada anexada para {name} excede o limite máximo de {num} caracteres e não pode ser salva."
 
     -- R1.99388
-    GRM_L["You must be in a guild to view the Guild Log!"] = true
-    GRM_L["You must be in a guild to view the Guild Macro Tool!"] = true
+    GRM_L["You must be in a guild to view the Guild Log!"] = "Você precisa estar em uma guilda para ver o Registro da Guilda!"
+    GRM_L["You must be in a guild to view the Guild Macro Tool!"] = "Você precisa estar em uma guilda para ver a Ferramenta de Macro da Guilda!"
 
     -- R1.99389
     GRM_L["Analyzing Guild Event Log..."] = true
-    GRM_L["Relevant Log Entries Added: {num}"] = true
+    GRM_L["Relevant Log Entries Added: {num}"] = "Entradas de Registro Relevantes Adicionadas: {num}"
 
     -- R1.9942
-    GRM_L["Profession feature has been globally set to FULLY DISABLED."] = true
-    GRM_L["Profession auto-updating has been globally DISABLED."] = true
-    GRM_L["Profession auto-updating globally changed to be added to the {name}"] = true
-    GRM_L["Your Guild Leadership has globally set the Profession feature to FULLY DISABLED."] = true
-    GRM_L["Your Guild Leadership has globally DISABLED Profession auto-updating."] = true
-    GRM_L["Your Guild Leadership has globally set Profession auto-updating to the {name}"] = true
-    GRM_L["Unlock Profession Feature for Use"] = true
-    GRM_L["Addons are restricted from writing to the player note or officer note."] = true
-    GRM_L["You do not have permission to edit the public note."] = true
-    GRM_L["You do not have permission to edit the officer note."] = true
-    GRM_L["This will remove the profession details from all player Custom Notes. Public and Officer Notes are restricted at your rank."] = true
-    GRM_L["This will remove the profession details from all player notes: public, and custom. Officer Notes are restricted at your rank."] = true
-    GRM_L["This will remove the profession details from all player notes: officer, and custom. Public Notes are restricted at your rank."] = true
+    GRM_L["Profession feature has been globally set to FULLY DISABLED."] = "O recurso de Profissão foi definido globalmente como TOTALMENTE DESATIVADO."
+    GRM_L["Profession auto-updating has been globally DISABLED."] = "A atualização automática de profissão foi DESATIVADA globalmente."
+    GRM_L["Profession auto-updating globally changed to be added to the {name}"] = "A atualização automática de profissão foi alterada globalmente para ser adicionada em {name}"
+    GRM_L["Your Guild Leadership has globally set the Profession feature to FULLY DISABLED."] = "A liderança da sua guilda definiu globalmente o recurso de Profissão como TOTALMENTE DESATIVADO."
+    GRM_L["Your Guild Leadership has globally DISABLED Profession auto-updating."] = "A liderança da sua guilda DESATIVOU globalmente a atualização automática de Profissão."
+    GRM_L["Your Guild Leadership has globally set Profession auto-updating to the {name}"] = "A liderança da sua guilda definiu globalmente a atualização automática de Profissão para {name}"
+    GRM_L["Unlock Profession Feature for Use"] = "Desbloquear Recurso de Profissão para Uso"
+    GRM_L["Addons are restricted from writing to the player note or officer note."] = "Addons estão restritos de escrever na nota do jogador ou na nota do oficial."
+    GRM_L["You do not have permission to edit the public note."] = "Você não tem permissão para editar a nota pública."
+    GRM_L["You do not have permission to edit the officer note."] = "Você não tem permissão para editar a nota do oficial."
+    GRM_L["This will remove the profession details from all player Custom Notes. Public and Officer Notes are restricted at your rank."] = "Isso removerá os detalhes de profissão de todas as Notas Personalizadas dos jogadores. Notas Públicas e de Oficial são restritas no seu cargo."
+    GRM_L["This will remove the profession details from all player notes: public, and custom. Officer Notes are restricted at your rank."] = "Isso removerá os detalhes de profissão de todas as notas dos jogadores: pública e personalizada. Notas de Oficial são restritas no seu cargo."
+    GRM_L["This will remove the profession details from all player notes: officer, and custom. Public Notes are restricted at your rank."] = "Isso removerá os detalhes de profissão de todas as notas dos jogadores: oficial e personalizada. Notas Públicas são restritas no seu cargo."
 
     -- Nickname Update
     -- 1.995
-    GRM_L["Player Nicknames must be no longer than {num} letters in length"] = true
-    GRM_L["Player Nicknames must be at least {num} characters in length"] = true
-    GRM_L["{name} has set a shared nickname ({custom1}) for {name2}'s alt group."] = true
-    GRM_L["{name} has removed the shared nickname for {name2}'s alt group."] = true
-    GRM_L["{name} has removed {name2}'s nickname."] = true
-    GRM_L["{name} has set {name2}'s nickname ({custom1})."] = true
-    GRM_L["A shared nickname ({name}) has been set to {name2}'s alt group."] = true
-    GRM_L["A nickname ({name}) has been set to {name2}"] = true
-    GRM_L["{name} has removed the shared nickname from {name2}'s alt group."] = true
-    GRM_L["Invalid Character: \"|\" is not allowed when making a nickname."] = true
+    GRM_L["Player Nicknames must be no longer than {num} letters in length"] = "Os apelidos dos jogadores não podem ter mais de {num} letras"
+    GRM_L["Player Nicknames must be at least {num} characters in length"] = "Os apelidos dos jogadores devem ter pelo menos {num} caracteres"
+    GRM_L["{name} has set a shared nickname ({custom1}) for {name2}'s alt group."] = "{name} definiu um apelido compartilhado ({custom1}) para o grupo de alts de {name2}."
+    GRM_L["{name} has removed the shared nickname for {name2}'s alt group."] = "{name} removeu o apelido compartilhado do grupo de alts de {name2}."
+    GRM_L["{name} has removed {name2}'s nickname."] = "{name} removeu o apelido de {name2}."
+    GRM_L["{name} has set {name2}'s nickname ({custom1})."] = "{name} definiu o apelido de {name2} ({custom1})."
+    GRM_L["A shared nickname ({name}) has been set to {name2}'s alt group."] = "Um apelido compartilhado ({name}) foi definido para o grupo de alts de {name2}."
+    GRM_L["A nickname ({name}) has been set to {name2}"] = "Um apelido ({name}) foi definido para {name2}"
+    GRM_L["{name} has removed the shared nickname from {name2}'s alt group."] = "{name} removeu o apelido compartilhado do grupo de alts de {name2}."
+    GRM_L["Invalid Character: \"|\" is not allowed when making a nickname."] = "Caractere inválido: \"|\" não é permitido ao criar um apelido."
 
     -- Patching update
-    GRM_L["The GRM update process has stalled due to a Lua error. Please report this bug to addon author on Discord!"] = true
+    GRM_L["The GRM update process has stalled due to a Lua error. Please report this bug to addon author on Discord!"] = "O processo de atualização do GRM parou devido a um erro de Lua. Por favor, reporte este bug ao autor do addon no Discord!"
 
     -- Secret Protection warnings
-    GRM_L["Failed to enable Communities Roster. Addons are currently restricted. Please enable in the settings manually or reload to try again."] = true
-    GRM_L["Failed to enable Classic chat class coloring. Addons are currently restricted. Please enable in the settings manually or reload to try again."] = true
+    GRM_L["Failed to enable Communities Roster. Addons are currently restricted. Please enable in the settings manually or reload to try again."] = "Falha ao ativar a Lista de Comunidades. Addons estão restritos no momento. Ative manualmente nas configurações ou recarregue para tentar novamente."
+    GRM_L["Failed to enable Classic chat class coloring. Addons are currently restricted. Please enable in the settings manually or reload to try again."] = "Falha ao ativar a cor de classe no bate-papo clássico. Addons estão restritos no momento. Ative manualmente nas configurações ou recarregue para tentar novamente."
 
     -- Misc
-    GRM_L["All GRM Settings have been set to default."] = true
-    GRM_L["Public and Officer notes are addon restricted in current Warcraft version. GRM will only consider Custom Note if empty."] = true
-    GRM_L["Due to the elimination of Realms, when banning players who have never been in your guild, some queries for important identification data cannot be currently obtained. This may be a technical hiccup. To bypass, add the ban when still grouped with a player or while you are targeting them."] = true
-    GRM_L["This only applies to players who have never been a member of your guild that you wish to ban."] = true
-    GRM_L["Realms are Not Applicable"] = true
-    GRM_L["(Restricted)"] = true
+    GRM_L["All GRM Settings have been set to default."] = "Todas as configs. do GRM foram redefinidas."
+    GRM_L["Public and Officer notes are addon restricted in current Warcraft version. GRM will only consider Custom Note if empty."] = "Notas públicas e de oficial são restritas a addons na versão atual do Warcraft. O GRM só considerará a Nota Personalizada se vazia."
+    GRM_L["Due to the elimination of Realms, when banning players who have never been in your guild, some queries for important identification data cannot be currently obtained. This may be a technical hiccup. To bypass, add the ban when still grouped with a player or while you are targeting them."] = "Devido à eliminação dos Reinos, ao banir jogadores que nunca estiveram na guilda, alguns dados de identificação não podem ser obtidos. Para contornar, adicione o banimento enquanto estiver em grupo ou com o jogador como alvo."
+    GRM_L["This only applies to players who have never been a member of your guild that you wish to ban."] = "Isso se aplica apenas a jogadores que nunca foram membros da sua guilda e que você deseja banir."
+    GRM_L["Realms are Not Applicable"] = "Reinos não aplicáveis"
+    GRM_L["(Restricted)"] = "(Restrito)"
 
     -- NamesTab in options
-    GRM_L["Tag Color"] = true
-    GRM_L["Nickname Tag Color"] = true
-    GRM_L["Name Formatting (No Nickname)"] = true
-    GRM_L["Format for Mains"] = true
-    GRM_L["Format for Alts"] = true
-    GRM_L["Nickname Formatting"] = true
-    GRM_L["Format for Mains with Nicknames"] = true
-    GRM_L["Format for Alts with Nicknames"] = true
-    GRM_L["Format for Unassigned with Nicknames"] = true
-    GRM_L["Nickname"] = true
-    GRM_L["AltName"] = true
-    GRM_L["MainName"] = true
-    GRM_L["ToonName"] = true
-    GRM_L["Main Tag"] = true
-    GRM_L["Alt Tag"] = true
-    GRM_L["Nick Tag"] = true
-    GRM_L["Tagging Disabled"] = true
-    GRM_L["Nickname Disabled"] = true
-    GRM_L["Set Nickname"] = true
-    GRM_L["Edit Nickname"] = true
-    GRM_L["Share Nickname across all Alts"] = true
-    GRM_L["Save"] = true
-    GRM_L["Nickname for {name}"] = true
-    GRM_L["Unable to Process Nickname. Player no longer found."] = true
-    GRM_L["No nickname has been set."] = true
-    GRM_L["Nickname sharing for ({name}) has been {name2}."] = true
-    GRM_L["{name} has {custom1} nickname sharing for {name2}."] = true
+    GRM_L["Tag Color"] = "Cor da tag"
+    GRM_L["Nickname Tag Color"] = "Cor da tag de apelido"
+    GRM_L["Name Formatting (No Nickname)"] = "Formatação de Nome (Sem Apelido)"
+    GRM_L["Format for Mains"] = "Formato p/ Mains"
+    GRM_L["Format for Alts"] = "Formato p/ Alts"
+    GRM_L["Nickname Formatting"] = "Formato de apelidos"
+    GRM_L["Format for Mains with Nicknames"] = "Formato para Mains com Apelidos"
+    GRM_L["Format for Alts with Nicknames"] = "Formato para Alts com Apelidos"
+    GRM_L["Format for Unassigned with Nicknames"] = "Formato para Não atribuídos com Apelidos"
+    GRM_L["Nickname"] = "Apelido"
+    GRM_L["AltName"] = "NomeAlt"
+    GRM_L["MainName"] = "NomeMain"
+    GRM_L["ToonName"] = "NomePers"
+    GRM_L["Main Tag"] = "Tag Main"
+    GRM_L["Alt Tag"] = "Tag Alt"
+    GRM_L["Nick Tag"] = "Tag Nick"
+    GRM_L["Tagging Disabled"] = "Tags desativadas"
+    GRM_L["Nickname Disabled"] = "Apelido desativado"
+    GRM_L["Set Nickname"] = "Definir apelido"
+    GRM_L["Edit Nickname"] = "Editar apelido"
+    GRM_L["Share Nickname across all Alts"] = "Compartilhar Apelido com todos os Alts"
+    GRM_L["Save"] = "Salv."
+    GRM_L["Nickname for {name}"] = "Apelido de {name}"
+    GRM_L["Unable to Process Nickname. Player no longer found."] = "Não foi possível processar o apelido. Jogador não encontrado."
+    GRM_L["No nickname has been set."] = "Nenhum apelido foi definido."
+    GRM_L["Nickname sharing for ({name}) has been {name2}."] = "O compartilhamento de apelido de ({name}) foi {name2}."
+    GRM_L["{name} has {custom1} nickname sharing for {name2}."] = "{name} {custom1} o compartilhamento de apelido de {name2}."
 
     -- General Tab
-    GRM_L["{custom1} to Change Default GRM Tab on First Open."] = true
+    GRM_L["{custom1} to Change Default GRM Tab on First Open."] = "{custom1} para alterar a aba padrão do GRM ao abrir."
 
     -- Forever labeling
-    GRM_L["(Forever)"] = true
-    GRM_L["Only Available in Classic or Forever"] = true
+    GRM_L["(Forever)"] = "(Forever)"
+    GRM_L["Only Available in Classic or Forever"] = "Disponível apenas no Classic ou Forever"
 
     -- 1.9952
-    GRM_L["First:"] = true
-    GRM_L["Last:"] = true
-    GRM_L["Spelling and Case must be EXACT!"] = true
-    GRM_L["It is |CFFFF0000CRITICAL|r the player's First and Last name are spelled correctly, with the correct case, or they cannot be tracked correctly."] = true
-    GRM_L["Please Enter a Valid Player First Name"] = true
-    GRM_L["Please Enter a Valid Player Last Name"] = true
+    GRM_L["First:"] = "Nome:"
+    GRM_L["Last:"] = "Sob.:"
+    GRM_L["Spelling and Case must be EXACT!"] = "Ortografia e maiúsculas/minúsculas devem ser EXATAS!"
+    GRM_L["It is |CFFFF0000CRITICAL|r the player's First and Last name are spelled correctly, with the correct case, or they cannot be tracked correctly."] = "É |CFFFF0000CRÍTICO|r que o Nome e o Sobrenome do jogador sejam escritos corretamente, respeitando maiúsculas e minúsculas, ou não poderão ser rastreados."
+    GRM_L["Please Enter a Valid Player First Name"] = "Digite um Nome de Jogador Válido"
+    GRM_L["Please Enter a Valid Player Last Name"] = "Digite um Sobrenome de Jogador Válido"
 
     -- 1.9953
-    GRM_L["Columns Manager"] = true
-    GRM_L["Click in order to add columns:"] = true
-    GRM_L["Reset Default"] = true
-    GRM_L["Search by Player Name or Nickname"] = true
-    GRM_L["Drag Left/Right to Reorder  •  Click to Remove"] = true
-    GRM_L["Click to Add  •  Or Drag Up into Active Row"] = true
-    GRM_L["Clear Optional"] = true
-    GRM_L["Active Columns"] = true
-    GRM_L["Unused Columns"] = true
-    GRM_L["Only available in Battle for Azeroth or later."] = true
-    GRM_L["Drag Left/Right to reorder this column."] = true
-    GRM_L["Name column is required and cannot be removed."] = true
-    GRM_L["Click to remove and move to Unused."] = true
-    GRM_L["Click to add to Active Columns (or drag into position above)."] = true
-    GRM_L["Only available in Cataclysm or later."] = true
-    GRM_L["Reputation"] = true
+    GRM_L["Columns Manager"] = "Ger. de Colunas"
+    GRM_L["Click in order to add columns:"] = "Clique em ordem para adicionar colunas:"
+    GRM_L["Reset Default"] = "Redefinir Padrão"
+    GRM_L["Search by Player Name or Nickname"] = "Buscar por Nome ou Apelido do Jogador"
+    GRM_L["Drag Left/Right to Reorder  •  Click to Remove"] = "Arraste Esq./Dir. para Reordenar  •  Clique para Remover"
+    GRM_L["Click to Add  •  Or Drag Up into Active Row"] = "Clique para Adicionar  •  Ou Arraste para a Linha Ativa"
+    GRM_L["Clear Optional"] = "Limpar Opcionais"
+    GRM_L["Active Columns"] = "Colunas Ativas"
+    GRM_L["Unused Columns"] = "Colunas Inativas"
+    GRM_L["Only available in Battle for Azeroth or later."] = "Disponível apenas em Battle for Azeroth ou posterior."
+    GRM_L["Drag Left/Right to reorder this column."] = "Arraste Esq./Dir. para reordenar esta coluna."
+    GRM_L["Name column is required and cannot be removed."] = "A coluna Nome é obrigatória e não pode ser removida."
+    GRM_L["Click to remove and move to Unused."] = "Clique para remover e mover para Inativas."
+    GRM_L["Click to add to Active Columns (or drag into position above)."] = "Clique para adicionar às Colunas Ativas (ou arraste acima)."
+    GRM_L["Only available in Cataclysm or later."] = "Disponível apenas em Cataclysm ou posterior."
+    GRM_L["Reputation"] = "Reputação"
 
     -- 1.99531
-    GRM_L["Addons Restricted while engaged in PVP. GRM initialization will continue when the {name} ends."] = true
-    GRM_L["Addons Restricted while engaged in a Boss Fight. GRM initialization will continue when the combat ends"] = true
-    GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = true
+    GRM_L["Addons Restricted while engaged in PVP. GRM initialization will continue when the {name} ends."] = "Addons restritos durante PVP. A inicialização do GRM continuará quando {name} terminar."
+    GRM_L["Addons Restricted while engaged in a Boss Fight. GRM initialization will continue when the combat ends"] = "Addons restritos durante luta contra Chefe. A inicialização do GRM continuará quando o combate terminar"
+    GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = "Addons restritos no estado atual. Funcionalidade limitada. A inicialização do GRM continuará em breve."
 
     -- 1.9954
-    GRM_L["Guild Statistics"] = true
-    GRM_L["No Nickname"] = true
-    GRM_L["Include Nicknames as Incomplete"] = true
-    GRM_L["Guild Audit"] = true
-    GRM_L["Detailed Audit"] = true
-    GRM_L["Optional Profile Data"] = true
-    GRM_L["Roster Completeness"] = true
-    GRM_L["Mains"] = true
-    GRM_L["All configured Join and Promotion dates are verified!"] = true
+    GRM_L["Guild Statistics"] = "Estatíst. da Guilda"
+    GRM_L["No Nickname"] = "Sem Apelido"
+    GRM_L["Include Nicknames as Incomplete"] = "Incluir Apelidos como Incompletos"
+    GRM_L["Guild Audit"] = "Auditoria"
+    GRM_L["Detailed Audit"] = "Audit. Detalhada"
+    GRM_L["Optional Profile Data"] = "Dados Opcionais do Perfil"
+    GRM_L["Roster Completeness"] = "Integridade dos Membros"
+    GRM_L["Mains"] = "Mains"
+    GRM_L["All configured Join and Promotion dates are verified!"] = "Todas as datas de Entrada e Promoção configuradas estão verificadas!"
 
-     GRM_L["Report Options"] = true
-    GRM_L["Count Mains Only"] = true
-    GRM_L["Include in Report"] = true
-    GRM_L["Select All"] = true
-    GRM_L["Clear All"] = true
-    GRM_L["Copy Report"] = true
-    GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
-    GRM_L["Highlight All"] = true
-    GRM_L["Close"] = true
-    GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
+     GRM_L["Report Options"] = "Opç. de Relatório"
+    GRM_L["Count Mains Only"] = "Contar Apenas Mains"
+    GRM_L["Include in Report"] = "Incluir no Relatório"
+    GRM_L["Select All"] = "Selec. Tudo"
+    GRM_L["Clear All"] = "Limpar Tudo"
+    GRM_L["Copy Report"] = "Copiar Relat."
+    GRM_L["Press Ctrl+C to Copy Guild Statistics"] = "Pressione Ctrl+C para Copiar as Estatísticas da Guilda"
+    GRM_L["Highlight All"] = "Destacar Tudo"
+    GRM_L["Close"] = "Fechar"
+    GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = "Nenhum módulo de relatório selecionado. Marque uma ou mais caixas na barra lateral esquerda."
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers
-    GRM_L["Roster & Alt Overview"] = true
-    GRM_L["Alts Leaderboard"] = true
-    GRM_L["Gender Breakdown"] = true
-    GRM_L["Class Distribution"] = true
-    GRM_L["Race Distribution"] = true
-    GRM_L["Guild Tenure & Recent Joins"] = true
-    GRM_L["Longest-Standing Veterans"] = true
+    GRM_L["Roster & Alt Overview"] = "Resumo de Membros e Alts"
+    GRM_L["Alts Leaderboard"] = "Ranking de Alts"
+    GRM_L["Gender Breakdown"] = "Gêneros"
+    GRM_L["Class Distribution"] = "Distribuição de Classes"
+    GRM_L["Race Distribution"] = "Distribuição de Raças"
+    GRM_L["Guild Tenure & Recent Joins"] = "Tempo de Guilda e Novos Membros"
+    GRM_L["Longest-Standing Veterans"] = "Veteranos mais antigos"
     GRM_L["Rank & Promo Analytics"] = true
-    GRM_L["Rank & Promotion Analytics"] = true
-    GRM_L["Inactivity / Last Online"] = true
-    GRM_L["Last Online Activity Breakdown"] = true
+    GRM_L["Rank & Promotion Analytics"] = "Análise de Cargos e Promoções"
+    GRM_L["Inactivity / Last Online"] = "Inatividade / Último Online"
+    GRM_L["Last Online Activity Breakdown"] = "Detalhamento de Atividade (Último Online)"
     GRM_L["Birthday Statistics"] = true
     GRM_L["Guild Birthday Statistics"] = true
 
     -- Guild Statistics: Report Row Labels & Notes
-    GRM_L["Total Guild Members"] = true
-    GRM_L["Unique Accounts"] = true
-    GRM_L["Configured Mains"] = true
-    GRM_L["Configured Alts"] = true
-    GRM_L["Average Characters per Alt Group"] = true
-    GRM_L["Max Level Characters"] = true
-    GRM_L["Players with Nicknames"] = true
-    GRM_L["No configured alt groups with alts found."] = true
-    GRM_L["Male Characters"] = true
-    GRM_L["Female Characters"] = true
-    GRM_L["Unknown Gender"] = true
-    GRM_L["Only includes verified Join Dates."] = true
-    GRM_L["Verified Join Dates Evaluated"] = true
-    GRM_L["Average Guild Tenure"] = true
-    GRM_L["Recent Joins (7d / 30d / 365d)"] = true
-    GRM_L["No verified join dates found."] = true
-    GRM_L["Promotion tenure only includes verified Promo Dates."] = true
-    GRM_L["Verified Promotion Dates Evaluated"] = true
-    GRM_L["Promotions (7d / 30d / 365d)"] = true
-    GRM_L["Guild Rank Breakdown:"] = true
-    GRM_L["No verified dates"] = true
-    GRM_L["Currently Online"] = true
-    GRM_L["Active within 24 Hours"] = true
-    GRM_L["Last Online 1 - 7 Days Ago"] = true
-    GRM_L["Last Online 8 - 30 Days Ago"] = true
-    GRM_L["Inactive 31 - 90 Days"] = true
-    GRM_L["Inactive Over 90 Days"] = true
-    GRM_L["Total Configured Birthdays"] = true
-    GRM_L["Remaining Birthdays This Month"] = true
-    GRM_L["Upcoming Birthdays Next Month"] = true
-    GRM_L["Birthdays by Month:"] = true
-    GRM_L["Unverified Dates Pending"] = true
-    GRM_L["Not Configured"] = true
-    GRM_L["Average Alts per Main"] = true
-    GRM_L["Verified"] = true
-    GRM_L["Refreshed!"] = true
+    GRM_L["Total Guild Members"] = "Total de Membros"
+    GRM_L["Unique Accounts"] = "Contas Únicas"
+    GRM_L["Configured Mains"] = "Mains Configurados"
+    GRM_L["Configured Alts"] = "Alts Configurados"
+    GRM_L["Average Characters per Alt Group"] = "Média de Personagens por Grupo de Alts"
+    GRM_L["Max Level Characters"] = "Personagens Nív. Máximo"
+    GRM_L["Players with Nicknames"] = "Jogadores com Apelidos"
+    GRM_L["No configured alt groups with alts found."] = "Nenhum grupo de alts configurado encontrado."
+    GRM_L["Male Characters"] = "Masculinos"
+    GRM_L["Female Characters"] = "Femininos"
+    GRM_L["Unknown Gender"] = "Desconhecido"
+    GRM_L["Only includes verified Join Dates."] = "Inclui apenas Datas de Entrada verificadas."
+    GRM_L["Verified Join Dates Evaluated"] = "Datas de Entrada Verificadas Avaliadas"
+    GRM_L["Average Guild Tenure"] = "Tempo Médio na Guilda"
+    GRM_L["Recent Joins (7d / 30d / 365d)"] = "Entradas Recentes (7d / 30d / 365d)"
+    GRM_L["No verified join dates found."] = "Nenhuma data de entrada verificada encontrada."
+    GRM_L["Promotion tenure only includes verified Promo Dates."] = "O tempo de promoção inclui apenas Datas de Promoção verificadas."
+    GRM_L["Verified Promotion Dates Evaluated"] = "Datas de Promoção Verificadas Avaliadas"
+    GRM_L["Promotions (7d / 30d / 365d)"] = "Promoções (7d / 30d / 365d)"
+    GRM_L["Guild Rank Breakdown:"] = "Cargos da Guilda:"
+    GRM_L["No verified dates"] = "Sem datas verificadas"
+    GRM_L["Currently Online"] = "Online Agora"
+    GRM_L["Active within 24 Hours"] = "Ativo nas últimas 24h"
+    GRM_L["Last Online 1 - 7 Days Ago"] = "Último Online há 1 - 7 Dias"
+    GRM_L["Last Online 8 - 30 Days Ago"] = "Último Online há 8 - 30 Dias"
+    GRM_L["Inactive 31 - 90 Days"] = "Inativo 31 - 90 Dias"
+    GRM_L["Inactive Over 90 Days"] = "Inativo há +90 Dias"
+    GRM_L["Total Configured Birthdays"] = "Total de aniversários configurados"
+    GRM_L["Remaining Birthdays This Month"] = "Aniversários restantes neste mês"
+    GRM_L["Upcoming Birthdays Next Month"] = "Próximos aniversários no mês que vem"
+    GRM_L["Birthdays by Month:"] = "Aniversários por mês:"
+    GRM_L["Unverified Dates Pending"] = "Datas pendentes de verificação"
+    GRM_L["Not Configured"] = "Não configurado"
+    GRM_L["Average Alts per Main"] = "Média de alts por main"
+    GRM_L["Verified"] = "Verificado"
+    GRM_L["Refreshed!"] = "Atualizado!"
 
 end
