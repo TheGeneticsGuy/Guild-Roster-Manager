@@ -20,7 +20,6 @@ If you are using a language and you are finding text overlapping issues or far t
 
 * You can now `/grm stats` to open stats window
 
-
 ***BUG FIXES***
 
 * Setting as main or alt and so on should be working again properly.
