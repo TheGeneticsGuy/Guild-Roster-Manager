@@ -10,6 +10,10 @@ Thanks to the help of Gemini Neon, Google's latest Gemini model, I was able to w
 
 Since I leaned heavily on using an AI to assist in the localization process, I did prompt it with specific instructions to be mindful of the translation string widths as obviously with a UI, you need to have simialr lengths, or shorter, to properly fit within the current UI frames. So, I think it did a pretty good job, but the report it kicked out to me did report in some languages, notably German, that some phrases were difficult to translate concisely. So, I may need to make some manual exceptions. PLEASE REPORT BACK ANY TEXT OVERLAP or other nuances with the text that should be addressed, depending on the language you are using. It will be very helpful.
 
+**MAJOR CAVEAT**
+
+If you are using a language and you are finding text overlapping issues or far too wide, please let me know as some text strings I know I will likely need to manually address still, which is fine, and my report it gave me showed a few of them, but I overrid the warning and had it translate anyway out of my own laziness to just get it done, soe PLEASE report back to me if you see any and I can address them immediately.
+
 ***Quality of Life***
 
 * Moved the race/class stats to end of the data as it is less important than the other stuff.
@@ -26,11 +30,6 @@ Since I leaned heavily on using an AI to assist in the localization process, I d
 * `/grm help` should no longer have any missing localization strings
 
 * Fixed a bug where if you had rescaled the main window frame, then click the show stats button, it would mess up every other frame's scaling. Woops!
-
-
-**MAJOR CAVEAT**
-
-If you are using a language and you are finding text overlapping issues or far too wide, please let me know as some text strings I know I will likely need to manually address still, which is fine, and my report it gave me showed a few of them, but I overrid the warning and had it translate anyway out of my own laziness to just get it done, soe PLEASE report back to me if you see any and I can address them immediately.
 
 
 ## **VERSION 1.9954 - December 18th, 2026**
