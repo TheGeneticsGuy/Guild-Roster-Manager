@@ -101,7 +101,7 @@ GRML.SpanishMX = function()
     GRM_L["Rejoined:"] = "Reingreso:"    -- as in, "Rejoined" the guild
     GRM_L["Rejoined"] = "Reingreso"
     GRM_L["Reset Data!"] = "¡Reiniciar!"
-    GRM_L["Notify When Player is Active"] = true
+    GRM_L["Notify When Player is Active"] = "Notificar cuando el jugador esté activo"
     GRM_L["Notify When Player Goes Offline"] = "Notificar cuando el jugador se desconecte"
     GRM_L["Notify When Player Comes Online"] = "Notificar cuando el jugador se conecte"
     GRM_L["Edit Date"] = "Edit. fecha"
@@ -118,9 +118,9 @@ GRML.SpanishMX = function()
     GRM_L["{name} has BANNED {name2} from the guild!"] = "{name} ha VETADO a {name2} de la hermandad!"
     GRM_L["Reason Banned:"] = "Motivo del veto:"
     GRM_L["{name} has Left the guild"] = "{name} ha salido de la hermandad"
-    GRM_L["has Left the guild"] = true    -- Context: PlayerName "has left the guild"  -- THESE MUST BE EXACT MATCH WITH PREVIOUS LINE (just without the name on this one)
+    GRM_L["has Left the guild"] = "dejó la hermandad"    -- Context: PlayerName "has left the guild"  -- THESE MUST BE EXACT MATCH WITH PREVIOUS LINE (just without the name on this one)
     GRM_L["ALTS IN GUILD:"] = "ALTERS EN HERM.:"    -- Context: This appears If a person leaves the guild and there are still alts in the guild. It is like - "ALTS IN GUILD: Arkaan, Chris, Matt, and 4 others.""
-    GRM_L["Player no longer on Server"] = true
+    GRM_L["Player no longer on Server"] = "El jugador ya no está en el reino"
     GRM_L["{name} PROMOTED {name2} from {custom1} to {custom2}"] = "{name} ASCENDIÓ a {name2} de {custom1} a {custom2}"
     GRM_L["{name} has been PROMOTED from {custom1} to {custom2}"] = "{name} ha sido ASCENDIDO de {custom1} a {custom2}"
     GRM_L["{name} DEMOTED {name2} from {custom1} to {custom2}"] = "{name} DEGRADÓ a {name2} de {custom1} a {custom2}"
@@ -176,7 +176,7 @@ GRML.SpanishMX = function()
     GRM_L["{name}'s event has already been added to the calendar!"] = "¡El evento de {name} ya fue añadido al calendario!"
     GRM_L["Please wait {num} more seconds to Add Event to the Calendar!"] = "¡Espera {num} segundos más para añadir el evento al calendario!"
     GRM_L["{name}'s Event Removed From the Queue!"] = "¡Evento de {name} eliminado de la cola!"
-    GRM_L["Full Description:"] = true
+    GRM_L["Full Description:"] = "Descripción completa:"
 
     -- BAN WINDOW
     GRM_L["BAN LIST"] = "VETADOS"    -- Ban List Tab
@@ -185,7 +185,7 @@ GRML.SpanishMX = function()
     GRM_L["Select a Player"] = "Elige un jugador"
     GRM_L["Player Selected"] = "Jugador elegido"
     GRM_L["{name}(Still in Guild)"] = "{name}(Aún en Hermandad)"
-    GRM_L["(Still in Guild)"] = true    -- same as previous, just formatting simplicity...
+    GRM_L["(Still in Guild)"] = "(Aún en hermandad)"    -- same as previous, just formatting simplicity...
     GRM_L["No Ban Reason Given"] = "Sin motivo de veto"
     GRM_L["Total Banned:"] = "Total vetados:"
     GRM_L["Rank"] = "Rango"
@@ -216,7 +216,7 @@ GRML.SpanishMX = function()
     GRM_L["Outdated Version"] = "Versión antigua"
     GRM_L["You Need Updated Version"] = "Necesitas actualizar versión"
     GRM_L["Player Sync Disabled"] = "Sinc desactivada"
-    GRM_L["No Guildie Online With Addon."] = true
+    GRM_L["No Guildie Online With Addon."] = "Ningún miembro en línea con el addon."
     GRM_L["ONE Person is Online. Recommend It!"] = "UNA persona conectada. ¡Recomiéndalo!"
     GRM_L["{num} others are Online! Recommend It!"] = "¡{num} más conectados! ¡Recomiéndalo!"
     GRM_L["GRM Sync Info"] = "Info Sinc GRM"
@@ -228,7 +228,7 @@ GRML.SpanishMX = function()
 
     -- OPTIONS WINDOW
     GRM_L["Scanning Roster:"] = "Escaneando lista:"
-    GRM_L["Guild Rank Restricted:"] = true
+    GRM_L["Guild Rank Restricted:"] = "Rango de hermandad restr.:"
     GRM_L["Sync:"] = "Sinc:"
     -- Options window -- of note, these are very concise statements. They may need to be adjusted properly in the Options window for proper spacing, so verify they look ok after translating.
     GRM_L["Slash Commands"] = "Comandos"
@@ -238,7 +238,7 @@ GRML.SpanishMX = function()
     GRM_L["Slash command info"] = "Info de comandos"
     GRM_L["Resets ALL data"] = "Borra TODOS datos"
     GRM_L["Report addon ver"] = "Mostrar ver. addon"    -- Ver is short for Version
-    GRM_L["Resets Guild data"] = true
+    GRM_L["Resets Guild data"] = "Reinicia datos herm."
     GRM_L["Show at Logon"] = "Ver al entrar"
     GRM_L["Only Show if Log Changes"] = "Solo ver si hay cambios en reg"
 
@@ -333,7 +333,7 @@ GRML.SpanishMX = function()
     GRM_L["{name}'s saved data has been wiped!"] = "¡Los datos guardados de {name} han sido borrados!"
     GRM_L["Wiping all Saved Roster Data Account Wide! Rebuilding from Scratch..."] = "¡Borrando todos los datos de la lista en toda la cuenta! Reconstruyendo desde cero..."
     GRM_L["Wiping all saved Guild data! Rebuilding from scratch..."] = "¡Borrando todos los datos de la hermandad! Reconstruyendo desde cero..."
-    GRM_L["Guild Log has been RESET!"] = true
+    GRM_L["Guild Log has been RESET!"] = "¡Registro de herm. REINICIADO!"
     GRM_L["{name} is now set as \"main\""] = "{name} ahora está marcado como \"main\""
     GRM_L["{name} is no longer set as \"main\""] = "{name} ya no está marcado como \"main\""
     GRM_L["Reset All of {name}'s Data?"] = "¿Reiniciar todos los datos de {name}?"
@@ -354,7 +354,7 @@ GRML.SpanishMX = function()
     GRM_L["Yes!"] = "¡Sí!"
     GRM_L["Ban Player?"] = "¿Vetar jugador?"
     GRM_L["Ban the Player's {num} alts too?"] = "¿Vetar también a los {num} alters del jugador?"    -- Plural number of alts
-    GRM_L["Ban the Player's {num} alt too?"] = true    -- Singular number of alts, just 1
+    GRM_L["Ban the Player's {num} alt too?"] = "¿Vetar también al {num} alter del jugador?"    -- Singular number of alts, just 1
     GRM_L["Please Click \"Yes\" to Ban the Player!"] = "¡Haz clic en \"Sí\" para vetar al jugador!"
 
     -- Sync Messages
@@ -378,7 +378,7 @@ GRML.SpanishMX = function()
     -- ERROR MESSAGES
     GRM_L["Notification Has Already Been Arranged..."] = "La notificación ya ha sido programada..."
     GRM_L["Player Cannot Add Themselves as an Alt"] = "El jugador no puede agregarse a sí mismo como alter"
-    GRM_L["Player Not Found"] = true
+    GRM_L["Player Not Found"] = "Jugador no hallado"
     GRM_L["Please try again momentarily... Updating the Guild Event Log as we speak!"] = "Intenta de nuevo en un momento... ¡Actualizando el registro de eventos de hermandad!"
     GRM_L["Invalid Command: Please type '/grm help' for More Info!"] = "Comando inválido: ¡Escribe '/grm ayuda' para más info!"
     GRM_L["{name} is not currently in a guild. Unable to Proceed!"] = "{name} no está en una hermandad actualmente. ¡No se puede continuar!"
@@ -415,6 +415,7 @@ GRML.SpanishMX = function()
     GRM_L["Shaman"] = "Chamán"
     GRM_L["Warlock"] = "Brujo"
     GRM_L["Warrior"] = "Guerrero"
+    GRM_L["Evoker"] = "Evocador"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1 mar"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
@@ -490,11 +491,11 @@ GRML.SpanishMX = function()
     GRM_L["Officer"] = "Oficial"    -- as in, "Officer" rank
     GRM_L["Open Addon Window"] = "Abrir ventana del addon"
     GRM_L["Sync Addon Settings on All Alts in Same Guild"] = "Sincronizar ajustes en todos los alters de la misma hermandad"
-    GRM_L["Show Minimap Button"] = true
+    GRM_L["Show Minimap Button"] = "Mostrar botón minimapa"
     GRM_L["Player is Not Currently in a Guild"] = "El jugador no está en una hermandad"
     -- tooltips
     GRM_L["|CFFE6CC7FClick|r to open GRM"] = "|CFFE6CC7FClic|r para abrir GRM"    -- Please maintain the color coding
-    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = true    -- for the Options slider tooltip
+    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = "|CFFE6CC7FClic derecho|r para reiniciar al 100%"    -- for the Options slider tooltip
     GRM_L["|CFFE6CC7FRight-Click|r to Set Notification of Status Change"] = "|CFFE6CC7FClic derecho|r para configurar notificación de cambio de estado"
     -- tooltip end
     GRM_L["GRM"] = "GRM"
@@ -509,7 +510,7 @@ GRML.SpanishMX = function()
     -- Update 1.130
     GRM_L["|CFFE6CC7FCtrl-Shift-Click|r to Hide this Button."] = "|CFFE6CC7FCtrl-Shift-Clic|r para ocultar este botón."
     GRM_L["Invited By:"] = "Invitado por:"
-    GRM_L["Error: Guild Not Found..."] = true
+    GRM_L["Error: Guild Not Found..."] = "Error: Hermandad no hallada..."
     GRM_L["Debugger Start"] = "Iniciar depurador";
 
     -- Update 1.136
@@ -550,7 +551,7 @@ GRML.SpanishMX = function()
 
     -- Update 1.143
     GRM_L["The Log is Currently Empty for This Guild"] = "El registro está vacío actualmente para esta hermandad"
-    GRM_L["Building Log for Export..."] = true
+    GRM_L["Building Log for Export..."] = "Generando registro para exportar..."
     GRM_L["Open Log Tools"] = "Abrir herram."
     GRM_L["Hide Log Tools"] = "Ocultar herram."
     GRM_L["Numbered Lines"] = "Líneas numeradas"
@@ -561,7 +562,7 @@ GRML.SpanishMX = function()
     GRM_L["Confirm Clear"] = "Confirmar borrado"
     GRM_L["Please Select Range of Lines from the Log You Wish to Remove"] = "Selecciona el rango de líneas del registro que deseas eliminar"
     GRM_L["Please put the lowest number in the first box"] = "Coloca el número más bajo en el primer cuadro"
-    GRM_L["Line selection is not valid"] = true
+    GRM_L["Line selection is not valid"] = "La selección de línea no es válida"
     GRM_L["Really Clear lines {custom1} to {custom2}?"] = "¿Seguro que deseas borrar las líneas {custom1} a {custom2}?"
     GRM_L["Enabling Line Numbers... Please choose within the given range"] = "Activando números de línea... Elige dentro del rango dado"
     GRM_L["Ctrl-C to Copy <> Ctrl-P to Paste <> Ctrl-A to Select All"] = "Ctrl-C para copiar <> Ctrl-P para pegar <> Ctrl-A para seleccionar todo"
@@ -577,7 +578,7 @@ GRML.SpanishMX = function()
     GRM_L["Font:"] = "Fuente:"
     GRM_L["Font Scale:"] = "Escala fuente:"
     GRM_L["Example"] = "Ejemplo"
-    GRM_L["Right-Click to Reset to 100%"] = true
+    GRM_L["Right-Click to Reset to 100%"] = "Clic derecho para reiniciar al 100%"
 
     -- Update 1.147
     GRM_L["{custom1} to Search the Log for Player"] = "{custom1} para buscar al jugador en el registro"
@@ -596,7 +597,7 @@ GRML.SpanishMX = function()
     GRM_L["Reset"] = "Rest."
     GRM_L["|CFF00CCFFDefault Selection For All Players"] = "|CFF00CCFFSelección predeterminada para todos los jugadores"
     GRM_L["Click here to set Custom Notes"] = "Haz clic aquí para configurar notas personalizadas"
-    GRM_L["|CFF00CCFFCustom Note Defaults:"] = true
+    GRM_L["|CFF00CCFFCustom Note Defaults:"] = "|CFF00CCFFValores de nota pers.:"
     GRM_L["|CFFE6CC7FLeft-Click|r to re-enable custom note sync for all"] = "|CFFE6CC7FClic izq.|r para reactivar la sinc. de notas pers. para todos"
     GRM_L["{name} modified {name2}'s CUSTOM Note: \"{custom1}\" was Added"] = "{name} modificó la nota PERS. de {name2}: se agregó \"{custom1}\""
     GRM_L["{name} modified {name2}'s CUSTOM Note: \"{custom1}\" was Removed"] = "{name} modificó la nota PERS. de {name2}: se eliminó \"{custom1}\""
@@ -608,7 +609,7 @@ GRML.SpanishMX = function()
     GRM_L["|CFFE6CC7FClick|r to Change Year"] = "|CFFE6CC7FClic|r para cambiar el año";
     GRM_L["Edited by {name}"] = "Editado por {name}"
     GRM_L["Note Removed by {name}"] = "Nota borrada por {name}"
-    GRM_L["|CFFFF0000Player No Longer in Guild"] = true
+    GRM_L["|CFFFF0000Player No Longer in Guild"] = "|CFFFF0000El jugador ya no está en la hermandad"
     GRM_L["|CFF00CCFFMinimum Rank to Sync: Player Data, Ban List"] = "|CFF00CCFFRango mín. para sinc: Datos, Lista vetados"
     GRM_L["Warning! Ban List rank threshold is below the overall sync rank. Changing from \"{name}\" to \"{name2}\""] = "¡Advertencia! El rango de la lista de vetados es inferior al de sinc general. Cambiando de \"{name}\" a \"{name2}\""
     GRM_L["|CFF00CCFFSync filter can be set tighter for the Ban List"] = "|CFF00CCFFEl filtro de sinc puede ser más estricto para la lista de vetados"
@@ -668,8 +669,8 @@ GRML.SpanishMX = function()
     GRM_L["|CFFE6CC7FClick|r to sort Join Dates by Oldest"] = "|CFFE6CC7FHaz clic|r para ordenar ingreso por más antiguo"
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Newest"] = "|CFFE6CC7FHaz clic|r para ordenar ascenso por más reciente"
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Oldest"] = "|CFFE6CC7FHaz clic|r para ordenar ascenso por más antiguo"
-    GRM_L["|CFFE6CC7FClick|r to sort all Mains first"] = true
-    GRM_L["|CFFE6CC7FClick|r to sort all Alts first."] = true
+    GRM_L["|CFFE6CC7FClick|r to sort all Mains first"] = "|CFFE6CC7FClic|r para ordenar todos los Mains primero"
+    GRM_L["|CFFE6CC7FClick|r to sort all Alts first."] = "|CFFE6CC7FClic|r para ordenar todos los Alters primero."
     GRM_L["{name}'s Alts"] = "Alters de {name}"    -- Like "Arkaan's Alts"
     GRM_L["GRM window will open when combat ends."] = "La ventana de GRM se abrirá al terminar el combate."
 
@@ -709,7 +710,7 @@ GRML.SpanishMX = function()
     GRM_L["Not all characters are valid. Please remove any non-text characters."] = "No todos los caracteres son válidos. Elimina los que no sean texto."
     GRM_L["Kick macro created. Press \"CTRL-SHIFT-K\" to kick all of {name}'s alts"] = "Macro creada. Pulsa \"CTRL-SHIFT-K\" para expulsar los alters de {name}"
     GRM_L["Kick the Player's {num} alts too?"] = "¿Expulsar también los {num} alters del jugador?"    -- Plural
-    GRM_L["Kick the Player's {num} alt too?"] = true    -- Not Plural  - "Kick the Player's 1 alt too?"
+    GRM_L["Kick the Player's {num} alt too?"] = "¿Expulsar también al {num} alter del jugador?"    -- Not Plural  - "Kick the Player's 1 alt too?"
     GRM_L["Ban and Kick the Player's {num} alts too?"] = "¿Vetar y expulsar también los {num} alters del jugador?"
     GRM_L["Ban and Kick the Player's {num} alt too?"] = "¿Vetar y expulsar también el {num} alter del jugador?"
 
@@ -817,11 +818,11 @@ GRML.SpanishMX = function()
     GRM_L["Unable to Modify. Global setting is set to :   {name}"] = "No se puede modificar. El ajuste global es:   {name}"
 
     -- 1.52
-    GRM_L["Times in Guild: {num}"] = true
+    GRM_L["Times in Guild: {num}"] = "Veces en hermandad: {num}"
 
     -- 1.56
     -- More slash commands
-    GRM_L["kick"] = true
+    GRM_L["kick"] = "exp."
     GRM_L["ban"] = "ban"
     GRM_L["audit"] = "auditar"
     GRM_L["log"] = "log"
@@ -856,7 +857,7 @@ GRML.SpanishMX = function()
 
     -- JD tool button actions and tooltips
     GRM_L["|CFFE6CC7FShift-Click|r Second Button to Select All In-Between"] = "|CFFE6CC7FShift-Clic|r en el segundo botón para seleccionar todos los intermedios"
-    GRM_L["|CFFE6CC7FClick|r to select player"] = true
+    GRM_L["|CFFE6CC7FClick|r to select player"] = "|CFFE6CC7FClic|r para seleccionar jugador"
     GRM_L["Only Show Players With Incomplete Status"] = "Mostrar solo jugadores con estado incompleto"
     GRM_L["{num} Join Dates Need Attention"] = "{num} fechas de ingreso requieren atención"    -- In other words, "155 join dates need attention" as an example
     GRM_L["Do you really want to remove the join dates from notes other than the {name}?"] = "¿Realmente quieres eliminar las fechas de ingreso de otras notas distintas a la {name}?"
@@ -942,7 +943,7 @@ GRML.SpanishMX = function()
     GRM_L["Promote"] = "Ascender"
     GRM_L["Demote"] = "Degrad."
     GRM_L["Macro:"] = "Macro:"
-    GRM_L["Macro Size: {num}/255"] = true    -- "Macro Size: 242/255"
+    GRM_L["Macro Size: {num}/255"] = "Tam. macro: {num}/255"    -- "Macro Size: 242/255"
     GRM_L["Action"] = "Acción"
     GRM_L["Ignored Action:"] = "Acción ignorada:"    -- As in, the action being ignored, be it kick or promote or demote.
     GRM_L["Click to Build Macro"] = "Clic para crear macro"
@@ -1098,7 +1099,7 @@ GRML.SpanishMX = function()
     GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = "|CFFE6CC7FClic|r para elegir y quitar"
     GRM_L["Feel free to recommend a delimiter you wish to use to the author"] = "Puedes recomendar un delimitador al autor"
     GRM_L["Export Tool"] = "Exportación"
-    GRM_L["Opens the Data Export Tool"] = true
+    GRM_L["Opens the Data Export Tool"] = "Abre la herramienta de exportación"
     GRM_L["Opens the Advanced Macro Tool"] = "Abre la herramienta avanzada de macros"
 
     -- 1.78
@@ -1266,7 +1267,7 @@ GRML.SpanishMX = function()
     GRM_L["{num} guild members have incomplete info."] = "{num} miembros de la hermandad tienen info incompleta."
     GRM_L["Just 1 guild member still has incomplete info. Great job!"] = "Solo 1 miembro de la hermandad aún tiene info incompleta. ¡Buen trabajo!"
     GRM_L["No Audit Necessary! Great Work!"] = "¡No se requiere auditoría! ¡Buen trabajo!"
-    GRM_L["GRM Audit Report:"] = true    -- Appears after the player's first sync that game secssion.
+    GRM_L["GRM Audit Report:"] = "Reporte aud. GRM:"    -- Appears after the player's first sync that game secssion.
     GRM_L["100% complete. Great work!"] = "100% completo. ¡Buen trabajo!"
     GRM_L["{num}% complete."] = "{num}% completo."
     GRM_L["Only 1 member with incomplete data."] = "Solo 1 miembro con datos incompletos."    -- singular phrase
@@ -1296,7 +1297,7 @@ GRML.SpanishMX = function()
     GRM_L["Guild Rep equal to {name}"] = "Rep. de hermandad igual a {name}"
     GRM_L["Guild Rep higher than {name}"] = "Rep. de hermandad mayor a {name}"
     GRM_L["Rep: {name} - {name2}"] = "Rep: {name} - {name2}"
-    GRM_L["Custom Log Entry Message"] = true
+    GRM_L["Custom Log Entry Message"] = "Mensaje de registro pers."
     GRM_L["Press ENTER to Save"] = "Pulsa ENTER para guardar"
     GRM_L["{name} matches {num} macro tool rules. Kick Recommended!"] = "{name} coincide con {num} reglas de macro. ¡Se recomienda expulsar!"
     GRM_L["{name} matches {num} macro tool rule. Kick Recommended!"] = "{name} coincide con {num} regla de macro. ¡Se recomienda expulsar!"
@@ -1384,7 +1385,7 @@ GRML.SpanishMX = function()
     GRM_L["{custom1} to remove player from all 3 macro tool ignore lists"] = "{custom1} para quitar jugador de las 3 listas de ignorados de macro"
     GRM_L["{custom1} to push ignore list settings to {name}'s alts"] = "{custom1} para aplicar la lista de ignorados a los alters de {name}"
     GRM_L["Type \"{name} {name2}\" to Bring Up Macro Tool. {custom1} also work."] = "Escribe \"{name} {name2}\" para abrir la herramienta de macros. {custom1} también funcionan."    -- This is how it looks in final form in English - "Type "/grm macro" to Bring Up Macro Tool (tool, kick, promote, demote also work)""
-    GRM_L["Kick Rules"] = true
+    GRM_L["Kick Rules"] = "Reglas exp."
     GRM_L["Promote Rules"] = "Reglas ascenso"
     GRM_L["Demote Rules"] = "Reglas degrad."
     GRM_L["Macro Rule Ignore Lists"] = "Listas de ignorados de macros"
@@ -1398,7 +1399,7 @@ GRML.SpanishMX = function()
     GRM_L["Reactivate monitoring after {num} days."] = "Reactivar monitoreo después de {num} días."
     GRM_L["Set Days:"] = "Fijar días:"
     GRM_L["Configured: {custom1}"] = "Configurado: {custom1}"
-    GRM_L["Time Left: {custom1}"] = true
+    GRM_L["Time Left: {custom1}"] = "Tiempo rest.: {custom1}"
     GRM_L["{name} is now being monitored by the kick macro rules after being on the ignore list for {num} days."] = "{name} ahora está siendo monitoreado por las reglas de macro de expulsión tras estar en la lista de ignorados por {num} días."
     GRM_L["{name} is now being monitored by the promote macro rules after being on the ignore list for {num} days."] = "{name} ahora está siendo monitoreado por las reglas de macro de ascenso tras estar en la lista de ignorados por {num} días."
     GRM_L["{name} is now being monitored by the demote macro rules after being on the ignore list for {num} days."] = "{name} ahora está siendo monitoreado por las reglas de macro de degradación tras estar en la lista de ignorados por {num} días."
@@ -1458,7 +1459,7 @@ GRML.SpanishMX = function()
     GRM_L["Does a one-time check for dead accounts"] = "Realiza una comprobación única de cuentas muertas"
     GRM_L["Dead player accounts found: {num}"] = "Cuentas de jugadores muertas encontradas: {num}"
     GRM_L["Rule Sync Enabled"] = "Sinc reglas activada"
-    GRM_L["Rule Sync Disabled"] = true
+    GRM_L["Rule Sync Disabled"] = "Sinc reglas desact."
     GRM_L["Created By: {name}"] = "Creado por: {name}"    -- Macro rule tooltip
     GRM_L["{name}'s Kick Rule {num}"] = "Regla expulsión {num} de {name}"
     GRM_L["{name}'s Promote Rule {num}"] = "Regla de ascenso {num} de {name}"
@@ -1466,12 +1467,12 @@ GRML.SpanishMX = function()
     GRM_L["Kick Rule {num}"] = "Regla expuls. {num}"
     GRM_L["Sync: {name}"] = "Sinc: {name}"
     GRM_L["Macro Rules Sync Result:"] = "Resultado sinc reglas macro:"
-    GRM_L["Kick Rules Added: {num}"] = true
+    GRM_L["Kick Rules Added: {num}"] = "Reglas exp. añadidas: {num}"
     GRM_L["Kick Rules Removed: {num}"] = "Reglas expuls. eliminadas: {num}"
     GRM_L["Promote Rules Added: {num}"] = "Reglas de ascenso añadidas: {num}"
     GRM_L["Promote Rules Removed: {num}"] = "Reglas de ascenso eliminadas: {num}"
     GRM_L["Demote Rules Added: {num}"] = "Reglas degrad. añadidas: {num}"
-    GRM_L["Demote Rules Removed: {num}"] = true
+    GRM_L["Demote Rules Removed: {num}"] = "Reglas de degradación eliminadas: {num}"
     GRM_L["Macro Rule Sync:"] = "Sinc. reglas macro:"
     GRM_L["Kick Rule \"{name}\" Removed by {name2}"] = "Regla de expulsión \"{name}\" eliminada por {name2}"
     GRM_L["Promote Rule \"{name}\" Removed by {name2}"] = "Regla de ascenso \"{name}\" eliminada por {name2}"
@@ -1482,7 +1483,7 @@ GRML.SpanishMX = function()
 
     -- Additonal slash command
     GRM_L["dead"] = "muert"    -- slash command for checking dead names
-    GRM_L["deadnames"] = true    -- slash command for checking dead names
+    GRM_L["deadnames"] = "muertos"    -- slash command for checking dead names
     GRM_L["TabName"] = "Pestaña"
     GRM_L["Add unique player GUID to chat window to copy"] = "Añade el GUID único del jugador al chat para copiar"
     GRM_L["Achievement Announce"] = ACHIEVEMENT
@@ -1497,7 +1498,7 @@ GRML.SpanishMX = function()
 
     -- R1.944
     GRM_L["Promote Player if in Guild for"] = "Ascender jugador si lleva en la hermandad"
-    GRM_L["Time in Guild: {name}"] = true
+    GRM_L["Time in Guild: {name}"] = "Tiempo en herm.: {name}"
     GRM_L["Time in Guild:"] = "Tiempo herm.:"
     GRM_L["Notify if a member for at least {num} {name}"] = "Notificar si es miembro por al menos {num} {name}"
     GRM_L["Player has been a member for more than {num} Day"] = "El jugador ha sido miembro por más de {num} día"
@@ -1611,12 +1612,12 @@ GRML.SpanishMX = function()
     GRM_L["GRM Custom Guild Roster"] = "Lista de hermandad GRM"
     GRM_L["Unable to Promote players at this rank"] = "No se puede ascender jugadores en este rango"
     GRM_L["Unable to Demote players at this rank"] = "No se puede degradar jugadores en este rango"
-    GRM_L["No Rank Permission to Kick"] = true;
+    GRM_L["No Rank Permission to Kick"] = "Sin permiso de rango para expulsar";
     GRM_L["No Rank Permission to Demote"] = "Sin permiso de rango para degradar";
     GRM_L["No Rank Permission to Promote"] = "Sin permiso de rango para ascender";
     GRM_L["Promote Player to:"] = "Ascender jugador a:"
-    GRM_L["Demote Player to:"] = true
-    GRM_L["Lvl"] = true
+    GRM_L["Demote Player to:"] = "Degradar jugador a:"
+    GRM_L["Lvl"] = "Niv"
     GRM_L["Opens Custom Guild Roster Window"] = "Abre la ventana personalizada de la lista de hermandad"
     GRM_L["{custom1} to Open"] = "{custom1} para abrir";
     GRM_L["{custom1} to Promote, Demote, or Kick"] = "{custom1} para ascender, degradar o expulsar"
@@ -1809,7 +1810,7 @@ GRML.SpanishMX = function()
     GRM_L["Acknowledge"] = "Entendido"
     GRM_L["Unfortunately, {name} was not able to be identified. You must be grouped or targeting the player to obtain server identification details."] = "Desafortunadamente, no se pudo identificar a {name}. Debes estar en grupo o seleccionar al jugador para obtener los detalles de identificación del servidor."
     GRM_L["Enable All"] = "Activar todo"
-    GRM_L["Disable All"] = true
+    GRM_L["Disable All"] = "Desact. todo"
 
     --R1.9914
     -- PROFESSION TRACKING DETAILS
@@ -1866,7 +1867,7 @@ GRML.SpanishMX = function()
     GRM_L["{num} players are ready to shift ranks by higher ranked alt {name}"] = "{num} jugadores están listos para cambiar de rango por el alter de mayor rango {name}"
 
     -- R1.99152
-    GRM_L["Unable to kick these alts:"] = true
+    GRM_L["Unable to kick these alts:"] = "No se puede expulsar a estos alters:"
 
     -- R1.99161
     GRM_L["One Time Notice"] = "Aviso único";
@@ -2027,7 +2028,7 @@ GRML.SpanishMX = function()
     GRM_L["You must be in a guild to view the Guild Macro Tool!"] = "¡Debes estar en una hermandad para ver la herramienta de macros de hermandad!"
 
     -- R1.99389
-    GRM_L["Analyzing Guild Event Log..."] = true
+    GRM_L["Analyzing Guild Event Log..."] = "Analizando el registro de eventos..."
     GRM_L["Relevant Log Entries Added: {num}"] = "Entradas relevantes añadidas: {num}"
 
     -- R1.9942
@@ -2141,7 +2142,7 @@ GRML.SpanishMX = function()
     GRM_L["Addons Restrcited in current state. Functionality Limited. GRM initialization will continue soon."] = "Addons restringidos en el estado actual. Funcionalidad limitada. La inicialización de GRM continuará pronto."
 
     -- 1.9954
-    GRM_L["Guild Statistics"] = true
+    GRM_L["Guild Statistics"] = "Estadísticas de herm."
     GRM_L["No Nickname"] = "Sin apodo"
     GRM_L["Include Nicknames as Incomplete"] = "Incluir apodos como incompletos"
     GRM_L["Guild Audit"] = "Auditoría"

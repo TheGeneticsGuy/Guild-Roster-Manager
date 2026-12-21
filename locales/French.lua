@@ -415,6 +415,7 @@ GRML.French = function()
     GRM_L["Shaman"] = "Chaman"
     GRM_L["Warlock"] = "Démoniste"
     GRM_L["Warrior"] = "Guerrier"
+    GRM_L["Evoker"] = "Évocateur"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1 mar"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year

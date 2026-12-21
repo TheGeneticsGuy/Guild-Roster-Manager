@@ -415,6 +415,7 @@ GRML.MandarinCN = function()
     GRM_L["Shaman"] = "萨满祭司"
     GRM_L["Warlock"] = "术士"
     GRM_L["Warrior"] = "战士"
+    GRM_L["Evoker"] = "唤魔师"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "3月1日"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year

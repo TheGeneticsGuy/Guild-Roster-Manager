@@ -415,6 +415,7 @@ GRML.German = function()
     GRM_L["Shaman"] = "Schamane"
     GRM_L["Warlock"] = "Hexenmeister"
     GRM_L["Warrior"] = "Krieger"
+    GRM_L["Evoker"] = "Rufer"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1. März"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year

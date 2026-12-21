@@ -132,8 +132,8 @@ GRML.Dutch = function()
     GRM_L["WARNING!"] = "LET OP!"    -- Context: WARNING - banned player rejoined the guild!
     GRM_L["{name} REJOINED the guild but was previously BANNED!"] = "{name} is TERUG in de gilde, maar was eerder VERBANNEN!"
     GRM_L["(Invited by: {name})"] = "(Uitgenodigd door: {name})"
-    GRM_L["Invited By: {name}"] = true
-    GRM_L["Date of Ban:"] = true
+    GRM_L["Invited By: {name}"] = "Uitgenodigd door: {name}"
+    GRM_L["Date of Ban:"] = "Verbandatum:"
     GRM_L["Date Originally Joined:"] = "Oorspronkelijk toegetreden:"
     GRM_L["Old Guild Rank:"] = "Oude gilderang:"
     GRM_L["Additional Notes:"] = "Extra notities:"
@@ -164,7 +164,7 @@ GRML.Dutch = function()
     GRM_L["EVENTS"] = "EVENTS"    -- Events tab
     GRM_L["{name}'s Anniversary!"] = "Jubileum van {name}!"
     GRM_L["{name}'s Birthday!"] = "Verjaardag van {name}!"
-    GRM_L["No Calendar Events to Add"] = true
+    GRM_L["No Calendar Events to Add"] = "Geen agenda-events om toe te voegen"
     GRM_L["Event Calendar Manager"] = "Event-agendabeheer"
     GRM_L["Event:"] = "Event:"
     GRM_L["Description:"] = "Beschrijving:"
@@ -176,7 +176,7 @@ GRML.Dutch = function()
     GRM_L["{name}'s event has already been added to the calendar!"] = "Het evenement van {name} is al toegevoegd aan de agenda!"
     GRM_L["Please wait {num} more seconds to Add Event to the Calendar!"] = "Wacht nog {num} seconden om het evenement toe te voegen!"
     GRM_L["{name}'s Event Removed From the Queue!"] = "Evenement van {name} verwijderd uit de wachtrij!"
-    GRM_L["Full Description:"] = true
+    GRM_L["Full Description:"] = "Volledige beschrijving:"
 
     -- BAN WINDOW
     GRM_L["BAN LIST"] = "BANLIJST"    -- Ban List Tab
@@ -192,7 +192,7 @@ GRML.Dutch = function()
     GRM_L["Ban Date"] = "Bandatum"
     GRM_L["No Players Have Been Banned from Your Guild"] = "Geen spelers zijn verbannen uit je gilde"
     GRM_L["Remove Ban"] = "Ban opheffen"
-    GRM_L["Add Player to Ban List"] = true
+    GRM_L["Add Player to Ban List"] = "Speler op banlijst zetten"
     GRM_L["Server:"] = "Server:"
     GRM_L["Class:"] = "Klasse:"
     GRM_L["Reason:"] = "Reden:"
@@ -354,7 +354,7 @@ GRML.Dutch = function()
     GRM_L["Yes!"] = "Ja!"
     GRM_L["Ban Player?"] = "Verbannen?"
     GRM_L["Ban the Player's {num} alts too?"] = "Ook de {num} alts van de speler verbannen?"    -- Plural number of alts
-    GRM_L["Ban the Player's {num} alt too?"] = true    -- Singular number of alts, just 1
+    GRM_L["Ban the Player's {num} alt too?"] = "Ook de {num} alt van de speler verbannen?"    -- Singular number of alts, just 1
     GRM_L["Please Click \"Yes\" to Ban the Player!"] = "Klik op \"Ja\" om de speler te verbannen!"
 
     -- Sync Messages
@@ -415,6 +415,7 @@ GRML.Dutch = function()
     GRM_L["Shaman"] = "Shaman"
     GRM_L["Warlock"] = "Warlock"
     GRM_L["Warrior"] = "Warrior"
+    GRM_L["Evoker"] = "Evoker"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1 mrt"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
@@ -494,7 +495,7 @@ GRML.Dutch = function()
     GRM_L["Player is Not Currently in a Guild"] = "Speler zit momenteel niet in een gilde"
     -- tooltips
     GRM_L["|CFFE6CC7FClick|r to open GRM"] = "|CFFE6CC7FKlik|r om GRM te openen"    -- Please maintain the color coding
-    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = true    -- for the Options slider tooltip
+    GRM_L["|CFFE6CC7FRight-Click|r to Reset to 100%"] = "|CFFE6CC7FRechtermuisknop|r om te resetten naar 100%"    -- for the Options slider tooltip
     GRM_L["|CFFE6CC7FRight-Click|r to Set Notification of Status Change"] = "|CFFE6CC7FRechterklik|r om melding voor statuswijziging in te stellen"
     -- tooltip end
     GRM_L["GRM"] = "GRM"
@@ -572,7 +573,7 @@ GRML.Dutch = function()
     GRM_L["You currently are at {num} non-Battletag friends. To fully take advantage of all of GRM features, please consider clearing some room."] = "Je hebt momenteel {num} niet-BattleTag-vrienden. Om alle GRM-functies volledig te benutten, overweeg om wat ruimte vrij te maken."
 
     -- Update 1.146
-    GRM_L["Really Clear line {num}?"] = true
+    GRM_L["Really Clear line {num}?"] = "Regel {num} echt wissen?"
     GRM_L["Font has been Reset to DEFAULT."] = "Lettertype is teruggezet naar STANDAARD."
     GRM_L["Font:"] = "Font:"
     GRM_L["Font Scale:"] = "Lettergrootte:"
@@ -596,7 +597,7 @@ GRML.Dutch = function()
     GRM_L["Reset"] = "Reset"
     GRM_L["|CFF00CCFFDefault Selection For All Players"] = "|CFF00CCFFStandaardselectie voor alle spelers"
     GRM_L["Click here to set Custom Notes"] = "Klik hier om eigen notities in te stellen"
-    GRM_L["|CFF00CCFFCustom Note Defaults:"] = true
+    GRM_L["|CFF00CCFFCustom Note Defaults:"] = "|CFF00CCFFAangepaste notitie-standaarden:"
     GRM_L["|CFFE6CC7FLeft-Click|r to re-enable custom note sync for all"] = "|CFFE6CC7FLinksklik|r om sync van eigen notities voor iedereen weer in te schakelen"
     GRM_L["{name} modified {name2}'s CUSTOM Note: \"{custom1}\" was Added"] = "{name} heeft de EIGEN notitie van {name2} gewijzigd: \"{custom1}\" is toegevoegd"
     GRM_L["{name} modified {name2}'s CUSTOM Note: \"{custom1}\" was Removed"] = "{name} heeft de EIGEN notitie van {name2} gewijzigd: \"{custom1}\" is verwijderd"
@@ -668,8 +669,8 @@ GRML.Dutch = function()
     GRM_L["|CFFE6CC7FClick|r to sort Join Dates by Oldest"] = "|CFFE6CC7FKlik|r om toetredingsdatums te sorteren op oudste"
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Newest"] = "|CFFE6CC7FKlik|r om promotiedatums te sorteren op nieuwste"
     GRM_L["|CFFE6CC7FClick|r to sort Promotion Dates by Oldest"] = "|CFFE6CC7FKlik|r om promotiedatums te sorteren op oudste"
-    GRM_L["|CFFE6CC7FClick|r to sort all Mains first"] = true
-    GRM_L["|CFFE6CC7FClick|r to sort all Alts first."] = true
+    GRM_L["|CFFE6CC7FClick|r to sort all Mains first"] = "|CFFE6CC7FKlik|r om alle Mains eerst te sorteren"
+    GRM_L["|CFFE6CC7FClick|r to sort all Alts first."] = "|CFFE6CC7FKlik|r om alle Alts eerst te sorteren."
     GRM_L["{name}'s Alts"] = "{name}'s Alts"    -- Like "Arkaan's Alts"
     GRM_L["GRM window will open when combat ends."] = "GRM-venster opent zodra het gevecht eindigt."
 
@@ -748,7 +749,7 @@ GRML.Dutch = function()
 
     -- R1.34
     GRM_L["Debugging Enabled"] = "Debugging ingeschakeld"
-    GRM_L["Debugging Disabled"] = true
+    GRM_L["Debugging Disabled"] = "Debuggen uitgeschakeld"
     GRM_L["{num} is not a valid day of the month! It must be a number between 1 and 31"] = "{num} is geen geldige dag van de maand! Het moet een getal tussen 1 en 31 zijn"
     GRM_L["{num} is not a valid index of the month of the year! It must be a number between 1 and 12"] = "{num} is geen geldige maand van het jaar! Het moet een getal tussen 1 en 12 zijn"
     GRM_L["The day cannot be {num}. It must be a number between 1 and 31"] = "De dag kan niet {num} zijn. Het moet een getal tussen 1 en 31 zijn"
@@ -758,7 +759,7 @@ GRML.Dutch = function()
 
     -- R1.35
     GRM_L["Your Guild Leader Has Set Join Dates to only be added to the {name}"] = "Je Gildeleider heeft ingesteld dat toetredingsdatums alleen worden toegevoegd aan de {name}"    -- The {name} will be the "Officer note" or "Public Note" or "Custom Note"  set, based on their settings...
-    GRM_L["Warning - Global Controls:"] = true
+    GRM_L["Warning - Global Controls:"] = "Waarschuwing - Globale bediening:"
     GRM_L["Sync Restrictions Globally Changed to {name} or Higher"] = "Syncbeperkingen globaal gewijzigd naar {name} of hoger"
     GRM_L["BAN Sync Restrictions Globally Changed to {name} or Higher"] = "VERBAN-syncbeperkingen globaal gewijzigd naar {name} of hoger"
     GRM_L["CUSTOM NOTE Sync Restrictions Globally Changed to {name} or Higher"] = "AANGEPASTE NOTITIE-syncbeperkingen globaal gewijzigd naar {name} of hoger"
@@ -856,7 +857,7 @@ GRML.Dutch = function()
 
     -- JD tool button actions and tooltips
     GRM_L["|CFFE6CC7FShift-Click|r Second Button to Select All In-Between"] = "|CFFE6CC7FShift-klik|r tweede knop om alles ertussen te selecteren"
-    GRM_L["|CFFE6CC7FClick|r to select player"] = true
+    GRM_L["|CFFE6CC7FClick|r to select player"] = "|CFFE6CC7FKlik|r om speler te selecteren"
     GRM_L["Only Show Players With Incomplete Status"] = "Toon alleen spelers met onvolledige status"
     GRM_L["{num} Join Dates Need Attention"] = "{num} toetredingsdatums vereisen aandacht"    -- In other words, "155 join dates need attention" as an example
     GRM_L["Do you really want to remove the join dates from notes other than the {name}?"] = "Weet je zeker dat je de toetredingsdatums wilt verwijderen uit andere notities dan {name}?"
@@ -1132,15 +1133,15 @@ GRML.Dutch = function()
 
     -- 1.85
     GRM_L["The note is too long. Only the first {num} characters will be set."] = "De notitie is te lang. Alleen de eerste {num} tekens worden ingesteld."
-    GRM_L["Apply Only to Selected Ranks"] = true
+    GRM_L["Apply Only to Selected Ranks"] = "Alleen toepassen op geselecteerde rangen"
     GRM_L["Unable to create hotkey macro. Player is currently in combat and action is restricted. It will auto-build once out of combat."] = "Kan sneltoets-macro niet maken. Speler is momenteel in gevecht en actie is beperkt. Deze wordt automatisch gemaakt zodra je uit gevecht bent."
     GRM_L["No player data found, recommend full removal."] = "Geen spelergegevens gevonden, volledige verwijdering aanbevolen."
     GRM_L["OR"] = "OF"    -- "Or" as in  This OR that  Use this button OR that button -- Advanced JD audit tool.
-    GRM_L["Use Promo Date"] = true
-    GRM_L["Use Join Date"] = true
+    GRM_L["Use Promo Date"] = "Promo-datum"
+    GRM_L["Use Join Date"] = "Toetreeddatum"
     GRM_L["Send to Promo Date"] = "Stuur naar promo-datum"
-    GRM_L["Send to Join Date"] = true
-    GRM_L["(Press Tab to Cycle)"] = true
+    GRM_L["Send to Join Date"] = "Stuur naar toetreeddatum"
+    GRM_L["(Press Tab to Cycle)"] = "(Druk op Tab om te wisselen)"
     GRM_L["(Press Enter to Select)"] = "(Druk op Enter om te kiezen)"
     GRM_L["Setting join date to destination index {num} is not valid. Value must be between 0 and 3. Setting to default of Officer Note."] = "Toetreeddatum instellen op doelindex {num} is niet geldig. Waarde moet tussen 0 en 3 liggen. Standaard ingesteld op Officiersnotitie."
     GRM_L["Join Dates Globally Changed to no longer be added to the note when a player joins the guild"] = "Toetreeddatums globaal gewijzigd: worden niet meer aan de notitie toegevoegd wanneer een speler lid wordt van de gilde"
@@ -1149,7 +1150,7 @@ GRML.Dutch = function()
     GRM_L["General Sync"] = "Algemene Sync"
     GRM_L["Ban Sync"] = "Ban Sync"
     GRM_L["Custom Sync"] = "Aangep. Sync"
-    GRM_L["Auto Join date"] = true
+    GRM_L["Auto Join date"] = "Auto toetreeddatum"
     GRM_L["Include Headers"] = "Incl. kopteksten";
     GRM_L["Join Header"] = "Toetree-kop";
     GRM_L["ReJoin Header"] = "Hertoetree-kop";
@@ -1182,8 +1183,8 @@ GRML.Dutch = function()
     GRM_L["Add Join Date to:"] = "Toetreedatum aan:"
 
     -- R1.87
-    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = true
-    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = true
+    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = "|CFFE6CC7FLinkermuisknop|r om regel uit te schakelen"
+    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = "|CFFE6CC7FLinkermuisknop|r om regel in te schakelen"
     GRM_L["Edit"] = "Bew."
     GRM_L["|CFFE6CC7FClick|r to Change the Rule Name"] = "|CFFE6CC7FKlik|r om de regelnaam te wijzigen"
     GRM_L["Apply to All Ranks"] = "Op alle rangen"
@@ -1297,7 +1298,7 @@ GRML.Dutch = function()
     GRM_L["Guild Rep higher than {name}"] = "Gilde-rep hoger dan {name}"
     GRM_L["Rep: {name} - {name2}"] = "Rep: {name} - {name2}"
     GRM_L["Custom Log Entry Message"] = "Eigen logbericht"
-    GRM_L["Press ENTER to Save"] = true
+    GRM_L["Press ENTER to Save"] = "Druk op ENTER om op te slaan"
     GRM_L["{name} matches {num} macro tool rules. Kick Recommended!"] = "{name} voldoet aan {num} macrotool-regels. Kick aanbevolen!"
     GRM_L["{name} matches {num} macro tool rule. Kick Recommended!"] = "{name} voldoet aan {num} macrotool-regel. Kick aanbevolen!"
     -- Classic Only
@@ -1466,11 +1467,11 @@ GRML.Dutch = function()
     GRM_L["Kick Rule {num}"] = "Kickregel {num}"
     GRM_L["Sync: {name}"] = "Sync: {name}"
     GRM_L["Macro Rules Sync Result:"] = "Macroregels syncresultaat:"
-    GRM_L["Kick Rules Added: {num}"] = true
+    GRM_L["Kick Rules Added: {num}"] = "Kickregels toegevoegd: {num}"
     GRM_L["Kick Rules Removed: {num}"] = "Kickregels verwijderd: {num}"
     GRM_L["Promote Rules Added: {num}"] = "Promotieregels toegevoegd: {num}"
     GRM_L["Promote Rules Removed: {num}"] = "Promotieregels verwijderd: {num}"
-    GRM_L["Demote Rules Added: {num}"] = true
+    GRM_L["Demote Rules Added: {num}"] = "Degradeerregels toegevoegd: {num}"
     GRM_L["Demote Rules Removed: {num}"] = "Degradatieregels verwijderd: {num}"
     GRM_L["Macro Rule Sync:"] = "Macro-regelsync.:"
     GRM_L["Kick Rule \"{name}\" Removed by {name2}"] = "Kickregel \"{name}\" verwijderd door {name2}"
@@ -1504,7 +1505,7 @@ GRML.Dutch = function()
     GRM_L["Player has been a member for more than {num} Days"] = "Speler is meer dan {num} dagen lid"
     GRM_L["Player has been a member for more than {num} Month"] = "Speler is meer dan {num} maand lid"
     GRM_L["Player has been a member for more than {num} Months"] = "Speler is meer dan {num} maanden lid"
-    GRM_L["Ignore Rule With Text Match"] = true
+    GRM_L["Ignore Rule With Text Match"] = "Negeer regel bij tekstovereenkomst"
     GRM_L["This only searches the officer note for the safe tag"] = "Dit zoekt alleen in de officiersnotitie naar de veilige tag"
     GRM_L["Examples of simple tags:"] = "Voorbeelden van simpele tags"
     GRM_L["Do Not Kick"] = "Niet kicken"
@@ -1535,7 +1536,7 @@ GRML.Dutch = function()
     GRM_L["{name} has rejoined their original alt group."] = "{name} is weer lid van de oorspronkelijke alt-groep."
 
     --R1.96
-    GRM_L["Not Currentlly Syncing"] = true;
+    GRM_L["Not Currentlly Syncing"] = "Momenteel niet aan het syncen";
     GRM_L["Sync with {name} Successful"] = "Sync met {name} geslaagd"
     GRM_L["Sync failed at this point:"] = "Sync mislukt op dit punt:"
     GRM_L["Sync with {name} next."] = "Sync volgende: {name}"
@@ -1618,7 +1619,7 @@ GRML.Dutch = function()
     GRM_L["Demote Player to:"] = "Degradeer speler naar:"
     GRM_L["Lvl"] = "Lvl"
     GRM_L["Opens Custom Guild Roster Window"] = "Opent aangepast ledenlijstvenster"
-    GRM_L["{custom1} to Open"] = true;
+    GRM_L["{custom1} to Open"] = "{custom1} om te openen";
     GRM_L["{custom1} to Promote, Demote, or Kick"] = "{custom1} om te promoveren, degraderen of kicken"
     GRM_L["Whisper"] = "Fluister"
     GRM_L["{custom1} to Whisper"] = "{custom1} om te fluisteren"
@@ -1627,7 +1628,7 @@ GRML.Dutch = function()
     GRM_L["{name}'s Settings"] = "Instellingen van {name}"
     GRM_L["Reserved for GRM Macro Tool Usage. Please do not delete."] = "Gereserveerd voor GRM Macro Tool. Niet verwijderen."
     GRM_L["Verify Promotion Dates"] = "Promotiedatums verifiëren"
-    GRM_L["Verify Join Dates"] = true
+    GRM_L["Verify Join Dates"] = "Toetreeddata verifiëren"
     GRM_L["Number of Unverified Promotion Dates: {num}"] = "Aantal ongeverifieerde promotiedatums: {num}"
     GRM_L["Number of Unverified Join Dates: {num}"] = "Aantal ongeverifieerde lidmaatschapsdatums: {num}"
     GRM_L["Verify Only if Within Number of Days:"] = "Alleen verifiëren binnen aantal dagen:"
@@ -1652,7 +1653,7 @@ GRML.Dutch = function()
 
     -- R1.982
     GRM_L["Announce Member Join Date Anniversaries."] = "Kondig gilde-jubilea van leden aan."
-    GRM_L["Announce Player Birthdates."] = true
+    GRM_L["Announce Player Birthdates."] = "Kondig verjaardagen van spelers aan."
     GRM_L["Anniversaries, Birthdays, and Other Events can be viewed."] = "Jubilea, verjaardagen en andere evenementen kunnen worden bekeken."
     GRM_L["Please confirm the removal of {num} events."] = "Bevestig het verwijderen van {num} evenementen."
     GRM_L["Show Offline Members"] = "Offline leden tonen"
@@ -1678,25 +1679,25 @@ GRML.Dutch = function()
     GRM_L["Special Rules that don't fit nicely into the other categories."] = "Speciale regels die niet goed in de andere categorieën passen."
     GRM_L["Special"] = "Speciaal"    -- Macro Tool tab "Special"
     GRM_L["Special Rules Not Available at Current Rank"] = "Speciale regels niet beschikbaar op huidige rang"
-    GRM_L["Add Special Rule"] = true
+    GRM_L["Add Special Rule"] = "Speciale regel toevoegen"
     GRM_L["The \"Special\" rules bypass any safe and ignore restrictions."] = "De \"Speciale\" regels omzeilen alle veiligheids- en negeerbeperkingen."
     GRM_L["Unable to promote or demote players within the guild at current rank."] = "Kan spelers in het gilde niet promoveren of degraderen op huidige rang."
     GRM_L["Special Rule Match:"] = "Speciale regel match:"
 
     -- R1.984
-    GRM_L["Edit Hot Key"] = true
+    GRM_L["Edit Hot Key"] = "Sneltoets bewerken"
     GRM_L["Clear"] = "Wissen"
-    GRM_L["Start Building Your Hot Key"] = true
+    GRM_L["Start Building Your Hot Key"] = "Begin met het maken van je sneltoets"
     GRM_L["Control"] = "Control"
     GRM_L["Shift"] = "Shift"
-    GRM_L["Confirm New Hot Key?"] = true
+    GRM_L["Confirm New Hot Key?"] = "Nieuwe sneltoets bevestigen?"
     GRM_L["Please Build Your Hot Key First"] = "Maak eerst je sneltoets"
     GRM_L["Control key is already added."] = "Control-toets is al toegevoegd."
     GRM_L["Shift key is already added."] = "Shift-toets is al toegevoegd."
     GRM_L["Please add only 1 character"] = "Voeg slechts 1 teken toe"
     GRM_L["Hot Key is the Same"] = "Sneltoets is hetzelfde"
-    GRM_L["Please add final key"] = true
-    GRM_L["Final Key"] = true
+    GRM_L["Please add final key"] = "Voeg de laatste toets toe"
+    GRM_L["Final Key"] = "Laatste toets"
     GRM_L["WARNING! Keybind is already in use for \"{name}\"."] = "WAARSCHUWING! Toetsbinding is al in gebruik voor \"{name}\"."
 
     -- R1.986
@@ -1713,7 +1714,7 @@ GRML.Dutch = function()
     GRM_L["Your rank does not have permission to remove the tag."] = "Je rang heeft geen toestemming om de tag te verwijderen."
     GRM_L["R.I.P. - {custom1}"] = "R.I.P. - {custom1}"    -- "R.I.P. - 15/09/2023"
     GRM_L["Dead"] = "Dood"
-    GRM_L["Total Deaths Recorded: {num}"] = true
+    GRM_L["Total Deaths Recorded: {num}"] = "Totaal geregistreerde doden: {num}"
     GRM_L["Time of Death"] = "Tijd van dood"
     GRM_L["Sort Deaths:"] = "Sorteer doden:"
     GRM_L["*Max Export is 500 Recorded Deaths at a Time"] = "*Max. export is 500 geregistreerde doden tegelijk"
@@ -1828,7 +1829,7 @@ GRML.Dutch = function()
     GRM_L["Classic Era, HC, and SOD"] = "Classic Era, HC en SOD"    -- Classic Era, Hardcore, and Season of Discovery is the acronymns
     GRM_L["Classic Professions"] = "Classic Beroepen"
     GRM_L["Auto Set and Update Profession Details to Player Notes"] = "Beroepsgegevens automatisch instellen en bijwerken in spelersnotities"
-    GRM_L["Display Settings"] = true
+    GRM_L["Display Settings"] = "Weergave-instellingen"
     GRM_L["Format (If same rank):"] = "Formaat (bij gelijke rang):"
     GRM_L["Details will only be added to the note if space is available."] = "Details worden alleen aan de notitie toegevoegd als er ruimte is."
     GRM_L["Profession Update Report"] = "Beroepen Update Rapport"
@@ -1855,7 +1856,7 @@ GRML.Dutch = function()
     GRM_L["{custom1} Entry to Open Player Window"] = "{custom1} Invoer om Spelervenster te openen"
 
     -- R1.99142
-    GRM_L["On higher ranked alt"] = true
+    GRM_L["On higher ranked alt"] = "Op hoger gerangschikte alt"
     GRM_L["{num} player can be kicked by higher ranked alt {name}"] = "{num} speler kan gekickt worden door hogere alt {name}"
     GRM_L["{num} players can be kicked by higher ranked alt {name}"] = "{num} spelers kunnen gekickt worden door hogere alt {name}"
     GRM_L["{num} player can be promoted by higher ranked alt {name}"] = "{num} speler kan gepromoveerd worden door hogere alt {name}"
@@ -1903,8 +1904,8 @@ GRML.Dutch = function()
     GRM_L["\"{name}\" Custom Chat Window for GRM appears to be missing."] = "Aangepast chatvenster \"{name}\" voor GRM lijkt te ontbreken."
     GRM_L["The following Custom Chat Windows for GRM appear to be missing:"] = "De volgende aangepaste chatvensters voor GRM lijken te ontbreken:"
     GRM_L["Would you like to recreate these chat windows for messages unique to the GRM addon?"] = "Wil je deze chatvensters opnieuw aanmaken voor berichten die uniek zijn voor de GRM-addon?"
-    GRM_L["Add Channel"] = true
-    GRM_L["Add Channels"] = true
+    GRM_L["Add Channel"] = "Kanaal toevoegen"
+    GRM_L["Add Channels"] = "Kanalen toevoegen"
     GRM_L["Set to {name}"] = "Zet op {name}"    -- Referencing the default chat channel "Set to General"
     GRM_L["Keep Only {name}"] = "Behoud alleen {name}"
     GRM_L["GRM will now send all messages to the default \"{name}\" channel"] = "GRM stuurt nu alle berichten naar het standaard \"{name}\"-kanaal"
@@ -1923,14 +1924,14 @@ GRML.Dutch = function()
     GRM_L["GRM will append the message to existing note if room."] = "GRM voegt het bericht toe aan de bestaande notitie als er ruimte is."
     GRM_L["However, if there is not enough room, the message will not be added."] = "Als er echter niet genoeg ruimte is, wordt het bericht niet toegevoegd."
     GRM_L["Enable to forcibly overwrite existing note when not enough room for both."] = "Schakel in om de bestaande notitie geforceerd te overschrijven als er niet genoeg ruimte is voor beide."
-    GRM_L["Force Overwrite"] = true
+    GRM_L["Force Overwrite"] = "Overschrijven"
     GRM_L["{rank}"] = "{rang}"
     GRM_L["Add the bracket \'{rank}\' anywhere in message to insert former rank."] = "Voeg '{rang}' ergens in het bericht toe om de vorige rang in te voegen."
     GRM_L["Ex: - Rank: {rank}"] = "Vb: - Rang: {rang}"
     GRM_L["Max Length: {num} letters, including rank name"] = "Max. lengte: {num} tekens, inclusief rangnaam"
 
     -- 1.9931
-    GRM_L["Warning!"] = true
+    GRM_L["Warning!"] = "Waarschuwing!"
     GRM_L["Your guild Log has {num} entries. Warcraft addons are limited in how much data can be stored. GRM provides this warning as a cushion to help ensure this is never broken as it would result in a catastrophic overflow error that will potentially destroy the GRM save file."] = "Je gilde-Log heeft {num} vermeldingen. Warcraft-addons hebben een limiet aan hoeveel gegevens er opgeslagen kunnen worden. GRM geeft deze waarschuwing als buffer om te voorkomen dat dit ooit wordt overschreden, aangezien dat een catastrofale overflow-fout veroorzaakt die het GRM-opslagbestand mogelijk vernietigt."
     GRM_L["You are currently storing {num} log entries across {custom1} guilds, taking up approximately {custom2}% of the addon's storage capacity."] = "Je slaat momenteel {num} logvermeldingen op over {custom1} gildes, wat ongeveer {custom2}% van de opslagcapaciteit van de addon inneemt."
     GRM_L["You are currently storing {num} log entries in your guild, taking up approximately {custom1}% of the addon's storage capacity."] = "Je slaat momenteel {num} logvermeldingen op in je gilde, wat ongeveer {custom1}% van de opslagcapaciteit van de addon inneemt."
@@ -2027,7 +2028,7 @@ GRML.Dutch = function()
     GRM_L["You must be in a guild to view the Guild Macro Tool!"] = "Je moet in een gilde zitten om de Gildemacro-tool te bekijken!"
 
     -- R1.99389
-    GRM_L["Analyzing Guild Event Log..."] = true
+    GRM_L["Analyzing Guild Event Log..."] = "Gildegebeurtenislog analyseren..."
     GRM_L["Relevant Log Entries Added: {num}"] = "Relevante logvermeldingen toegevoegd: {num}"
 
     -- R1.9942

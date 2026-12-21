@@ -415,6 +415,7 @@ GRML.English = function()
     GRM_L["Shaman"] = true
     GRM_L["Warlock"] = true
     GRM_L["Warrior"] = true
+    GRM_L["Evoker"] = true
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = true                           -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
@@ -2056,9 +2057,7 @@ GRML.English = function()
     GRM_L["A shared nickname ({name}) has been set to {name2}'s alt group."] = true
     GRM_L["A nickname ({name}) has been set to {name2}"] = true
     GRM_L["{name} has removed the shared nickname from {name2}'s alt group."] = true
-    GRM_L["{name} has removed {name2}'s nickname."] = true
     GRM_L["Invalid Character: \"|\" is not allowed when making a nickname."] = true
-    GRM_L["Nicknames cannot contain special symbols like \'{name}\'"] = true
 
     -- Patching update
     GRM_L["The GRM update process has stalled due to a Lua error. Please report this bug to addon author on Discord!"] = true
@@ -2162,8 +2161,6 @@ GRML.English = function()
     GRM_L["Press Ctrl+C to Copy Guild Statistics"] = true
     GRM_L["Highlight All"] = true
     GRM_L["Close"] = true
-    GRM_L["All"] = true
-    GRM_L["Days"] = true
     GRM_L["No report modules selected. Check one or more boxes on the left sidebar."] = true
 
     -- Guild Statistics: Sidebar Checkbox Labels & Section Headers

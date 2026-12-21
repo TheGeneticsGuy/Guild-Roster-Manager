@@ -415,6 +415,7 @@ GRML.Italian = function()
     GRM_L["Shaman"] = "Sciamano"
     GRM_L["Warlock"] = "Stregone"
     GRM_L["Warrior"] = "Guerriero"
+    GRM_L["Evoker"] = "Evoc."
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1 Mar"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
@@ -1095,10 +1096,10 @@ GRML.Italian = function()
     GRM_L["Choose thoughtfully"] = "Scegli con cura"
     GRM_L["{name}'s note has been updated!"] = "La nota di {name} è stata aggiornata!"
     GRM_L["Locked. Press ESC"] = "Bloccato. Premi ESC"    -- Mouseover Locked text in top right.
-    GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = true
+    GRM_L["|CFFE6CC7FClick|r to Select for Removal"] = "|CFFE6CC7FClic|r per selezionare per la rimozione"
     GRM_L["Feel free to recommend a delimiter you wish to use to the author"] = "Sentiti libero di consigliare all'autore un delimitatore che vorresti usare"
     GRM_L["Export Tool"] = "Strumento esp."
-    GRM_L["Opens the Data Export Tool"] = true
+    GRM_L["Opens the Data Export Tool"] = "Apre lo strumento di esportazione dati"
     GRM_L["Opens the Advanced Macro Tool"] = "Apre lo strumento macro avanzato"
 
     -- 1.78
@@ -1182,8 +1183,8 @@ GRML.Italian = function()
     GRM_L["Add Join Date to:"] = "Aggiungi la data di entrata a:"
 
     -- R1.87
-    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = true
-    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = true
+    GRM_L["|CFFE6CC7FLeft-Click|r to Disable Rule"] = "|CFFE6CC7FClic Sx|r per disattivare la regola"
+    GRM_L["|CFFE6CC7FLeft-Click|r to Enable Rule"] = "|CFFE6CC7FClic Sx|r per attivare la regola"
     GRM_L["Edit"] = "Mod."
     GRM_L["|CFFE6CC7FClick|r to Change the Rule Name"] = "|CFFE6CC7FClick|r per cambiare il nome della regola"
     GRM_L["Apply to All Ranks"] = "Applica a tutti i gradi"
@@ -1452,7 +1453,7 @@ GRML.Italian = function()
     GRM_L["Ignore"] = "Ignora"
     GRM_L["Dead Account"] = "Account inatt."
     GRM_L["Kicking {name}'s alts"] = "Espulsione alt di {name}"
-    GRM_L["Kicking Banned Player"] = true
+    GRM_L["Kicking Banned Player"] = "Espulsione giocatore bann."
 
     GRM_L["Open any GRM window: {name}, {name2}, {custom1}, etc."] = "Apri una finestra GRM: {name}, {name2}, {custom1}, ecc."
     GRM_L["Does a one-time check for dead accounts"] = "Esegue un controllo singolo per account inattivi"
@@ -1460,7 +1461,7 @@ GRML.Italian = function()
     GRM_L["Rule Sync Enabled"] = "Sinc regole attiva"
     GRM_L["Rule Sync Disabled"] = "Sinc regole disattiva"
     GRM_L["Created By: {name}"] = "Creata da: {name}"    -- Macro rule tooltip
-    GRM_L["{name}'s Kick Rule {num}"] = true
+    GRM_L["{name}'s Kick Rule {num}"] = "Regola espulsione {num} di {name}"
     GRM_L["{name}'s Promote Rule {num}"] = "Regola promozione {num} di {name}"
     GRM_L["{name}'s Demote Rule {num}"] = "Regola degrado {num} di {name}"
     GRM_L["Kick Rule {num}"] = "Regola esp. {num}"
@@ -1504,7 +1505,7 @@ GRML.Italian = function()
     GRM_L["Player has been a member for more than {num} Days"] = "Il giocatore è membro da più di {num} Giorni"
     GRM_L["Player has been a member for more than {num} Month"] = "Il giocatore è membro da più di {num} Mese"
     GRM_L["Player has been a member for more than {num} Months"] = "Il giocatore è membro da più di {num} Mesi"
-    GRM_L["Ignore Rule With Text Match"] = true
+    GRM_L["Ignore Rule With Text Match"] = "Ignora regola con testo corrispondente"
     GRM_L["This only searches the officer note for the safe tag"] = "Cerca solo nella nota ufficiale il tag sicuro"
     GRM_L["Examples of simple tags:"] = "Esempi di tag semplici:"
     GRM_L["Do Not Kick"] = "Non espellere"
@@ -1539,7 +1540,7 @@ GRML.Italian = function()
     GRM_L["Sync with {name} Successful"] = "Sync con {name} riuscita"
     GRM_L["Sync failed at this point:"] = "Sync fallita a questo punto:"
     GRM_L["Sync with {name} next."] = "Prossima sync con {name}."
-    GRM_L["Sync is Currently Disabled"] = true
+    GRM_L["Sync is Currently Disabled"] = "La sinc. è attualmente disattivata"
     GRM_L["Sync has failed..."] = "Sync fallita..."
     GRM_L["Start Sync"] = "Avvia Sync"
     GRM_L["Initializing Sync"] = "Avvio Sync..."
@@ -1573,7 +1574,7 @@ GRML.Italian = function()
     GRM_L["Transfer Data"] = "Trasferisci Dati"
     GRM_L["Please confirm that \"{name}\" has transferred. Clicking YES will import all guild data."] = "Conferma che \"{name}\" si è trasferito. Cliccando SÌ importerai tutti i dati della gilda."
     GRM_L["Set Restore Point"] = "Imposta ripristino"
-    GRM_L["Guild Transfer Tool"] = true
+    GRM_L["Guild Transfer Tool"] = "Strumento trasf. gilda"
     GRM_L["Transfer Tool Guide"] = "Guida Trasferimento"
     GRM_L["Step-by-Step guide on how to use transfer tool"] = "Guida passo-passo su come usare lo strumento di trasferimento"
     GRM_L["Step {num}:"] = "Passo {num}:"    -- Step 1: , Step 2: etc...
@@ -1692,7 +1693,7 @@ GRML.Italian = function()
     GRM_L["Confirm New Hot Key?"] = "Confermi nuovo tasto?"
     GRM_L["Please Build Your Hot Key First"] = "Crea prima il tuo tasto rapido"
     GRM_L["Control key is already added."] = "Il tasto Ctrl è già stato aggiunto."
-    GRM_L["Shift key is already added."] = true
+    GRM_L["Shift key is already added."] = "Il tasto Maiusc è già stato aggiunto."
     GRM_L["Please add only 1 character"] = "Aggiungi solo 1 carattere"
     GRM_L["Hot Key is the Same"] = "Tasto rapido uguale"
     GRM_L["Please add final key"] = "Aggiungi tasto finale"
@@ -1960,7 +1961,7 @@ GRML.Italian = function()
     GRM_L["Limit must be at least 1 or greater."] = "Il limite deve essere almeno 1."
     GRM_L["The web app can extract your GRM logs to Text, CSV, or JSON"] = "La web app può estrarre i log di GRM in Testo, CSV o JSON"
     GRM_L["Alt Group Limit Audit"] = "Verifica limite gruppi Alt"
-    GRM_L["None Found"] = true
+    GRM_L["None Found"] = "Nessuno"
     GRM_L["altlimit"] = "limitealt"    -- Slash command for alt group limit audit (original Eng always works, so feel free to change)
 
     -- 1.99346
@@ -2027,7 +2028,7 @@ GRML.Italian = function()
     GRM_L["You must be in a guild to view the Guild Macro Tool!"] = "Devi essere in una gilda per visualizzare lo strumento macro di gilda!"
 
     -- R1.99389
-    GRM_L["Analyzing Guild Event Log..."] = true
+    GRM_L["Analyzing Guild Event Log..."] = "Analisi registro eventi di gilda..."
     GRM_L["Relevant Log Entries Added: {num}"] = "Voci di registro rilevanti aggiunte: {num}"
 
     -- R1.9942

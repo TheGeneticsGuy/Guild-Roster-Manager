@@ -415,6 +415,7 @@ GRML.Korean = function()
     GRM_L["Shaman"] = "주술사"
     GRM_L["Warlock"] = "흑마법사"
     GRM_L["Warrior"] = "전사"
+    GRM_L["Evoker"] = "기원사"
 
     -- TIME AND DATES
     GRM_L["1 Mar"] = "1 삼월"    -- This date is used in a specific circumstance. If someone's anniversary/bday landed on a leap year (Feb 29th), it defaults to the 1st of March on non-leap year
