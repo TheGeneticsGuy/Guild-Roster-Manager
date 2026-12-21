@@ -216,7 +216,7 @@ GRML.Korean = function()
     GRM_L["Outdated Version"] = "구버전"
     GRM_L["You Need Updated Version"] = "업데이트된 버전이 필요합니다"
     GRM_L["Player Sync Disabled"] = "플레이어 동기화 비활성화됨"
-    GRM_L["No Guildie Online With Addon."] = true
+    GRM_L["No Guildie Online With Addon."] = "애드온을 사용 중인 온라인 길드원이 없습니다."
     GRM_L["ONE Person is Online. Recommend It!"] = "1명이 온라인 상태입니다. 추천해보세요!"
     GRM_L["{num} others are Online! Recommend It!"] = "{num}명이 온라인 상태입니다! 추천해보세요!"
     GRM_L["GRM Sync Info"] = "GRM 동기화 정보"
@@ -251,7 +251,7 @@ GRML.Korean = function()
     GRM_L["Reactivating SCAN for Guild Member Changes..."] = "길드원 변경 사항 스캔을 다시 활성화하는 중..."
     GRM_L["Deactivating SCAN of Guild Member Changes..."] = "길드원 변경 사항 스캔을 비활성화하는 중..."
     GRM_L["Please choose a scan interval {num} seconds or higher!"] = "스캔 간격을 {num}초 이상으로 선택하세요!"
-    GRM_L["{num} is too Low!"] = true
+    GRM_L["{num} is too Low!"] = "{num}은(는) 너무 낮습니다!"
     GRM_L["The Current Lvl Cap is {num}."] = "현재 최대 레벨은 {num}입니다."
     GRM_L["Kick Inactive Player Reminder at"] = "비활성 플레이어 추방 알림 기간:"    -- Context: "Kick Inactive Player Reminder at X Months" - Again, allignment will need to be adjusted for options UI, so please post
     GRM_L["Please choose a month between 1 and 999"] = "1에서 999 사이의 개월 수를 선택하세요"
@@ -354,7 +354,7 @@ GRML.Korean = function()
     GRM_L["Yes!"] = "예!"
     GRM_L["Ban Player?"] = "플레이어 차단?"
     GRM_L["Ban the Player's {num} alts too?"] = "이 플레이어의 부캐 {num}개도 함께 차단하시겠습니까?"    -- Plural number of alts
-    GRM_L["Ban the Player's {num} alt too?"] = true    -- Singular number of alts, just 1
+    GRM_L["Ban the Player's {num} alt too?"] = "이 플레이어의 부캐 {num}개도 함께 차단하시겠습니까?"    -- Singular number of alts, just 1
     GRM_L["Please Click \"Yes\" to Ban the Player!"] = "플레이어를 차단하려면 \"예\"를 클릭하세요!"
 
     -- Sync Messages
@@ -572,7 +572,7 @@ GRML.Korean = function()
     GRM_L["You currently are at {num} non-Battletag friends. To fully take advantage of all of GRM features, please consider clearing some room."] = "현재 일반 친구가 {num}명 있습니다. GRM의 모든 기능을 활용하려면 공간을 조금 확보해 주세요."
 
     -- Update 1.146
-    GRM_L["Really Clear line {num}?"] = true
+    GRM_L["Really Clear line {num}?"] = "정말 {num}번 줄을 삭제하시겠습니까?"
     GRM_L["Font has been Reset to DEFAULT."] = "글꼴이 기본값으로 초기화되었습니다."
     GRM_L["Font:"] = "글꼴:"
     GRM_L["Font Scale:"] = "글꼴 크기:"
@@ -1348,7 +1348,7 @@ GRML.Korean = function()
     GRM_L["Players to Promote:"] = "진급할 플레이어:"
     GRM_L["Players to Demote:"] = "강등할 플레이어:"
 
-    GRM_L["Hello {custom1}"] = true
+    GRM_L["Hello {custom1}"] = "안녕하세요 {custom1}님"
 
     -- Consideration for plural/singular
     GRM_L["Player has been at rank for more than {num} Day"] = "플레이어가 해당 등급에 {num}일 이상 머무름"

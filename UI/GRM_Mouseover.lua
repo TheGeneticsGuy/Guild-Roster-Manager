@@ -152,7 +152,7 @@ local function ConfigureRightClickPlayerNameWindow()
     
     if not GRM_G.selectedName[3] then
         table.insert(buttons, { text = GRM.L("Set as Main"), onClick = function()
-            if GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
+            if GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
                 GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:Hide()
             end
             GRM_UI.SetAltAsMainDropDownMenuLogic(GRM_G.selectedName)
@@ -160,7 +160,7 @@ local function ConfigureRightClickPlayerNameWindow()
         end})
     else
         table.insert(buttons, { text = GRM.L("Set as Alt"), onClick = function()
-            if GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
+            if GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:IsVisible() then
                 GRM_UI.GRM_AuditWindow.GRM_AuditWindowDropDownFrame:Hide()
             end
             GRM_UI.DemoteMainToAltDropDownMenuLogic(GRM_G.selectedName)

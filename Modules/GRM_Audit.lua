@@ -515,6 +515,182 @@ GRM.GetAllGuildiesInPromoDateOrder = function(fullNameNeeded, newFirst)
     return result, isComplete;
 end
 
+-- Method:          SetAllIncompleteJoinUnknown()
+-- What it Does:    Sets the join date of every player in the guild who does not have it yet set as "unknown"
+-- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all to set as unknown...
+local function SetAllIncompleteJoinUnknown()
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
+        GRM.L("All Complete")) then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer >= 2 then
+
+            if GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:GetText() ==
+                GRM.L("Set Incomplete to Unknown") then
+                -- Ok, let's go through ALL guildies and clear it!
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        -- if not "unknown" already, and if it doesn't have an established join date
+                        if not player.joinDateUnknown and #player.joinDateHist[1][4] == 1 then
+                            GRM_UI.ClearJoinDateHistory(player.name, true);
+                            GRM_UI.DateSubmitCancelResetLogic(true, "join", true, player.name);
+                        elseif GRM_UI.GRM_Mouseover:IsVisible() and GRM_G.currentName == player.name then
+                            GRM_G.pause = false;
+                            GRM_UI.ClearAllFrames(true);
+                            GRM_UI.PopulateMemberDetails(player.name);
+                            GRM_UI.GRM_Mouseover:Show();
+                            if GRM_UI.MemberDetailFrame and GRM_UI.MemberDetailFrame:IsVisible() then
+                                GRM_UI.MemberDetailFrame:Hide();
+                            end
+                            GRM_G.pause = true;
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
+                    GRM.L("Clear All Unknown"));
+            else
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        -- if not "unknown" already, and if it doesn't have an established join date
+                        if player.joinDateUnknown then
+                            GRM_UI.ClearJoinDateHistory(player.name, false);
+                            GRM_UI.DateSubmitCancelResetLogic(false, "join", true, player.name);
+                        elseif GRM_UI.GRM_Mouseover:IsVisible() and GRM_G.currentName == player.name then
+                            GRM_G.pause = false;
+                            GRM_UI.ClearAllFrames(true);
+                            GRM_UI.PopulateMemberDetails(player.name);
+                            GRM_UI.GRM_Mouseover:Show();
+                            if GRM_UI.MemberDetailFrame and GRM_UI.MemberDetailFrame:IsVisible() then
+                                GRM_UI.MemberDetailFrame:Hide();
+                            end
+                            GRM_G.pause = true;
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetText(
+                    GRM.L("Set Incomplete to Unknown"));
+            end
+            GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
+            GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer = time();
+        else
+            GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetJoinUnkownButton.timer))));
+        end
+    end
+end
+
+-- Method:          SetAllIncompletePromoUnknown()
+-- What it Does:    Sets the promo date of every player in the guild who does not have it yet set to an unknown value
+-- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all...
+local function SetAllIncompletePromoUnknown()
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
+        GRM.L("All Complete")) then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer >= 2 then
+
+            if GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:GetText() ==
+                GRM.L("Set Incomplete to Unknown") then
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        -- if not "unknown" already, and if it doesn't have an established join date
+                        if not player.promoteDateUnknown and not player.rankHist[1][7] then
+                            GRM_UI.ClearPromoDateHistory(player.name, true);
+                            GRM_UI.DateSubmitCancelResetLogic(true, "promo", true, player.name);
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
+                    GRM.L("Clear All Unknown"));
+            else
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        if player.promoteDateUnknown then
+                            GRM_UI.ClearPromoDateHistory(player.name, false);
+                            GRM_UI.DateSubmitCancelResetLogic(false, "promo", true, player.name);
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetText(
+                    GRM.L("Set Incomplete to Unknown"));
+            end
+            GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
+            GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer = time();
+        else
+            GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetPromoUnkownButton.timer))));
+        end
+    end
+end
+
+-- Method:          SetAllIncompleteBdayUnknown()
+-- What it Does:    Sets the Birth date of every player in the guild who does not have it yet set to an unknown value
+-- Purpose:         More just quality of life information and UI feature. Useful than manually going to them all...
+local function SetAllIncompleteBdayUnknown()
+    if not (GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
+        GRM.L("All Complete")) then
+        if time() - GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer >= 3 then
+
+            if GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:GetText() ==
+                GRM.L("Set Incomplete to Unknown") then
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        local birthdayInfo = GRM.GetBirthday ( player );
+
+                        -- if not "unknown" already, and if it doesn't have an established bday
+                        if not birthdayInfo.unknown and birthdayInfo.date[1] == 0 then
+                            GRM.SetBirthdayInfo ( player , nil , nil , nil , nil , true );
+                            if GRM_UI.GRM_Mouseover:IsVisible() and GRM_G.currentName == player.name then
+                                GRM_G.pause = false;
+                                GRM_UI.ClearAllFrames(true);
+                                GRM_UI.PopulateMemberDetails(player.name);
+                                GRM_UI.GRM_Mouseover:Show();
+                                if GRM_UI.MemberDetailFrame and GRM_UI.MemberDetailFrame:IsVisible() then
+                                    GRM_UI.MemberDetailFrame:Hide();
+                                end
+                                GRM_G.pause = true;
+                            end
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
+                    GRM.L("Clear All Unknown"));
+            else
+                local guildData = GRM.GetGuild();
+                for _, player in pairs(guildData) do
+                    if type(player) == "table" then
+
+                        GRM.SetBirthdayInfo ( player , nil , nil , nil , nil , false );
+                        if GRM_UI.GRM_Mouseover:IsVisible() and GRM_G.currentName == player.name then
+                            GRM_G.pause = false;
+                            GRM_UI.ClearAllFrames(true);
+                            GRM_UI.PopulateMemberDetails(player.name);
+                            GRM_UI.GRM_Mouseover:Show();
+                            if GRM_UI.MemberDetailFrame and GRM_UI.MemberDetailFrame:IsVisible() then
+                                GRM_UI.MemberDetailFrame:Hide();
+                            end
+                            GRM_G.pause = true;
+                        end
+                    end
+                end
+                GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetText(
+                    GRM.L("Set Incomplete to Unknown"));
+            end
+            GRM_UI.RefreshSelectFrames(false, true, false, false, false, false);
+            GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer = time();
+        else
+            GRM.Report(GRM.L("Please Wait {num} more Seconds", nil, nil, math.floor(
+                2 - (time() - GRM_UI.GRM_AuditWindow.GRM_SetBdayUnkownButton.timer))));
+        end
+    end
+end
+
 -- Method:          GRM.GetAllMainsAndAltsInOrder ( boolean )
 GRM.GetAllMainsAndAltsInOrder = function(mainsFirst)
     local result = {};
@@ -1515,7 +1691,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     GRM_UI.CreateButton(
         "GRM_SetJoinUnkownButton", win, "UIPanelButtonTemplate", "", 116, 44,
         {"BOTTOM", win.GRM_AuditColJoinButton, "TOP", 0, 3},
-        function() GRM.SetAllIncompleteJoinUnknown(); end,
+        function() SetAllIncompleteJoinUnknown(); end,
         "GameFontWhiteTiny", 10, "CENTER"
     );
     win.GRM_SetJoinUnkownButton.GRM_SetJoinUnkownButtonText:SetWidth(96);
@@ -1526,7 +1702,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     GRM_UI.CreateButton(
         "GRM_SetPromoUnkownButton", win, "UIPanelButtonTemplate", "", 116, 44,
         {"BOTTOM", win.GRM_AuditColPromoButton, "TOP", 0, 3},
-        function() GRM.SetAllIncompletePromoUnknown(); end,
+        function() SetAllIncompletePromoUnknown(); end,
         "GameFontWhiteTiny", 10, "CENTER"
     );
     win.GRM_SetPromoUnkownButton.GRM_SetPromoUnkownButtonText:SetWidth(96);
@@ -1537,7 +1713,7 @@ GRM_UI.BuildStandaloneAuditWindow = function()
     GRM_UI.CreateButton(
         "GRM_SetBdayUnkownButton", win, "UIPanelButtonTemplate", "", 116, 44,
         {"BOTTOM", win.GRM_AuditColBdayButton, "TOP", 0, 3},
-        function() GRM.SetAllIncompleteBdayUnknown(); end,
+        function() SetAllIncompleteBdayUnknown(); end,
         "GameFontWhiteTiny", 10, "CENTER"
     );
     win.GRM_SetBdayUnkownButton.GRM_SetBdayUnkownButtonText:SetWidth(96);
