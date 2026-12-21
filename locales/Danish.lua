@@ -2170,7 +2170,7 @@ GRML.Danish = function()
     GRM_L["Class Distribution"] = "Klassefordeling"
     GRM_L["Race Distribution"] = "Racefordeling"
     GRM_L["Guild Tenure & Recent Joins"] = "Medlemstid og nye medlemmer"
-    GRM_L["Longest-Standing Veterans"] = "Længstværende veteraner"
+    GRM_L["Guild Veterans"] = "Guild Veteraner"
     GRM_L["Rank & Promo Analytics"] = "Rang- og forfrem.-analyse"
     GRM_L["Rank & Promotion Analytics"] = "Rang- og forfremmelsesanalyse"
     GRM_L["Inactivity / Last Online"] = "Inaktivitet / Sidst online"
@@ -2215,5 +2215,11 @@ GRML.Danish = function()
     GRM_L["Average Alts per Main"] = "Gns. alts pr. main"
     GRM_L["Verified"] = "Verificeret"
     GRM_L["Refreshed!"] = "Opdateret!"
+
+    -- 1.99541
+    GRM_L["stats"] = "stats"
+    GRM_L["Opens the Guild Statistics window"] = "Åbner vinduet med Guild-statistik"
+    GRM_L["(or {name} {name2})"] = "(eller {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = vilkårligt tal. Modtag rapport om alt-gruppestørrelser over grænsen"
 
 end

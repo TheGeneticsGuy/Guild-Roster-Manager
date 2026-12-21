@@ -2170,7 +2170,7 @@ GRML.Korean = function()
     GRM_L["Class Distribution"] = "직업 분포"
     GRM_L["Race Distribution"] = "종족 분포"
     GRM_L["Guild Tenure & Recent Joins"] = "길드 근속 기간 및 최근 가입"
-    GRM_L["Longest-Standing Veterans"] = "최장기 길드원"
+    GRM_L["Guild Veterans"] = "길드 베테랑"
     GRM_L["Rank & Promo Analytics"] = "등급 및 진급 분석"
     GRM_L["Rank & Promotion Analytics"] = "등급 및 진급 분석"
     GRM_L["Inactivity / Last Online"] = "비활동 / 최근 접속"
@@ -2215,5 +2215,11 @@ GRML.Korean = function()
     GRM_L["Average Alts per Main"] = "본캐당 평균 부캐 수"
     GRM_L["Verified"] = "확인됨"
     GRM_L["Refreshed!"] = "새로고침됨!"
+
+    -- 1.99541
+    GRM_L["stats"] = "통계"
+    GRM_L["Opens the Guild Statistics window"] = "길드 통계 창을 엽니다"
+    GRM_L["(or {name} {name2})"] = "(또는 {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = 아무 숫자. 제한을 초과한 부캐 그룹 크기에 대한 보고서를 받습니다"
 
 end

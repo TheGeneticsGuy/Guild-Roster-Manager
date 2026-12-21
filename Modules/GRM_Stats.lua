@@ -12,14 +12,14 @@ Stats.lastPlainTextReport = "";
 local FILTER_DEFS = {
     { key = "rosterOverview",  label = "Roster & Alt Overview" },
     { key = "topAltGroups",    label = "Alts Leaderboard" },
-    { key = "genderBreakdown", label = "Gender Breakdown" },
-    { key = "classBreakdown",  label = "Class Distribution" },
-    { key = "raceBreakdown",   label = "Race Distribution" },
     { key = "tenureOverview",  label = "Guild Tenure & Recent Joins" },
-    { key = "oldestVeterans",  label = "Longest-Standing Veterans" },
+    { key = "oldestVeterans",  label = "Guild Veterans" },
     { key = "rankBreakdown",   label = "Rank & Promo Analytics" },
     { key = "activityReport",  label = "Inactivity / Last Online" },
-    { key = "birthdayReport",  label = "Birthday Statistics" }
+    { key = "birthdayReport",  label = "Birthday Statistics" },
+    { key = "genderBreakdown", label = "Gender Breakdown" },
+    { key = "classBreakdown",  label = "Class Distribution" },
+    { key = "raceBreakdown",   label = "Race Distribution" }
 };
 
 local raceNameCache = {};
@@ -458,59 +458,6 @@ Stats.BuildReportRows = function()
         end
     end
 
-    -- Gender Breakdown
-    if filters.genderBreakdown then
-        AddHeader(GRM.L("Gender Breakdown") .. scopeTag);
-        AddRow(GRM.L("Male Characters"), "|CFF00CCFF" .. d.maleCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.maleCount, evalTotal) .. ")");
-        AddRow(GRM.L("Female Characters"), "|CFFFF69B4" .. d.femaleCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.femaleCount, evalTotal) .. ")");
-        if d.unknownSexCount > 0 then
-            AddRow(GRM.L("Unknown Gender"), "|CFFAAAAAA" .. d.unknownSexCount .. " (" .. FormatPct(d.unknownSexCount, evalTotal) .. ")|r");
-        end
-    end
-
-    -- Class Distribution
-    if filters.classBreakdown then
-        AddHeader(GRM.L("Class Distribution") .. scopeTag);
-        local sortedClasses = {};
-        for cls, info in pairs(d.classes) do
-            table.insert(sortedClasses, { class = cls, count = info.count, mains = info.mains });
-        end
-        table.sort(sortedClasses, function(a, b)
-            if a.count == b.count then return a.class < b.class; end
-            return a.count > b.count;
-        end);
-
-        for _, cInfo in ipairs(sortedClasses) do
-            local cHex = (cInfo.class ~= "UNKNOWN") and GRM.GetClassColorRGB(cInfo.class, true) or "|CFFFFFFFF";
-            local localizedClass = (LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[cInfo.class]) or cInfo.class;
-            local mainBreakdown = mainsOnly and "" or ("   |CFFAAAAAA[" .. GRM.L("Mains") .. ": " .. cInfo.mains .. "]|r");
-            AddRow(
-                "   " .. cHex .. localizedClass .. "|r",
-                cInfo.count .. " / " .. evalTotal .. " (" .. FormatPct(cInfo.count, evalTotal) .. ")" .. mainBreakdown
-            );
-        end
-    end
-
-    -- Race Distribution
-    if filters.raceBreakdown then
-        AddHeader(GRM.L("Race Distribution") .. scopeTag);
-        local sortedRaces = {};
-        for rName, cnt in pairs(d.races) do
-            table.insert(sortedRaces, { race = rName, count = cnt });
-        end
-        table.sort(sortedRaces, function(a, b)
-            if a.count == b.count then return a.race < b.race; end
-            return a.count > b.count;
-        end);
-
-        for _, rInfo in ipairs(sortedRaces) do
-            AddRow(
-                "   |CFFE6CC7F" .. rInfo.race .. "|r",
-                rInfo.count .. " / " .. evalTotal .. " (" .. FormatPct(rInfo.count, evalTotal) .. ")"
-            );
-        end
-    end
-
     -- Guild Tenure & Recent Joins (Verified Only)
     if filters.tenureOverview then
         AddHeader(GRM.L("Guild Tenure & Recent Joins") .. scopeTag);
@@ -531,7 +478,7 @@ Stats.BuildReportRows = function()
 
     -- Longest-Standing Veterans (Verified Only)
     if filters.oldestVeterans then
-        AddHeader(GRM.L("Longest-Standing Veterans") .. scopeTag);
+        AddHeader(GRM.L("Guild Veterans") .. scopeTag);
         AddSubNote("* " .. GRM.L("Only includes verified Join Dates."));
         if #d.veterans > 0 then
             local maxVets = math.min(10, #d.veterans);
@@ -616,6 +563,59 @@ Stats.BuildReportRows = function()
             AddRow(
                 "   " .. highlight .. mName .. "|r",
                 mCount .. " (" .. FormatPct(mCount, d.bdayConfiguredCount) .. ")"
+            );
+        end
+    end
+
+    -- Gender Breakdown
+    if filters.genderBreakdown then
+        AddHeader(GRM.L("Gender Breakdown") .. scopeTag);
+        AddRow(GRM.L("Male Characters"), "|CFF00CCFF" .. d.maleCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.maleCount, evalTotal) .. ")");
+        AddRow(GRM.L("Female Characters"), "|CFFFF69B4" .. d.femaleCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.femaleCount, evalTotal) .. ")");
+        if d.unknownSexCount > 0 then
+            AddRow(GRM.L("Unknown Gender"), "|CFFAAAAAA" .. d.unknownSexCount .. " (" .. FormatPct(d.unknownSexCount, evalTotal) .. ")|r");
+        end
+    end
+
+    -- Class Distribution
+    if filters.classBreakdown then
+        AddHeader(GRM.L("Class Distribution") .. scopeTag);
+        local sortedClasses = {};
+        for cls, info in pairs(d.classes) do
+            table.insert(sortedClasses, { class = cls, count = info.count, mains = info.mains });
+        end
+        table.sort(sortedClasses, function(a, b)
+            if a.count == b.count then return a.class < b.class; end
+            return a.count > b.count;
+        end);
+
+        for _, cInfo in ipairs(sortedClasses) do
+            local cHex = (cInfo.class ~= "UNKNOWN") and GRM.GetClassColorRGB(cInfo.class, true) or "|CFFFFFFFF";
+            local localizedClass = (LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[cInfo.class]) or cInfo.class;
+            local mainBreakdown = mainsOnly and "" or ("   |CFFAAAAAA[" .. GRM.L("Mains") .. ": " .. cInfo.mains .. "]|r");
+            AddRow(
+                "   " .. cHex .. localizedClass .. "|r",
+                cInfo.count .. " / " .. evalTotal .. " (" .. FormatPct(cInfo.count, evalTotal) .. ")" .. mainBreakdown
+            );
+        end
+    end
+
+    -- Race Distribution
+    if filters.raceBreakdown then
+        AddHeader(GRM.L("Race Distribution") .. scopeTag);
+        local sortedRaces = {};
+        for rName, cnt in pairs(d.races) do
+            table.insert(sortedRaces, { race = rName, count = cnt });
+        end
+        table.sort(sortedRaces, function(a, b)
+            if a.count == b.count then return a.race < b.race; end
+            return a.count > b.count;
+        end);
+
+        for _, rInfo in ipairs(sortedRaces) do
+            AddRow(
+                "   |CFFE6CC7F" .. rInfo.race .. "|r",
+                rInfo.count .. " / " .. evalTotal .. " (" .. FormatPct(rInfo.count, evalTotal) .. ")"
             );
         end
     end

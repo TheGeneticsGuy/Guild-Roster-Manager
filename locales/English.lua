@@ -2170,7 +2170,7 @@ GRML.English = function()
     GRM_L["Class Distribution"] = true
     GRM_L["Race Distribution"] = true
     GRM_L["Guild Tenure & Recent Joins"] = true
-    GRM_L["Longest-Standing Veterans"] = true
+    GRM_L["Guild Veterans"] = true
     GRM_L["Rank & Promo Analytics"] = true
     GRM_L["Rank & Promotion Analytics"] = true
     GRM_L["Inactivity / Last Online"] = true
@@ -2215,5 +2215,11 @@ GRML.English = function()
     GRM_L["Average Alts per Main"] = true
     GRM_L["Verified"] = true
     GRM_L["Refreshed!"] = true
+
+    -- 1.99541
+    GRM_L["stats"] = true
+    GRM_L["Opens the Guild Statistics window"] = true
+    GRM_L["(or {name} {name2})"] = true  -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = true
 
 end

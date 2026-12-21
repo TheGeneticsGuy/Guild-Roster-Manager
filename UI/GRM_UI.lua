@@ -9359,11 +9359,13 @@ GRM_UI.SetAllWindowScales = function ( buildSizingLogic , specificFrame )
         ["export"] = true,
         ["audit"] = true,
         ["roster"] = true,
-        ["mouseover"] = true
+        ["mouseover"] = true,
+        ["auditWindow"] = true,
+        ["stats"] = true
     }
 
     -- Allows to only scale specifically selected frame
-    if specificFrame and framesToScale[specificFrame] ~= nil then
+    if specificFrame then
         for FrameDes in pairs(framesToScale) do
             if FrameDes ~= specificFrame then
                 framesToScale[FrameDes] = false;    -- Set them all to be false except specific

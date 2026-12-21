@@ -2170,7 +2170,7 @@ GRML.German = function()
     GRM_L["Class Distribution"] = "Klassenverteilung"
     GRM_L["Race Distribution"] = "Völkerverteilung"
     GRM_L["Guild Tenure & Recent Joins"] = "Gildenzugehörigkeit & Neuzugänge"
-    GRM_L["Longest-Standing Veterans"] = "Dienstälteste Veteranen"
+    GRM_L["Guild Veterans"] = "Gildenveteranen"
     GRM_L["Rank & Promo Analytics"] = "Rang- & Beförderungsanalyse"
     GRM_L["Rank & Promotion Analytics"] = "Rang- & Beförderungsanalyse"
     GRM_L["Inactivity / Last Online"] = "Inaktivität / Zuletzt online"
@@ -2215,6 +2215,12 @@ GRML.German = function()
     GRM_L["Average Alts per Main"] = "Durchschn. Twinks pro Main"
     GRM_L["Verified"] = "Verifiziert"
     GRM_L["Refreshed!"] = "Aktualisiert!"
+
+    -- 1.99541
+    GRM_L["stats"] = "stats"
+    GRM_L["Opens the Guild Statistics window"] = "Öffnet das Gildenstatistik-Fenster"
+    GRM_L["(or {name} {name2})"] = "(oder {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = beliebige Zahl. Bericht über Twink-Gruppengrößen über dem Limit erhalten"
 
 end
 

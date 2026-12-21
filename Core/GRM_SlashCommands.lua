@@ -179,14 +179,20 @@ GRM.SlashCommandCenter = function()
     GRM_UI.GRM_ToolCoreFrame.GRM_ToolCustomRulesFrame:ClearAllPoints();
     GRM_UI.GRM_ToolCoreFrame.GRM_ToolCustomRulesFrame:SetPoint("CENTER", UIParent);
 
-    GRM_UI.GRM_RosterFrame:ClearAllPoints();
-    GRM_UI.GRM_RosterFrame:SetPoint("CENTER", UIParent);
+    if GRM_UI.GRM_RosterFrame then
+        GRM_UI.GRM_RosterFrame:ClearAllPoints();
+        GRM_UI.GRM_RosterFrame:SetPoint("CENTER", UIParent);
+    end
 
-    GRM_UI.GRM_AuditWindow:ClearAllPoints();
-    GRM_UI.GRM_AuditWindow:SetPoint("CENTER", UIParent);
+    if GRM_UI.GRM_AuditWindow then
+        GRM_UI.GRM_AuditWindow:ClearAllPoints();
+        GRM_UI.GRM_AuditWindow:SetPoint("CENTER", UIParent);
+    end
 
-    GRM_UI.GRM_StatsFrame:ClearAllPoints();
-    GRM_UI.GRM_StatsFrame:SetPoint("CENTER", UIParent);
+    if GRM_UI.GRM_StatsFrame then
+        GRM_UI.GRM_StatsFrame:ClearAllPoints();
+        GRM_UI.GRM_StatsFrame:SetPoint("CENTER", UIParent);
+    end
     
     GRM.S().AuditFramePos = {"", "", 0, 0};
     GRM.S().StatsFramePos = {"", "", 0, 0};
@@ -209,7 +215,8 @@ GRM.SlashCommandCenter = function()
 
     GRM.S().UIScaling = {{GRM_ENUM.CORE_FRAME_W, GRM_ENUM.CORE_FRAME_H, 1.0}, {GRM_ENUM.MOUSEOVER_WINDOW_W, GRM_ENUM.MOUSEOVER_WINDOW_H, 1.0},
                          {GRM_ENUM.MACRO_WINDOW_W, GRM_ENUM.MACRO_WINDOW_H, 1.0}, {GRM_ENUM.EXPORT_WINDOW_W, GRM_ENUM.EXPORT_WINDOW_H, 1.0},
-                         {GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H, 1.0}, {rosterFrameDefault, GRM_ENUM.ROSTER_WINDOW_H, 1.0}, {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H, 1.0}};
+                         {GRM_ENUM.JDTOOL_WINDOW_W, GRM_ENUM.JDTOOL_WINDOW_H, 1.0}, {rosterFrameDefault, GRM_ENUM.ROSTER_WINDOW_H, 1.0},
+                         {GRM_ENUM.AUDIT_WINDOW_W, GRM_ENUM.AUDIT_WINDOW_H, 1.0}, {GRM_ENUM.STATS_WINDOW_W, GRM_ENUM.STATS_WINDOW_H, 1.0}};
 end
 
 -- Method:          GRM.SlashCommandHelp()
@@ -228,17 +235,19 @@ GRM.SlashCommandHelp = function()
 
     GRM.Report("\n" .. GRM.L("Guild Roster Manager") .. " " .. GRM.L("(Ver:") .. " " .. GRM_G.Version .. ( GRM_G.Beta and " - Beta" or "" ) .. ")\n\n" ..
                    slash .. "                     - " .. GRM.L("Opens Guild Log Window") .. "\n" .. slash2 ..
-                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. " " .. GRM.L("(or /{name} {name2})", slash2, GRM.L("roster")) .. "\n" .. slash .. " " ..
+                   "                   - " .. GRM.L("Opens Custom Guild Roster Window") .. " " .. GRM.L("(or {name} {name2})", slash, GRM.L("roster")) .. "\n" .. slash .. " " ..
                    GRM.L("clearall") .. "         - " .. GRM.L("Resets ALL saved data") .. "\n" .. slash .. " " ..
                    GRM.L("clearguild") .. "     - " .. GRM.L("Resets saved data only for current guild") .. "\n" ..
                    slash .. " " .. GRM.L("center") .. "          - " .. GRM.L("Re-centers the Log window") .. "\n" ..
                    slash .. " " .. GRM.L("sync") .. "             - " ..
                    GRM.L("Triggers manual re-sync if sync is enabled") .. "\n" .. slash .. " " ..
                    string.lower(GRM.L("Export")) .. "          - " .. GRM.L("Opens the Data Export Tool") .. "\n" ..
+                   slash .. " " .. string.lower(GRM.L("stats")) .. "            - " ..
+                   GRM.L("Opens the Guild Statistics window") .. "\n" ..
                    slash .. " " .. string.lower(GRM.L("Macro")) .. "           - " ..
                    GRM.L("Opens the Advanced Macro Tool") .. "\n" .. slash .. " <" .. GRM.L("TabName") .. ">  - " ..
                    GRM.L("Open any GRM window: {name}, {name2}, {custom1}, etc.", GRM.L("log"), GRM.L("event"), nil,
-            GRM.L("ban")) .. "\n" .. slash .. " " .. GRM.L("scan") .. "             - " ..
+                   GRM.L("ban")) .. "\n" .. slash .. " " .. GRM.L("scan") .. "             - " ..
                    GRM.L("Does a one-time manual scan for changes") .. "\n" .. slash .. " " .. GRM.L("dead") ..
                    "             - " .. GRM.L("Does a one-time check for dead accounts") .. "\n" .. slash .. " " ..
                    GRM.L("version") .. "         - " .. GRM.L("Displays current Addon version") .. "\n" .. slash .. " " ..
@@ -361,6 +370,15 @@ GRM.SlashCommandAudit = function()
         GRM_UI.GRM_CoreFrame:Show();
     end
     GRM_UI.GRM_CoreFrame.GRM_GuildAuditTab:Click();
+end
+
+-- Method:          GRM.SlashCommandStats()
+-- What it Does:    Opens or closes the standalone Guild stats window by slash command
+-- Purpose:         Expanded slash command controls.
+GRM.SlashCommandStats = function()
+    if GRM_UI.LoadStatsFrame then
+        GRM_UI.LoadStatsFrame();
+    end
 end
 
 -- Method:          GRM.SlashCommandLog()
@@ -490,7 +508,7 @@ GRM.SlashCommandSearch = function(text)
 
             if GRM_UI.GRM_RosterFrame and GRM_UI.GRM_RosterFrame:IsVisible() then
 
-            elseif GRM_UI.GRM_AuditWindow:IsVisible() then
+            elseif GRM_UI.GRM_AuditWindow and GRM_UI.GRM_AuditWindow:IsVisible() then
                 GRM_UI.GRM_AuditWindow.GRM_PlayerSearchAuditEditBox:SetText(GRM.Util.Trim(searchName));
                 GRM.RefreshAuditFrames(false, false, GRM.Util.Trim(searchName));
             else
@@ -712,6 +730,11 @@ GRM.SlashCommandActions = function( slashCommand )
 
         elseif command == "audit" or command == GRM.L("audit") then
             GRM.SlashCommandAudit();
+        
+        elseif command == "stats" or command == GRM.L("stats") then
+            if inGuild then
+                GRM.SlashCommandStats();
+            end
 
         elseif command == "log" or command == GRM.L("log") then
             GRM.SlashCommandLog();

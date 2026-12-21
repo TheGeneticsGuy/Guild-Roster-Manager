@@ -2170,7 +2170,7 @@ GRML.SpanishMX = function()
     GRM_L["Class Distribution"] = "Distribución de Clases"
     GRM_L["Race Distribution"] = "Distribución de Razas"
     GRM_L["Guild Tenure & Recent Joins"] = "Antigüedad e ingresos recientes"
-    GRM_L["Longest-Standing Veterans"] = "Veteranos más antiguos"
+    GRM_L["Guild Veterans"] = "Veteranos"
     GRM_L["Rank & Promo Analytics"] = "Análisis de rangos y asc."
     GRM_L["Rank & Promotion Analytics"] = "Análisis de rangos y ascensos"
     GRM_L["Inactivity / Last Online"] = "Inactividad / Últ. conexión"
@@ -2215,5 +2215,11 @@ GRML.SpanishMX = function()
     GRM_L["Average Alts per Main"] = "Promedio de alters por main"
     GRM_L["Verified"] = "Verificado"
     GRM_L["Refreshed!"] = "¡Actualizado!"
+
+    -- 1.99541
+    GRM_L["stats"] = "stats"
+    GRM_L["Opens the Guild Statistics window"] = "Abre la ventana de estadísticas de la hermandad"
+    GRM_L["(or {name} {name2})"] = "(o {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = cualquier número. Recibe un informe sobre grupos de alters que superen el límite"
 
 end

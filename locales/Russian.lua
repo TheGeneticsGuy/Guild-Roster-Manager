@@ -2170,7 +2170,7 @@ GRML.Russian = function()
     GRM_L["Class Distribution"] = "Распределение классов"
     GRM_L["Race Distribution"] = "Распределение рас"
     GRM_L["Guild Tenure & Recent Joins"] = "Стаж в гильдии и новички"
-    GRM_L["Longest-Standing Veterans"] = "Старейшие ветераны гильдии"
+    GRM_L["Guild Veterans"] = "Ветераны гильдии"
     GRM_L["Rank & Promo Analytics"] = "Аналитика рангов/повыш."
     GRM_L["Rank & Promotion Analytics"] = "Аналитика рангов и повышений"
     GRM_L["Inactivity / Last Online"] = "Неактивность / последний вход"
@@ -2215,6 +2215,12 @@ GRML.Russian = function()
     GRM_L["Average Alts per Main"] = "Среднее альтов на мейна"
     GRM_L["Verified"] = "Подтв."
     GRM_L["Refreshed!"] = "Обновлено!"
+
+    -- 1.99541
+    GRM_L["stats"] = "статы"
+    GRM_L["Opens the Guild Statistics window"] = "Открывает окно статистики гильдии"
+    GRM_L["(or {name} {name2})"] = "(или {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = любое число. Отчёт о размерах групп альтов сверх лимита"
 
 end
 

@@ -7,9 +7,9 @@ SLASH_GRM1 = '/grm';
 
 -- Addon Details:
 GRM_G.addonName = "Guild_Roster_Manager";
-GRM_G.Version = "R1.9954";
-GRM_G.PatchDayString = "1797654822";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
-GRM_G.PatchDay = 1797654822;            -- In Epoch Time
+GRM_G.Version = "R1.99541";
+GRM_G.PatchDayString = "1797825682";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
+GRM_G.PatchDay = 1797825682;            -- In Epoch Time
 
 -- Build Details
 GRM_G.RealmFree = GRM_RF.IsRealmFree();
@@ -678,7 +678,7 @@ GRM.BuildRaceIDEnum = function()
     for i = 1, GRM_G.maxRaceID do
         if not doNotInclude[i] then
             race = C_CreatureInfo.GetRaceInfo(i);
-            if race then
+            if race and not GRM_G.raceIDEnum[race.clientFileString] then
                 GRM_G.raceIDEnum[race.clientFileString] = i;
             end
         end
@@ -11480,6 +11480,9 @@ GRM.FrameTransition = function(fadeInName, fadeOutName, isOptionsTab, isOptionsS
             end
             if fadeInName ~= nil then
                 fadeInName:SetAlpha(1);
+                if fadeInName == GRM_UI.GRM_CoreFrame.GRM_AuditFrame and GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale then
+                    GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale:Show();
+                end
             end
             if isOptionsTab then
                 GRM.DisableTabButtons(false);
@@ -11488,13 +11491,16 @@ GRM.FrameTransition = function(fadeInName, fadeOutName, isOptionsTab, isOptionsS
             end
         end
     else
-        if fadeInName ~= nil then
-            fadeInName:SetAlpha(1);
-            fadeInName:Show();
-        end
         if fadeOutName ~= nil then
             fadeOutName:SetAlpha(0);
             fadeOutName:Hide();
+        end
+        if fadeInName ~= nil then
+            fadeInName:SetAlpha(1);
+            fadeInName:Show();
+            if fadeInName == GRM_UI.GRM_CoreFrame.GRM_AuditFrame and GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale then
+                GRM_UI.GRM_CoreFrame.GRM_CoreFrameReScale:Show();
+            end
         end
         if isOptionsTab then
             GRM.DisableTabButtons(false);

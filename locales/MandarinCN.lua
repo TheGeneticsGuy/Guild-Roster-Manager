@@ -2170,7 +2170,7 @@ GRML.MandarinCN = function()
     GRM_L["Class Distribution"] = "职业分布"
     GRM_L["Race Distribution"] = "种族分布"
     GRM_L["Guild Tenure & Recent Joins"] = "会龄与近期入会"
-    GRM_L["Longest-Standing Veterans"] = "资深老成员"
+    GRM_L["Guild Veterans"] = "公会元老"
     GRM_L["Rank & Promo Analytics"] = "会阶与晋升分析"
     GRM_L["Rank & Promotion Analytics"] = "会阶与晋升分析"
     GRM_L["Inactivity / Last Online"] = "离线 / 上次在线"
@@ -2215,6 +2215,12 @@ GRML.MandarinCN = function()
     GRM_L["Average Alts per Main"] = "每个大号平均小号数"
     GRM_L["Verified"] = "已验证"
     GRM_L["Refreshed!"] = "已刷新！"
+
+    -- 1.99541
+    GRM_L["stats"] = "统计"
+    GRM_L["Opens the Guild Statistics window"] = "打开公会统计窗口"
+    GRM_L["(or {name} {name2})"] = "（或 {name} {name2}）"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = 任意数字。接收超出上限的小号组大小报告"
 
 end
 

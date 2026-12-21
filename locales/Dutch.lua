@@ -2170,7 +2170,7 @@ GRML.Dutch = function()
     GRM_L["Class Distribution"] = "Klasseverdeling"
     GRM_L["Race Distribution"] = "Rassenverdeling"
     GRM_L["Guild Tenure & Recent Joins"] = "Gildeduur & recente aanmeldingen"
-    GRM_L["Longest-Standing Veterans"] = "Langstzittende veteranen"
+    GRM_L["Guild Veterans"] = "Gildeveteranen"
     GRM_L["Rank & Promo Analytics"] = "Rang- & promo-analyse"
     GRM_L["Rank & Promotion Analytics"] = "Rang- & promotie-analyse"
     GRM_L["Inactivity / Last Online"] = "Inactiviteit / Laatst online"
@@ -2215,5 +2215,11 @@ GRML.Dutch = function()
     GRM_L["Average Alts per Main"] = "Gem. alts per main"
     GRM_L["Verified"] = "Geverif."
     GRM_L["Refreshed!"] = "Vernieuwd!"
+
+    -- 1.99541
+    GRM_L["stats"] = "stats"
+    GRM_L["Opens the Guild Statistics window"] = "Opent het venster Gildestatistieken"
+    GRM_L["(or {name} {name2})"] = "(of {name} {name2})"    -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
+    GRM_L["X = any number. Receive report on alt group sizes over limit"] = "X = een getal. Ontvang rapport over alt-groepsgroottes boven de limiet"
 
 end
