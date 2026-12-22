@@ -104,3 +104,6 @@ GRM_ENUM.AUDIT_WINDOW_W = 800;
 GRM_ENUM.AUDIT_WINDOW_H = 600;
 GRM_ENUM.STATS_WINDOW_W = 820; -- Wider to accommodate the Left Sidebar + Dual-Column Report!
 GRM_ENUM.STATS_WINDOW_H = 560;
+
+-- Nickname Info
+GRM_ENUM.MAINTAG_TYPE_MAX = 3;

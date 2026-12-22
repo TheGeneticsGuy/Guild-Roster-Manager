@@ -2222,4 +2222,7 @@ GRML.English = function()
     GRM_L["(or {name} {name2})"] = true  -- This means "or /grm roster"  so, it is saying /roster or /grm roster for context
     GRM_L["X = any number. Receive report on alt group sizes over limit"] = true
 
+    -- 1.99542
+    GRM_L["Faction Breakdown"] = true
+    
 end

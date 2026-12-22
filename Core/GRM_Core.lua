@@ -7,7 +7,7 @@ SLASH_GRM1 = '/grm';
 
 -- Addon Details:
 GRM_G.addonName = "Guild_Roster_Manager";
-GRM_G.Version = "R1.99541";
+GRM_G.Version = "R1.99542";
 GRM_G.PatchDayString = "1797825682";    -- 2 Versions saves on conversion computational costs... just keep one stored in memory.
 GRM_G.PatchDay = 1797825682;            -- In Epoch Time
 
@@ -355,32 +355,6 @@ GRM_G.UI_Events = CreateFrame("Frame");
 local VersionCheck = CreateFrame("Frame");
 local AddonUsersCheck = CreateFrame("Frame");
 local StatusChecking = CreateFrame("Frame");
-
---------------------------------------------
------ COMPATIBILITY WITH CLASSIC BUILDS ----
---------------------------------------------
-
--- Method           GRM.CreateTexture ( frame , string , string )
--- What it Does:    Wraps 2 ways to implement the texture, for version compatibility
--- Purpose:         Version Compatibility
-GRM.CreateTexture = function(frame, name, layer)
-    frame[name] = frame:CreateTexture(nil, layer, nil, 0);
-end
-
--- Method:          GRM.GetMouseFocus( frameTable )
--- What it Does:    Returns true if the mouse is focusing the frame
--- Purpose:         Easily confirm frame is mouseover
-GRM.GetMouseFocus = function(frame)
-    if GetMouseFoci then
-        local c = GetMouseFoci();
-        if c and c[1] then
-            return c[1] == frame;
-        end
-    else
-        return GetMouseFocus() == frame;
-    end
-    return false;
-end
 
 -- Method:          GRM.IsHardcoreActive()
 -- What it Does:    Returns true if hardcore is active

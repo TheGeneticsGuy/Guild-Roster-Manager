@@ -68,7 +68,8 @@ GRM_S.SetDefaultAddonSettings = function(setting, page)
             oldestVeterans   = true, -- [7] Longest-Standing Veterans (Verified Only)
             rankBreakdown    = true, -- [8] Rank Distribution & Promo Velocity (Verified)
             activityReport   = true, -- [9] Inactivity / Last Online Breakdown
-            birthdayReport   = true  -- [10] Birthday Statistics & Monthly Breakdown
+            birthdayReport   = true, -- [10] Birthday Statistics & Monthly Breakdown
+            factionBreakdown = true  -- [11] Faction Breakdown
         };
 
     -- =======================================================

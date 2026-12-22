@@ -1078,6 +1078,12 @@ GRM_Patch.PatchHistory = {
             GRM_Patch.AddNewSetting("AuditFramePos", {"", "", 0, 0})
             GRM_Patch.AddNewSetting("StatsFramePos", {"", "", 0, 0})
         end
+    },
+    {
+        version = 1.99542,
+        apply = function()
+            GRM_Patch.EditSetting("mainTagIndex", GRM_Patch.FixingMissingSetting)
+        end
     }
 }
 
@@ -9729,9 +9735,9 @@ GRM_Patch.SetAllNoteMacroRulesToCustom = function()
     end
 end
 
--- R1.99531
+-- R1.99542
 GRM_Patch.FixingMissingSetting = function (mainTagIndex)
-    if mainTagIndex == nil then
+    if mainTagIndex == nil or mainTagIndex > GRM_ENUM.MAINTAG_TYPE_MAX or mainTagIndex == 0 then
         mainTagIndex = 1;
     end
     return mainTagIndex

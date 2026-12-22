@@ -1099,6 +1099,11 @@ GRM_UI.InitializeMouseover = function(isManualUpdate)
     f.GRM_AllianceIconTexture:SetTexture("Interface\\AddOns\\Guild_Roster_Manager\\media\\Icons\\Alliance_Icon.blp")
     f.GRM_AllianceIconTexture:SetSize(22, 22)
 
+    if not isManualUpdate then
+        f.GRM_HordeIconTexture:Hide()
+        f.GRM_AllianceIconTexture:Hide()
+    end
+
     -- Hardcore Death Texture
     GRM_UI.CreateButton("GRM_ClearDeathButton", f, "UIPanelButtonTemplate", GRM.L("Player is Still Alive"), 200, 22, {"TOP", f, "BOTTOM", 0, 1}, ResetDeath, "GameFontWhite", 12)
     GRM_UI.CreateString("GRM_RIPtext", f, "GameFontNormal", "", 15, {"BOTTOM", f, "TOP", 0, 0}, nil, nil, "CENTER", false)
@@ -3823,7 +3828,9 @@ end
 local function FactionIcon(index)
     if not index then
         if GRM_G.BuildVersion < GRM_ENUM.BUILD.DF then
-            f.GRM_AllianceIconTexture:Hide(); f.GRM_HordeIconTexture:Hide(); return
+            f.GRM_AllianceIconTexture:Hide()
+            f.GRM_HordeIconTexture:Hide()
+            return
         else
             index = GRM_G.faction
         end
@@ -3831,12 +3838,18 @@ local function FactionIcon(index)
 
     if GRM.S().showFaction and index ~= -1 then
         if index == 0 then
-            f.GRM_HordeIconTexture:Show(); f.GRM_AllianceIconTexture:Hide()
+            f.GRM_HordeIconTexture:Show()
+            f.GRM_AllianceIconTexture:Hide()
+        elseif index == 1 then
+            f.GRM_AllianceIconTexture:Show()
+            f.GRM_HordeIconTexture:Hide()
         else
-            f.GRM_AllianceIconTexture:Show(); f.GRM_HordeIconTexture:Hide()
+            f.GRM_HordeIconTexture:Hide()
+            f.GRM_AllianceIconTexture:Hide()
         end
     else
-        f.GRM_HordeIconTexture:Hide(); f.GRM_AllianceIconTexture:Hide()
+        f.GRM_HordeIconTexture:Hide()
+        f.GRM_AllianceIconTexture:Hide()
     end
 end
 

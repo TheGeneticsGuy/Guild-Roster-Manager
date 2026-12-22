@@ -155,4 +155,28 @@ GRM.SetNote = function(guid, newNote, isPublic, index)
     end
 end
 
+-- Method           GRM.CreateTexture ( frame , string , string )
+-- What it Does:    Wraps 2 ways to implement the texture, for version compatibility
+-- Purpose:         Version Compatibility
+GRM.CreateTexture = function(frame, name, layer)
+    if not frame[name] then
+        frame[name] = frame:CreateTexture(nil, layer, nil, 0);
+    end
+end
+
+-- Method:          GRM.GetMouseFocus( frameTable )
+-- What it Does:    Returns true if the mouse is focusing the frame
+-- Purpose:         Easily confirm frame is mouseover
+GRM.GetMouseFocus = function(frame)
+    if GetMouseFoci then
+        local c = GetMouseFoci();
+        if c and c[1] then
+            return c[1] == frame;
+        end
+    else
+        return GetMouseFocus() == frame;
+    end
+    return false;
+end
+
 EstalishBuildCompatibility();

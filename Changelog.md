@@ -1,3 +1,17 @@
+## **VERSION 1.99542 - December 22nd, 2026**
+
+***QUALITY OF LIFE***
+
+* Faction is now a part of the Stats window
+
+***BUG FIXES***
+
+* Fixed another bug related to startup initialization and not allowing the addon to load. This is now resolved.
+
+* Fixed a bug where faction icon could appear overlapping for Horde/Alliance on the mouseover in retail.
+
+
+
 ## **VERSION 1.99541 - December 20th, 2026**
 
 **MASSIVE LOCALIZATION OVERHAUL - FEEDBACK NEEDED**

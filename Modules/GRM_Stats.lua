@@ -19,7 +19,8 @@ local FILTER_DEFS = {
     { key = "birthdayReport",  label = "Birthday Statistics" },
     { key = "genderBreakdown", label = "Gender Breakdown" },
     { key = "classBreakdown",  label = "Class Distribution" },
-    { key = "raceBreakdown",   label = "Race Distribution" }
+    { key = "raceBreakdown",   label = "Race Distribution" },
+    { key = "factionBreakdown",label = "Faction Breakdown" }
 };
 
 local raceNameCache = {};
@@ -154,6 +155,9 @@ Stats.CollectGuildStats = function(mainsOnly)
         unknownSexCount = 0,
         classes = {},
         races = {},
+        allianceCount = 0,
+        hordeCount = 0,
+        neutralCount = 0,
 
         -- Ranks & Verified Tenure
         ranks = {},
@@ -263,29 +267,6 @@ Stats.CollectGuildStats = function(mainsOnly)
                     data.numNicknames = data.numNicknames + 1;
                 end
 
-                -- Sex / Gender (2 = Male, 3 = Female)
-                if player.sex == 2 then
-                    data.maleCount = data.maleCount + 1;
-                elseif player.sex == 3 then
-                    data.femaleCount = data.femaleCount + 1;
-                else
-                    data.unknownSexCount = data.unknownSexCount + 1;
-                end
-
-                -- Class
-                local cls = player.class or "UNKNOWN";
-                if not data.classes[cls] then
-                    data.classes[cls] = { count = 0, mains = 0 };
-                end
-                data.classes[cls].count = data.classes[cls].count + 1;
-                if isMain then
-                    data.classes[cls].mains = data.classes[cls].mains + 1;
-                end
-
-                -- Race
-                local race = GetLocalizedRaceName(player.race);
-                data.races[race] = (data.races[race] or 0) + 1;
-
                 -- Rank & Verified Promotion Date
                 local rIdx = tonumber(player.rankIndex) or 99;
                 local rName = player.rankName or GRM.L("Unknown");
@@ -378,6 +359,38 @@ Stats.CollectGuildStats = function(mainsOnly)
                             data.bdayNextMonth = data.bdayNextMonth + 1;
                         end
                     end
+                end
+
+                -- Sex / Gender (2 = Male, 3 = Female)
+                if player.sex == 2 then
+                    data.maleCount = data.maleCount + 1;
+                elseif player.sex == 3 then
+                    data.femaleCount = data.femaleCount + 1;
+                else
+                    data.unknownSexCount = data.unknownSexCount + 1;
+                end
+
+                -- Class
+                local cls = player.class or "UNKNOWN";
+                if not data.classes[cls] then
+                    data.classes[cls] = { count = 0, mains = 0 };
+                end
+                data.classes[cls].count = data.classes[cls].count + 1;
+                if isMain then
+                    data.classes[cls].mains = data.classes[cls].mains + 1;
+                end
+
+                -- Race
+                local race = GetLocalizedRaceName(player.race);
+                data.races[race] = (data.races[race] or 0) + 1;
+
+                -- Faction
+                if player.faction == 1 or player.faction == "Alliance" then
+                    data.allianceCount = data.allianceCount + 1;
+                elseif player.faction == 0 or player.faction == "Horde" then
+                    data.hordeCount = data.hordeCount + 1;
+                else
+                    data.neutralCount = data.neutralCount + 1; -- Pandaren edge case
                 end
             end
         end
@@ -617,6 +630,16 @@ Stats.BuildReportRows = function()
                 "   |CFFE6CC7F" .. rInfo.race .. "|r",
                 rInfo.count .. " / " .. evalTotal .. " (" .. FormatPct(rInfo.count, evalTotal) .. ")"
             );
+        end
+    end
+
+    -- Faction Breakdown (Cross-Faction Guilds)
+    if filters.factionBreakdown then
+        AddHeader(GRM.L("Faction Breakdown") .. scopeTag);
+        AddRow(GRM.L("Alliance"), "|CFF0070DE" .. d.allianceCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.allianceCount, evalTotal) .. ")");
+        AddRow(GRM.L("Horde"), "|CFFC41F3B" .. d.hordeCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.hordeCount, evalTotal) .. ")");
+        if d.neutralCount > 0 then
+            AddRow(GRM.L("Neutral"), "|CFFE6CC7F" .. d.neutralCount .. "|r / " .. evalTotal .. " (" .. FormatPct(d.neutralCount, evalTotal) .. ")");
         end
     end
 
